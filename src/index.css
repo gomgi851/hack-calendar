@@ -9,46 +9,42 @@
   --color-ink: var(--ink);
   --color-soft: var(--soft);
   --color-line: var(--line);
-  --color-sun: var(--sun);
-  --color-sat: var(--sat);
+  --color-red: var(--red);
+  --color-alert: var(--alert);
+  --color-heat-1: var(--heat-1);
+  --color-heat-2: var(--heat-2);
+  --color-heat-3: var(--heat-3);
+  --color-heat-4: var(--red);
 }
 
+/* 색은 빨강 하나만 쓴다: 진할수록 많거나 심각하다 */
 :root {
   color-scheme: light;
-  --desk: #e4e9f1;
+  --desk: #ecebee;
   --paper: #ffffff;
-  --shade: #f1f4f9;
-  --ink: #17224d;
-  --soft: #58637f;
-  --line: #d3dae6;
-  --sun: #cf2339;
-  --sat: #1f5fbf;
-  /* 분류 면 색은 두 테마 공통(흰 글자), 아이콘 색은 테마별 */
-  --finance: #17704f;      --finance-i: #17704f;
-  --government: #3d4db0;   --government-i: #3d4db0;
-  --telecom: #8238a8;      --telecom-i: #8238a8;
-  --medical: #08758c;      --medical-i: #08758c;
-  --education: #985700;    --education-i: #985700;
-  --commerce: #b92d68;     --commerce-i: #b92d68;
-  --other: #566176;        --other-i: #566176;
+  --shade: #f3f2f5;
+  --ink: #1b181d;
+  --soft: #645f69;
+  --line: #dcd9e0;
+  --red: #d0202b;
+  --alert: #c21924;
+  --heat-1: #ffe6e2;
+  --heat-2: #ffc4bc;
+  --heat-3: #fb8d83;
 }
 .dark {
   color-scheme: dark;
-  --desk: #0c1124;
-  --paper: #161d38;
-  --shade: #202949;
-  --ink: #edf1fb;
-  --soft: #a5b0cf;
-  --line: #2d3759;
-  --sun: #ff8290;
-  --sat: #86b5ff;
-  --finance-i: #5fcf9f;
-  --government-i: #9eabff;
-  --telecom-i: #d59bf2;
-  --medical-i: #5fcbe2;
-  --education-i: #efb458;
-  --commerce-i: #ff8fba;
-  --other-i: #b1bbcf;
+  --desk: #111013;
+  --paper: #1e1c21;
+  --shade: #2a272e;
+  --ink: #f5f3f6;
+  --soft: #aea8b4;
+  --line: #38343d;
+  --red: #d92f36;
+  --alert: #ff8a83;
+  --heat-1: #381d20;
+  --heat-2: #5b2227;
+  --heat-3: #8d272d;
 }
 
 @layer base {
@@ -65,7 +61,7 @@
   }
   button, a, input { -webkit-tap-highlight-color: transparent; }
   button:not(:disabled) { cursor: pointer; }
-  :focus-visible { outline: 3px solid var(--sat); outline-offset: 1px; }
+  :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }

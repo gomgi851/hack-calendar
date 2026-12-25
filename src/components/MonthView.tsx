@@ -1,23 +1,12 @@
 import { useEffect, useRef } from "react"
-import type { Incident } from "@/types"
-import { dayLabel, getCalendarCells, shiftDay, WEEKDAYS } from "@/lib/calendar"
-import { category, STATUS } from "@/lib/meta"
-import { severity, severityOf, stampIcon, stampStyle } from "@/lib/severity"
+import type { Case } from "@/types"
+import { DAY_STEPS, dayLabel, getCalendarCells, heat, shiftDay, WEEKDAYS } from "@/lib/calendar"
 import { cn } from "@/lib/utils"
 
-interface Props {
-  month: string
-  date: string
-  today: string
-  activeId: string | null
-  byDay: Map<string, Incident[]>
-  onDate: (d: string) => void
-  onIncident: (i: Incident) => void
-}
-
-export function MonthView({ month, date, today, activeId, byDay, onDate, onIncident }: Props) {
+export function MonthView({ month, date, today, byDay, onDate }: {
+  month: string; date: string; today: string; byDay: Map<string, Case[]>; onDate: (d: string) => void
+}) {
   const cells = getCalendarCells(month)
-  const weeks = cells.length / 7
   const grid = useRef<HTMLDivElement>(null)
   const moved = useRef(false)
   const tabDay = date.startsWith(month) ? date : `${month}-01`
@@ -40,97 +29,50 @@ export function MonthView({ month, date, today, activeId, byDay, onDate, onIncid
   }
 
   return (
-    <div className="flex h-full flex-col rounded-xl bg-paper">
-      <div className="grid grid-cols-7 border-b" aria-hidden>
-        {WEEKDAYS.map((w, i) => (
-          <div key={w} className={cn("py-1.5 text-center text-sm font-bold text-soft lg:px-2.5 lg:text-left", i === 0 && "text-sun", i === 6 && "text-sat")}>{w}</div>
-        ))}
+    <div className="flex min-h-0 flex-1 flex-col">
+      <div className="grid grid-cols-7 pb-1" aria-hidden>
+        {WEEKDAYS.map((w, i) => <span key={w} className={cn("px-2 text-sm font-semibold text-soft max-sm:text-center", i === 0 && "text-alert")}>{w}</span>)}
       </div>
-      <div ref={grid} onKeyDown={onKeyDown} className="grid flex-1 grid-cols-7" style={{ gridTemplateRows: `repeat(${weeks}, minmax(0, 1fr))` }}>
-        {cells.map((c, i) => {
-          const items = c.inMonth ? (byDay.get(c.date) ?? []) : []
+      <div ref={grid} onKeyDown={onKeyDown} className="grid flex-1 auto-rows-fr grid-cols-7 gap-[3px]">
+        {cells.map((c) => {
+          if (!c.inMonth) return <span key={c.date} />
+          const items = byDay.get(c.date) ?? []
+          const n = items.length
           const future = c.date > today
-          const selected = c.date === date
-          const room = items.length > 3 ? 2 : 3
           return (
-            <div
+            <button
               key={c.date}
+              type="button"
+              data-day={c.date}
+              tabIndex={c.date === tabDay ? 0 : -1}
+              disabled={future}
+              aria-current={c.date === today ? "date" : undefined}
+              aria-pressed={c.date === date}
+              aria-label={`${dayLabel(c.date)}, 사고 ${n}건`}
+              onClick={() => onDate(c.date)}
               className={cn(
-                "relative flex min-h-[76px] min-w-0 flex-col gap-1 border-line p-1 lg:min-h-[92px] lg:p-1.5",
-                i % 7 !== 6 && "border-r",
-                i < cells.length - 7 && "border-b",
-                selected && "bg-shade",
+                "flex min-h-[62px] min-w-0 flex-col rounded-md p-1.5 text-left transition-[filter] hover:brightness-[.97] sm:min-h-[104px] sm:p-2 dark:hover:brightness-125",
+                heat(n, DAY_STEPS),
+                future && "bg-paper/45 text-soft",
+                c.date === date && "outline-[3px] -outline-offset-[3px] outline-ink outline-solid",
               )}
             >
-              <button
-                type="button"
-                data-day={c.date}
-                tabIndex={c.date === tabDay ? 0 : -1}
-                disabled={future}
-                aria-current={c.date === today ? "date" : undefined}
-                aria-pressed={selected}
-                aria-label={`${dayLabel(c.date)}, 사고 ${items.length}건`}
-                onClick={() => onDate(c.date)}
-                className="absolute inset-0 -outline-offset-2"
-              />
-              <span
-                aria-hidden
-                className={cn(
-                  "pointer-events-none relative self-center text-[15px] leading-6 font-bold lg:self-start lg:px-1 lg:text-lg",
-                  c.weekday === 0 && "text-sun",
-                  c.weekday === 6 && "text-sat",
-                  (!c.inMonth || future) && "font-medium opacity-35",
-                  c.date === today && "rounded-md bg-ink px-1.5 text-paper opacity-100 lg:px-1.5",
+              <span className="flex w-full items-start justify-between gap-1 max-sm:flex-col">
+                <span className={cn("text-[13px] leading-5 font-semibold sm:text-[15px]", c.date === today && "rounded bg-ink px-1.5 text-paper")}>{c.day}</span>
+                {n > 0 && (
+                  <span className="text-[26px] leading-none font-black tracking-tight max-sm:self-end sm:text-[30px]">{n}<span className="ml-px text-xs font-bold sm:text-sm">건</span></span>
                 )}
-              >
-                {c.day}
               </span>
-              {items.length > 0 && (
-                <>
-                  <span aria-hidden className="pointer-events-none absolute top-2 right-2.5 hidden text-sm leading-6 font-bold text-soft lg:block">{items.length}건</span>
-                  <span aria-hidden className="pointer-events-none relative flex flex-wrap justify-center gap-0.5 lg:hidden">
-                    {items.slice(0, items.length > 4 ? 3 : 4).map((it) => {
-                      const Icon = category(it.category).icon
-                      return (
-                        <span key={it.id} className="grid size-[19px] place-items-center rounded-[5px] border-[1.5px]" style={stampStyle(it)}>
-                          <Icon className="size-[13px]" style={stampIcon(it)} />
-                        </span>
-                      )
-                    })}
-                    {items.length > 4 && <span className="grid h-[19px] place-items-center text-xs font-bold text-soft">+{items.length - 3}</span>}
-                  </span>
-                  <span aria-hidden className="pointer-events-none relative text-center text-xs leading-none font-bold text-soft lg:hidden">{items.length}건</span>
-                  <span className="relative hidden flex-col gap-[3px] lg:flex">
-                    {items.slice(0, room).map((it) => <Stamp key={it.id} incident={it} active={it.id === activeId} onClick={() => onIncident(it)} />)}
-                    {items.length > room && (
-                      <button type="button" tabIndex={-1} onClick={() => onDate(c.date)} className="rounded px-1.5 text-left text-[13px] font-bold text-soft hover:text-ink">+{items.length - room}</button>
-                    )}
-                  </span>
-                </>
+              {n > 0 && (
+                // 칸에 다 못 들어가는 이름은 옆 열로 넘어가 잘린다
+                <span aria-hidden className="mt-1 hidden min-h-0 w-full flex-1 basis-0 flex-col flex-wrap content-start overflow-hidden text-[13px] leading-[19px] sm:flex">
+                  {items.map((i) => <span key={i.id} className={cn("w-full truncate", i.severity === "major" ? "font-extrabold" : "font-medium")}>{i.org}</span>)}
+                </span>
               )}
-            </div>
+            </button>
           )
         })}
       </div>
     </div>
-  )
-}
-
-function Stamp({ incident: i, active, onClick }: { incident: Incident; active: boolean; onClick: () => void }) {
-  const Icon = category(i.category).icon
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      title={`${severityOf(severity(i)).label}: ${i.org} ${i.title}${i.status === "confirmed" ? "" : ` (${STATUS[i.status]})`}`}
-      style={stampStyle(i)}
-      className={cn(
-        "flex h-[25px] w-full min-w-0 items-center gap-1 rounded-[5px] border-[1.5px] px-1 text-left text-[13px] leading-none font-semibold hover:brightness-110",
-        active && "ring-2 ring-ink ring-offset-1 ring-offset-paper",
-      )}
-    >
-      <Icon className="size-3.5 shrink-0" style={stampIcon(i)} aria-hidden />
-      <span className="truncate py-1">{i.org}</span>
-    </button>
   )
 }

@@ -1,17 +1,16 @@
-import { useEffect, useMemo, useState } from "react"
-import { Drawer } from "vaul"
+import { useEffect, useMemo, useRef, useState } from "react"
 import { DayPanel } from "@/components/DayPanel"
 import { Filters } from "@/components/Filters"
-import { Header } from "@/components/Header"
 import { ListView } from "@/components/ListView"
-import { MonthStrip } from "@/components/MonthStrip"
+import { MonthNav } from "@/components/MonthNav"
 import { MonthView } from "@/components/MonthView"
-import { YearView } from "@/components/YearView"
+import { TopBar } from "@/components/TopBar"
 import { Button } from "@/components/ui/button"
-import { dayLabel, groupBy, matches, monthRange, newsDate, shiftMonth, todayKST } from "@/lib/calendar"
-import { bySeverity, severity } from "@/lib/severity"
+import { groupBy, matches, newsDate, shiftMonth, todayKST } from "@/lib/calendar"
+import { toCases } from "@/lib/severity"
 import { useAppState } from "@/lib/useAppState"
-import type { Incident, NewsFile, NewsItem } from "@/types"
+import { cn } from "@/lib/utils"
+import type { AssessmentFile, Case, Incident, NewsFile, NewsItem } from "@/types"
 
 const load = async <T,>(name: string): Promise<T> => {
   const r = await fetch(`${import.meta.env.BASE_URL}data/${name}.json`, { cache: "no-cache" })
@@ -20,7 +19,7 @@ const load = async <T,>(name: string): Promise<T> => {
 }
 
 export default function App() {
-  const [data, setData] = useState<{ incidents: Incident[]; news: NewsItem[] } | null>(null)
+  const [data, setData] = useState<{ incidents: Case[]; news: NewsItem[] } | null>(null)
   const [failed, setFailed] = useState(false)
   const [attempt, setAttempt] = useState(0)
 
@@ -29,8 +28,9 @@ export default function App() {
     Promise.all([
       load<Incident[]>("incidents"),
       load<NewsFile>("news").then((n) => n.items, () => []), // 뉴스가 없어도 달력은 뜬다
+      load<AssessmentFile>("assessments").catch(() => null),
     ]).then(
-      ([incidents, news]) => live && setData({ incidents: incidents.sort((a, b) => b.date.localeCompare(a.date) || bySeverity(a, b)), news }),
+      ([incidents, news, assessments]) => live && setData({ incidents: toCases(incidents, assessments), news }),
       () => live && setFailed(true),
     )
     return () => { live = false }
@@ -46,40 +46,27 @@ export default function App() {
   return data && <Calendar {...data} />
 }
 
-const wide = "(min-width: 1024px)"
-function useWide() {
-  const [on, set] = useState(() => matchMedia(wide).matches)
-  useEffect(() => {
-    const mq = matchMedia(wide)
-    const f = () => set(mq.matches)
-    mq.addEventListener("change", f)
-    return () => mq.removeEventListener("change", f)
-  }, [])
-  return on
-}
-
-function Calendar({ incidents, news }: { incidents: Incident[]; news: NewsItem[] }) {
+function Calendar({ incidents, news }: { incidents: Case[]; news: NewsItem[] }) {
   const today = useMemo(todayKST, [])
   const thisMonth = today.slice(0, 7)
   const [s, set] = useAppState(incidents, today)
-  const isWide = useWide()
-  const [sheet, setSheet] = useState(() => !!s.id)
+  const panel = useRef<HTMLElement>(null)
 
   const q = s.q.trim()
   const { shown, catCount, attackCount, levelCount, total } = useMemo(() => {
     const found = q ? incidents.filter((i) => matches(i, q)) : incidents
     const cat = (i: Incident) => !s.cats.length || s.cats.includes(i.category)
     const atk = (i: Incident) => !s.attacks.length || s.attacks.includes(i.attack)
-    const lev = (i: Incident) => !s.levels.length || s.levels.includes(severity(i))
+    const lev = (i: Case) => !s.levels.length || s.levels.includes(i.severity)
     const exceptCat = found.filter((i) => atk(i) && lev(i))
-    const count = <K,>(list: Incident[], f: (i: Incident) => K) =>
+    const count = <K,>(list: Case[], f: (i: Case) => K) =>
       list.reduce((m, i) => m.set(f(i), (m.get(f(i)) ?? 0) + 1), new Map<K, number>())
     return {
       shown: exceptCat.filter(cat),
       // 각 버튼의 숫자는 다른 필터만 적용한 결과
       catCount: count(exceptCat, (i) => i.category),
       attackCount: count(found.filter((i) => cat(i) && lev(i)), (i) => i.attack),
-      levelCount: count(found.filter((i) => cat(i) && atk(i)), severity),
+      levelCount: count(found.filter((i) => cat(i) && atk(i)), (i) => i.severity),
       total: exceptCat.length,
     }
   }, [incidents, q, s.cats, s.attacks, s.levels])
@@ -88,81 +75,77 @@ function Calendar({ incidents, news }: { incidents: Incident[]; news: NewsItem[]
   const byMonth = useMemo(() => groupBy(shown, (i) => i.date.slice(0, 7)), [shown])
   const newsByDay = useMemo(() => groupBy(news, newsDate), [news])
   const firstMonth = incidents.at(-1)?.date.slice(0, 7) ?? thisMonth
-  const months = useMemo(() => monthRange(firstMonth, thisMonth), [firstMonth, thisMonth])
 
   const view = q ? "list" : s.view
-  const yearly = view === "year"
-  const year = s.month.slice(0, 4)
-  const clamp = (m: string) => (m < firstMonth ? firstMonth : m > thisMonth ? thisMonth : m)
-
-  const dayIncidents = byDay.get(s.date) ?? []
-  const cur = shown.findIndex((i) => i.id === s.id)
-  const newer = cur >= 0 ? shown[cur - 1] : shown.findLast((i) => i.date > s.date)
-  const older = cur >= 0 ? shown[cur + 1] : shown.find((i) => i.date < s.date)
+  const dayNews = (newsByDay.get(s.date) ?? []).filter((n) => !s.cats.length || (n.category && s.cats.includes(n.category)))
 
   const pickDate = (date: string) => {
-    set({ date, id: null, month: clamp(date.slice(0, 7)) })
-    setSheet(true)
+    const month = date.slice(0, 7)
+    set({ date, id: null, month: month < firstMonth ? firstMonth : month })
+    // 좁은 화면에서는 사고 목록이 달력 아래에 있다
+    requestAnimationFrame(() => {
+      const top = panel.current?.getBoundingClientRect().top ?? 0
+      if (top > innerHeight * 0.75) panel.current?.scrollIntoView({ block: "end", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })
+    })
   }
-  const pick = (i: Incident) => {
-    set({ date: i.date, id: i.id, month: i.date.slice(0, 7) })
-    setSheet(true)
+  /** 달을 옮기면 그 달의 가장 최근 사고 날짜를 연다 */
+  const goMonth = (month: string) => {
+    if (month < firstMonth || month > thisMonth) return
+    set({ month, date: byMonth.get(month)?.[0].date ?? (month === thisMonth ? today : `${month}-01`), id: null, view: "month", q: "" })
   }
-  const goMonth = (month: string) => set({ month, view: "month", q: "" })
-
-  const panel = (
-    <DayPanel
-      date={s.date}
-      incidents={dayIncidents}
-      news={(newsByDay.get(s.date) ?? []).filter((n) => !s.cats.length || (n.category && s.cats.includes(n.category)))}
-      activeId={s.id}
-      prev={older ?? null}
-      next={newer ?? null}
-      onIncident={pick}
-    />
-  )
+  const goIncident = (i: Case) => {
+    const visible = shown.some((x) => x.id === i.id)
+    set({ id: i.id, date: i.date, month: i.date.slice(0, 7), view: "month", q: "", ...(visible ? {} : { cats: [], attacks: [], levels: [] }) })
+  }
+  const goToday = () => set({ date: today, month: thisMonth, id: null, q: "", view: "month" })
 
   return (
-    <div className="mx-auto flex min-h-dvh max-w-[1720px] flex-col gap-2.5 p-2.5 sm:p-4 lg:h-dvh lg:min-h-[680px]">
-      <Header
-        title={yearly ? `${year}년` : `${year}년 ${Number(s.month.slice(5))}월`}
-        count={yearly ? shown.filter((i) => i.date.startsWith(year)).length : (byMonth.get(s.month)?.length ?? 0)}
-        unit={yearly ? "해" : "달"}
-        canPrev={yearly ? year > firstMonth.slice(0, 4) : s.month > firstMonth}
-        canNext={yearly ? year < thisMonth.slice(0, 4) : s.month < thisMonth}
-        onStep={(n) => set({ month: clamp(shiftMonth(s.month, yearly ? n * 12 : n)), q: "", view: yearly ? "year" : "month" })}
-        onToday={() => set({ date: today, month: thisMonth, id: null, q: "", view: yearly ? "year" : "month" })}
-        view={view}
-        onView={(v) => set({ view: v, q: "" })}
-        q={s.q}
-        onSearch={(v) => set({ q: v })}
-      />
-      <Filters
-        cats={s.cats} attacks={s.attacks} catCount={catCount} attackCount={attackCount} levels={s.levels} levelCount={levelCount} total={total}
-        onCats={(cats) => set({ cats })} onAttacks={(attacks) => set({ attacks })} onLevels={(levels) => set({ levels })}
-      />
-      <div className="grid min-h-0 flex-1 gap-2.5 lg:grid-cols-[minmax(0,1fr)_minmax(320px,25vw)]">
-        <main className={yearly ? "min-h-0 lg:overflow-y-auto lg:rounded-xl" : "min-h-0"}>
-          {view === "month" && <MonthView month={s.month} date={s.date} today={today} activeId={s.id} byDay={byDay} onDate={pickDate} onIncident={pick} />}
-          {view === "year" && <YearView year={year} date={s.date} today={today} byDay={byDay} onDate={pickDate} onMonth={goMonth} />}
-          {view === "list" && <ListView incidents={shown} activeId={s.id} onIncident={pick} onReset={() => set({ q: "", cats: [], attacks: [], levels: [] })} />}
-        </main>
-        {isWide && <aside aria-label="선택한 날" className="min-h-0 overflow-hidden rounded-xl bg-paper">{panel}</aside>}
+    <div className="mx-auto flex min-h-dvh max-w-[1680px] flex-col gap-3 p-2.5 sm:p-4 lg:h-dvh lg:min-h-[640px]">
+      <TopBar view={view} onView={(v) => set({ view: v, q: "" })} q={s.q} onSearch={(v) => set({ q: v })} onHome={goToday} />
+      {/* 좁을 때: 달, 필터, 달력, 그날 사고 순서. xl 부터 필터가 왼쪽 줄로 간다 */}
+      <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] content-start gap-3 lg:content-stretch lg:grid-cols-[minmax(0,1fr)_minmax(320px,27%)] lg:grid-rows-[auto_auto_minmax(0,1fr)] xl:grid-cols-[180px_minmax(0,1fr)_minmax(340px,27%)] xl:grid-rows-[auto_minmax(0,1fr)] xl:gap-x-4">
+        {view === "month" && (
+          <div className="xl:col-start-2 xl:row-start-1">
+            <MonthNav month={s.month} first={firstMonth} last={thisMonth} byMonth={byMonth} onStep={(n) => goMonth(shiftMonth(s.month, n))} onMonth={goMonth} onToday={goToday} />
+          </div>
+        )}
+        <div className={cn("min-h-0 xl:col-span-1 xl:col-start-1 xl:row-span-2 xl:row-start-1", view === "list" && "lg:col-span-2")}>
+          <Filters
+            cats={s.cats} attacks={s.attacks} levels={s.levels} catCount={catCount} attackCount={attackCount} levelCount={levelCount} total={total}
+            onCats={(cats) => set({ cats })} onAttacks={(attacks) => set({ attacks })} onLevels={(levels) => set({ levels })}
+          />
+        </div>
+        {view === "month" ? (
+          <>
+            <main className="flex min-h-0 flex-col lg:overflow-y-auto xl:col-start-2 xl:row-start-2">
+              <MonthView month={s.month} date={s.date} today={today} byDay={byDay} onDate={pickDate} />
+            </main>
+            <aside ref={panel} aria-label="선택한 날" className="min-h-0 overflow-hidden rounded-xl bg-paper lg:col-start-2 lg:row-span-3 lg:row-start-1 xl:col-start-3 xl:row-span-2">
+              <DayPanel
+                date={s.date}
+                incidents={byDay.get(s.date) ?? []}
+                news={dayNews}
+                openId={s.id}
+                prev={shown.find((i) => i.date < s.date)?.date}
+                next={shown.findLast((i) => i.date > s.date)?.date}
+                onOpen={(id) => set({ id })}
+                onIncident={goIncident}
+                onDate={pickDate}
+              />
+            </aside>
+          </>
+        ) : (
+          <main className="min-h-0 lg:col-span-2 lg:row-span-2 lg:overflow-y-auto xl:col-start-2">
+            <ListView
+              incidents={shown}
+              openId={s.id}
+              onOpen={(i, open) => set({ id: open ? i.id : null, date: i.date, month: i.date.slice(0, 7) })}
+              onIncident={goIncident}
+              onReset={() => set({ q: "", cats: [], attacks: [], levels: [] })}
+            />
+          </main>
+        )}
       </div>
-      {view !== "list" && <MonthStrip months={months} month={s.month} byMonth={byMonth} onMonth={goMonth} />}
-
-      {!isWide && (
-        <Drawer.Root open={sheet} onOpenChange={setSheet}>
-          <Drawer.Portal>
-            <Drawer.Overlay className="fixed inset-0 z-40 bg-black/45" />
-            <Drawer.Content aria-describedby={undefined} className="fixed inset-x-0 bottom-0 z-50 flex h-[78dvh] flex-col rounded-t-2xl bg-paper pb-[env(safe-area-inset-bottom)] text-ink outline-none">
-              <Drawer.Handle className="mt-2.5 !bg-line" />
-              <Drawer.Title className="sr-only">{dayLabel(s.date)}</Drawer.Title>
-              <div className="min-h-0 flex-1">{panel}</div>
-            </Drawer.Content>
-          </Drawer.Portal>
-        </Drawer.Root>
-      )}
     </div>
   )
 }

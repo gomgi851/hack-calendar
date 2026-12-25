@@ -1,6 +1,5 @@
-import type { CSSProperties } from "react"
 import { CircleAlert, OctagonAlert, TriangleAlert, type LucideIcon } from "lucide-react"
-import type { CategoryId, Incident } from "@/types"
+import type { AssessmentFile, Case, CategoryId, Incident } from "@/types"
 
 export type Severity = "major" | "caution" | "minor"
 
@@ -9,6 +8,12 @@ export const SEVERITIES: { id: Severity; label: string; icon: LucideIcon }[] = [
   { id: "caution", label: "주의", icon: TriangleAlert },
   { id: "minor", label: "경미", icon: CircleAlert },
 ]
+/** 붉을수록 심각하다 */
+export const TAG: Record<Severity, string> = {
+  major: "bg-red text-white",
+  caution: "bg-heat-2 text-ink dark:text-white",
+  minor: "bg-shade text-soft",
+}
 export const severityOf = (id: Severity) => SEVERITIES.find((s) => s.id === id)!
 
 /** 돈과 신원 정보를 쥔 곳: 더 낮은 기준을 쓰고 '경미'를 주지 않는다 */
@@ -36,19 +41,16 @@ export function severity(i: Pick<Incident, "category" | "attack" | "affected" | 
 }
 
 const RANK: Record<Severity, number> = { major: 0, caution: 1, minor: 2 }
-export const bySeverity = (a: Incident, b: Incident) =>
-  RANK[severity(a)] - RANK[severity(b)] || (b.affected?.count ?? 0) - (a.affected?.count ?? 0)
+export const bySeverity = (a: Case, b: Case) =>
+  RANK[a.severity] - RANK[b.severity] || (b.affected?.count ?? 0) - (a.affected?.count ?? 0)
 
-/** 심각할수록 진하게: 중대는 꽉 찬 면, 주의는 옅은 면, 경미는 테두리만 */
-export function weight(level: Severity, solid: string, tone: string): CSSProperties {
-  if (level === "major") return { background: solid, borderColor: solid, color: "#fff" }
-  if (level === "caution")
-    return { background: `color-mix(in srgb, ${tone} 20%, var(--paper))`, borderColor: "transparent", color: "var(--ink)" }
-  return { background: "var(--paper)", borderColor: `color-mix(in srgb, ${tone} 55%, var(--paper))`, color: "var(--ink)" }
+/** 분류 결과를 사건에 합친다. 결과가 없는 사건은 위 규칙으로 매긴다 */
+export function toCases(incidents: Incident[], file: AssessmentFile | null): Case[] {
+  const cases = incidents.map((i): Case => {
+    const a = file?.items[i.id]
+    return { ...i, severity: a?.severity ?? severity(i), reasons: (a?.reasons ?? []).flatMap((r) => file?.criteria[r] ?? []), similar: [] }
+  })
+  const byId = new Map(cases.map((c) => [c.id, c]))
+  for (const c of cases) c.similar = (file?.items[c.id]?.similar ?? []).flatMap((id) => byId.get(id) ?? [])
+  return cases.sort((a, b) => b.date.localeCompare(a.date) || bySeverity(a, b))
 }
-export const stampStyle = (i: Incident): CSSProperties => {
-  const s = weight(severity(i), `var(--${i.category})`, `var(--${i.category}-i)`)
-  return i.status === "claimed" ? { ...s, borderColor: `var(--${i.category}-i)`, borderStyle: "dashed" } : s
-}
-export const stampIcon = (i: Incident): CSSProperties | undefined =>
-  severity(i) === "major" ? undefined : { color: `var(--${i.category}-i)` }

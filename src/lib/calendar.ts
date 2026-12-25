@@ -53,7 +53,7 @@ export const dayLabel = (date: string) => {
 export function affectedLabel(a: NonNullable<Incident["affected"]>) {
   const n =
     a.count >= 10000
-      ? new Intl.NumberFormat("ko-KR", { notation: "compact", maximumFractionDigits: a.count >= 1e8 ? 1 : 0 }).format(a.count)
+      ? new Intl.NumberFormat("ko-KR", { notation: "compact", maximumFractionDigits: a.count >= 1e8 || a.count < 1e5 ? 1 : 0, roundingMode: "trunc" }).format(a.count)
       : a.count.toLocaleString("ko-KR")
   return `${n} ${a.unit}`
 }
@@ -62,3 +62,9 @@ export function matches(i: Incident, q: string) {
   const text = `${i.org} ${i.title} ${i.summary}`.toLowerCase()
   return q.toLowerCase().split(/\s+/).every((w) => text.includes(w))
 }
+
+/** 건수가 많을수록 진한 칸. 0~4 단계, 경계값은 각 단계의 시작 건수 */
+const HEAT = ["bg-paper", "bg-heat-1", "bg-heat-2", "bg-heat-3", "bg-heat-4 text-white"]
+export const heat = (n: number, steps: number[]) => HEAT[steps.filter((s) => n >= s).length]
+export const DAY_STEPS = [1, 3, 5, 7]
+export const MONTH_STEPS = [1, 5, 20, 50]

@@ -30,5 +30,5 @@ npm run dev
 
 - [big-calendar](https://github.com/lramos33/big-calendar) (MIT): 월간 달력 칸 계산과 배치. [라이선스](licenses/big-calendar.txt)
 - [shadcn/ui](https://github.com/shadcn-ui/ui) (MIT): 버튼 구조
-- [Radix UI](https://github.com/radix-ui/primitives), [Vaul](https://github.com/emilkowalski/vaul), [date-fns](https://github.com/date-fns/date-fns) (MIT), [Lucide](https://github.com/lucide-icons/lucide) (ISC)
+- [Radix UI](https://github.com/radix-ui/primitives), [date-fns](https://github.com/date-fns/date-fns) (MIT), [Lucide](https://github.com/lucide-icons/lucide) (ISC)
 - [Wanted Sans](https://github.com/wanteddev/wanted-sans) (OFL 1.1)

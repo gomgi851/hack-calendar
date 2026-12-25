@@ -27,5 +27,3 @@ export const STATUS: Record<Status, string> = {
 }
 export const category = (id: CategoryId) => CATEGORIES.find((c) => c.id === id)!
 export const attack = (id: AttackType) => ATTACKS.find((a) => a.id === id)!
-export const fill = (id: CategoryId) => `var(--${id})`
-export const iconColor = (id: CategoryId) => `var(--${id}-i)`

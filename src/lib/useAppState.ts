@@ -3,7 +3,7 @@ import type { AttackType, CategoryId, Incident } from "@/types"
 import { ATTACKS, CATEGORIES } from "./meta"
 import { SEVERITIES, type Severity } from "./severity"
 
-export type View = "month" | "year" | "list"
+export type View = "month" | "list"
 export interface AppState {
   view: View
   /** YYYY-MM */
@@ -27,7 +27,7 @@ function read(incidents: Incident[], today: string): AppState {
   const v = p.get("v")
   const list = (name: string) => p.get(name)?.split(",") ?? []
   return {
-    view: v === "year" || v === "list" ? v : "month",
+    view: v === "list" ? v : "month",
     month: date.slice(0, 7),
     date,
     id: hit?.id ?? null,

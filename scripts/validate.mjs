@@ -41,8 +41,7 @@ export function validate(incidents, news, now = Date.now()) {
   }
   rows(incidents, "incidents.json", (v, p) => {
     day(v.date, p + ".date")
-    check(string(v.id) && /^\d{4}-\d\d-\d\d-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(v.id) &&
-      v.id.startsWith(v.date + "-"), p + ".id", "공개일-영문슬러그 필요")
+    check(string(v.id) && /^\d{4}-\d\d-\d\d-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(v.id), p + ".id", "날짜-영문슬러그 필요")
     for (const key of ["org", "summary", "title"]) check(string(v[key]), p + "." + key)
     if (string(v.summary)) check(v.summary.split(/[.!?。！？]+(?:\s+|$)/u).filter(Boolean).length <= 2,
       p + ".summary", "2문장 초과")

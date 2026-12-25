@@ -1,1 +1,4120 @@
-[]
+[
+  {
+    "id": "2026-12-25-naver-cloud",
+    "org": "네이버클라우드",
+    "category": "other",
+    "attack": "intrusion",
+    "date": "2026-12-25",
+    "occurredAt": "2026-12-23",
+    "title": "사이버 침해사고 신고, 관계기관 조사 착수",
+    "summary": "12월 23일 침해사고가 발생해 24일 개인정보보호위원회에 신고했다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-customs",
+    "org": "관세청",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-25",
+    "occurredAt": null,
+    "title": "여행자 세관신고 웹 뚫려 약 86만 명 정보 유출",
+    "summary": "이름과 생년월일, 여권번호 앞 3자리, 일부 신고 내역이 빠져나갔다. 관세청은 AI를 쓴 해킹으로 보고 있다.",
+    "affected": {
+      "count": 860000,
+      "unit": "명"
+    },
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+        "publisher": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148243",
+        "publishedAt": "2026-12-25"
+      },
+      {
+        "title": "관세청, 세관 신고 웹사이트 해킹…여행객 약 86만 명 개인 정보 유출 : 네이트 뉴스",
+        "publisher": "네이트 뉴스",
+        "url": "https://news.nate.com/view/20261225n09526",
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-yonsei-2",
+    "org": "연세대",
+    "category": "education",
+    "attack": "ransomware",
+    "date": "2026-12-24",
+    "occurredAt": null,
+    "title": "두 달 만에 다시 공격받아 홈페이지 접속 불가",
+    "summary": "랜섬웨어로 추정되는 공격으로 홈페이지와 학사정보시스템이 멈췄다. 일부 구성원의 개인정보 유출 가능성도 안내했다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-kdu",
+    "org": "극동대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-24",
+    "occurredAt": null,
+    "title": "입시·생활관 자료 11만여 건 추가 유출 정황",
+    "summary": "입시시스템과 생활관 명단이 새어 나간 것으로 추정되며 주민등록번호도 들어 있다.",
+    "affected": {
+      "count": 117132,
+      "unit": "건"
+    },
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-woongjin",
+    "org": "웅진",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-24",
+    "occurredAt": "2026-12-10",
+    "title": "지주사 전·현직 임직원 정보 유출",
+    "summary": "이름과 사번, 일부 회사 이메일 주소가 유출됐다. 전체 규모는 공개되지 않았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "웅진그룹, 계열사 이어 지주사까지 뚫려···임직원 성명·사번 유출",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029727",
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-snuh",
+    "org": "서울대병원",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-12-24",
+    "occurredAt": "2026-12-12",
+    "title": "카드결제 위탁업체 해킹으로 환자 정보 유출",
+    "summary": "올해 1~3월과 8월에 카드로 결제한 일부 환자의 환자번호와 암호화된 카드번호가 유출됐다. 진료정보는 포함되지 않았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "\"서울대병원서 결제했다면 확인하세요\"…1~3월·8월 환자정보 유출",
+        "publisher": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261224001089",
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-kfb",
+    "org": "은행연합회",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-24",
+    "occurredAt": null,
+    "title": "대출모집인 조회 시스템 뚫려 5만9000명 유출",
+    "summary": "대출모집인의 이름과 주민등록번호, 휴대전화번호, 계약 금융회사명이 유출됐다.",
+    "affected": {
+      "count": 59000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "대출모집인 5만9000명 개인정보 유출…주민등록번호도 털렸다",
+        "publisher": "한국경제",
+        "url": "https://www.hankyung.com/article/202612240412i",
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-glowpick",
+    "org": "글로우픽",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-24",
+    "occurredAt": "2026-11-09",
+    "title": "회원 계정 117만여 개 유출, 44일 만에 파악",
+    "summary": "관리자 시스템에 외부인이 접근해 이름과 연락처, 주소, 암호화된 비밀번호 등을 조회했다.",
+    "affected": {
+      "count": 1176994,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "글로우픽, 회원 계정 117만개 개인정보 유출⋯44일 만에 인지",
+        "publisher": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2665315",
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-career-net",
+    "org": "커리어",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-12-24",
+    "occurredAt": null,
+    "title": "취업포털 커리어·C16 개인정보 유출 확인",
+    "summary": "취업포털 커리어와 C16에서 유출이 확인됐다. 건라의 50GB 탈취 주장과 연관성은 확인되지 않았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
+        "publishedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-watcha",
+    "org": "왓챠",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-23",
+    "occurredAt": "2026-12-21",
+    "title": "선물하기 기능 취약점으로 694명 정보 유출",
+    "summary": "선물 메시지와 결제금액 등 선물하기 정보 1289건이 조회됐고 회원 1명의 계정도 뚫렸다.",
+    "affected": {
+      "count": 694,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "OTT '왓챠' 뚫렸다…선물하기 정보·회원 계정 유출",
+        "publisher": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026122410364901185",
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-mofa-call",
+    "org": "외교부",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-23",
+    "occurredAt": null,
+    "title": "영사콜센터 상담시스템 침입, 직원 210명 유출",
+    "summary": "전·현직 상담관 등의 이름과 아이디, 암호화된 비밀번호, 전화번호가 유출됐다.",
+    "affected": {
+      "count": 210,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "외교부 영사안전콜센터 해킹 당해…직원 210명 아이디·전화번호 등 유출",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261223_0003921678",
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-kt-cloud",
+    "org": "KT클라우드",
+    "category": "telecom",
+    "attack": "leak",
+    "date": "2026-12-23",
+    "occurredAt": "2026-12-18",
+    "title": "업무 서비스 고객 이메일 7만7000건 무단 조회",
+    "summary": "SQL 인젝션 공격으로 고객 정보가 조회됐다. 회사는 외부 전송은 차단해 파일 반출이 없었다고 밝혔다.",
+    "affected": {
+      "count": 77000,
+      "unit": "건"
+    },
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "KT클라우드 “고객정보 무단 조회 확인…파일 반출은 없어”",
+        "publisher": "마이데일리",
+        "url": "https://www.mydaily.co.kr/page/view/2026122318550450113",
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-homeplus",
+    "org": "홈플러스",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-23",
+    "occurredAt": "2026-12-20",
+    "title": "임직원 8700명 개인정보 유출",
+    "summary": "사내 정보시스템에 외부인이 접근해 이름과 생년월일, 휴대전화번호 등을 빼냈다.",
+    "affected": {
+      "count": 8700,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "홈플러스 임직원 개인정보 유출…8700명 달해",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261223_0003921959",
+        "publishedAt": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-niied",
+    "org": "국립국제교육원",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-22",
+    "occurredAt": null,
+    "title": "한국유학종합시스템 회원 정보 유출",
+    "summary": "외국인 유학생이 쓰는 한국유학종합시스템이 공격받았다. 피해 회원 수는 공개되지 않았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210440",
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-ikea",
+    "org": "이케아",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-22",
+    "occurredAt": "2026-10-09",
+    "title": "후기 관리 업체 해킹으로 국내 고객 정보 유출",
+    "summary": "외부 업체 욧포의 시스템이 뚫려 2020~2023년 후기를 쓴 고객의 이름과 이메일이 내려받아졌다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "상품 후기 남겼을 뿐인데…이케아, 한국 고객도 개인정보 털렸다",
+        "publisher": "피플워치",
+        "url": "https://www.peoplewatch.co.kr/article/view/ppw202612220006",
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-catchtable",
+    "org": "캐치테이블",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-22",
+    "occurredAt": "2026-12-19",
+    "title": "매장 관리자 계정 탈취로 고객 명단 유출",
+    "summary": "비밀번호를 무작위로 대입해 매장 계정에 들어간 뒤 고객의 이름과 전화번호, 방문 횟수를 내려받았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "캐치테이블도 당했다…",
+        "publisher": "전자신문",
+        "url": "https://www.etnews.com/20261222000434",
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-upstage",
+    "org": "업스테이지",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-12-21",
+    "occurredAt": "2026-12-11",
+    "title": "개발자 포털 이용자 약 1% 정보 유출",
+    "summary": "사내 운영용 사이트를 통해 내부 시스템이 뚫려 회원정보와 결제 기록 일부가 노출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
+        "publisher": "지디넷코리아",
+        "url": "https://zdnet.co.kr/view/?no=20261221204251",
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-hyundai-motor-sec",
+    "org": "현대차증권",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-21",
+    "occurredAt": "2026-12-18",
+    "title": "모바일 홈페이지 공격에 고객 1만9225명 유출",
+    "summary": "실명확인번호와 계좌비밀번호 등 11개 항목이 유출됐다. 회사는 민감정보가 암호화돼 있었다고 밝혔다.",
+    "affected": {
+      "count": 19225,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "증권업계 연쇄 해킹 피해···현대차증권, 고객 1만9225명 정보 유출",
+        "publisher": "뉴스웨이",
+        "url": "https://www.newsway.co.kr/news/view?ud=2026122114593937127",
+        "publishedAt": "2026-12-21"
+      },
+      {
+        "title": "현대차증권도 뚫렸다…금융권 연쇄 해킹 속수무책",
+        "publisher": "포쓰저널",
+        "url": "http://www.4th.kr/news/articleView.html?idxno=2124633",
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-hankyung",
+    "org": "한경닷컴",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-12-21",
+    "occurredAt": "2026-12-18",
+    "title": "통합회원 시스템 침입, 회원 ID 유출",
+    "summary": "통합회원 관리 시스템에서 회원 ID와 이메일 주소, 휴대전화번호 등이 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "언론사 또 ‘해킹 경보’…한경닷컴, 회원 정보유출 개별 통지중",
+        "publisher": "디지털타임스",
+        "url": "https://www.dt.co.kr/article/12101706",
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-khnp",
+    "org": "한수원",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-20",
+    "occurredAt": "2026-12-12",
+    "title": "전·현직 임직원 약 1만7000명 정보 유출",
+    "summary": "공급자관리시스템의 인증 허점으로 이름과 사번, 소속 부서가 조회됐다. 원전 운영에는 영향이 없다고 밝혔다.",
+    "affected": {
+      "count": 16993,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한수원 전·현직 1만7000명 개인정보 유출…\"원전 운영 영향 없어\"",
+        "publisher": "이데일리",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01886006645680488&mediaCodeNo=257",
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-hrdk",
+    "org": "산업인력공단",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-20",
+    "occurredAt": "2026-12-18",
+    "title": "NCS·직무능력은행에서 8만839명 유출",
+    "summary": "정상 인증을 거치지 않은 접근으로 이용자의 주소와 전화번호 등이 유출됐다.",
+    "affected": {
+      "count": 80839,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "산업인력공단서 8만여명 개인정보 유출…주소·전화번호 등",
+        "publisher": "중앙일보",
+        "url": "https://www.joongang.co.kr/article/25489200",
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-teps",
+    "org": "서울대 텝스",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-19",
+    "occurredAt": "2026-12-14",
+    "title": "시험 홈페이지 회원 정보 유출로 사이트 폐쇄",
+    "summary": "약 58시간 동안 이어진 침입으로 아이디와 이름, 생년월일, 휴대전화번호가 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
+        "publisher": "보안뉴스",
+        "url": "https://www.boannews.com/media/view.asp?idx=148111",
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-nonghyup-mall",
+    "org": "농협몰",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-19",
+    "occurredAt": "2026-12-10",
+    "title": "회원 비밀번호·카드·계좌 정보 유출",
+    "summary": "암호화된 비밀번호와 카드번호, 계좌 등이 유출 가능 항목으로 안내됐다. 암호를 푸는 키는 유출되지 않았다고 밝혔다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "농협몰 해킹으로 개인정보 유출···비밀번호·카드·계좌·CI 등 무더기 노출",
+        "publisher": "글로벌이코노믹",
+        "url": "https://www.globale.co.kr/news/articleView.html?idxno=42357",
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-kyobo-paper",
+    "org": "교보문고 학술논문",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-19",
+    "occurredAt": null,
+    "title": "학회 홈페이지 회원 정보 유출",
+    "summary": "이름과 전화번호, 이메일 등 11개 항목이 유출됐고 일부 비밀번호는 평문이었다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "교보문고 학술논문 서비스 해킹…한국고고학회 등 학회 회원 개인정보 유출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-kwater",
+    "org": "한국수자원공사",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-19",
+    "occurredAt": null,
+    "title": "인사·조달·수도 시스템에서 1만6602명 유출",
+    "summary": "인사·전자조달에서 유출이 확인됐고 지방상수도는 유출 정황이다. 단순 합계 1만6602명 중 85명은 주민등록번호가 유출됐다.",
+    "affected": {
+      "count": 16602,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한국수자원공사, 인사 8천·조달 7천여 명 개인정보 유출",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029384",
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-ssi-plus",
+    "org": "상상인플러스저축은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-18",
+    "occurredAt": null,
+    "title": "통장 비밀번호와 계좌번호까지 유출",
+    "summary": "자체 앱을 노린 공격으로 이름과 계좌번호, 통장 비밀번호 네 자리가 유출됐다. 11월 30일에도 별도의 유출을 공지했다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "상상인플러스저축은행도 해킹…통장 비밀번호까지 유출",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261218119000002",
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-sabangnet",
+    "org": "사방넷",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-18",
+    "occurredAt": "2026-12-16",
+    "title": "쇼핑몰 관리 서비스에서 주문정보 유출",
+    "summary": "API 인증키를 빼앗겨 받는 사람의 이름과 전화번호, 주소가 담긴 주문정보가 내려받아졌다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독] 다우기술 ‘사방넷’서 개인정보 유출… API 인증키 탈취당해",
+        "publisher": "조선비즈",
+        "url": "https://biz.chosun.com/it-science/ict/2026/12/18/ZGSFXXYPFZHD7L5IR3Z65TVTUY/",
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-myongji-hospital",
+    "org": "명지병원",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-12-18",
+    "occurredAt": null,
+    "title": "일부 환자 검사 목록과 예약 일시 유출",
+    "summary": "병원 모바일 프로그램을 통해 유출됐다. 검사 결과값은 포함되지 않았다고 밝혔다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "명지병원, 일부 환자 검사목록·예약일시 유출···원인 조사 중",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029379",
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-mois-ai-lab",
+    "org": "행정안전부",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-18",
+    "occurredAt": "2026-10-13",
+    "title": "AI 정부 실험실 저장소 공격, 과제 69개 유출",
+    "summary": "공무원이 만든 개발 산출물을 모아 둔 저장소가 공격받았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "행안부 'AI 정부 실험실' 해킹…개발과제 69개 유출",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261218_0003915151",
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-khu",
+    "org": "경희대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-18",
+    "occurredAt": "2026-12-11",
+    "title": "학사 시스템 뚫려 주민번호 등 17개 항목 유출",
+    "summary": "재학생과 졸업생, 외국인 유학생의 정보가 유출됐다. 규모는 조사 중이다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "경희대 학사 시스템 뚫렸다…주민번호 등 17개 항목 유출",
+        "publisher": "중앙일보",
+        "url": "https://www.joongang.co.kr/article/25488898",
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-hancom-with",
+    "org": "한컴위드",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-12-18",
+    "occurredAt": "2026-11-25",
+    "title": "보안기업 이메일 백업 서버에서 2만5903건 유출",
+    "summary": "이메일 백업 서버 2만5903건 외에 홈페이지 문의 정보 158건도 유출됐다. 두 집계의 중복 여부는 불명이다.",
+    "affected": {
+      "count": 25903,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210358",
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-fsb",
+    "org": "저축은행중앙회",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-18",
+    "occurredAt": "2026-11-28",
+    "title": "광고심의시스템 해킹, 직원 정보 유출",
+    "summary": "저축은행 광고 담당 직원의 소속과 이메일, 휴대전화번호가 유출됐다. 고객 정보는 유출되지 않았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "저축은행중앙회 광고심의시스템 해킹… 직원 개인정보 유출",
+        "publisher": "IT조선",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003789",
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-dongsung-pharm",
+    "org": "동성제약",
+    "category": "medical",
+    "attack": "ransomware",
+    "date": "2026-12-18",
+    "occurredAt": null,
+    "title": "랜섬웨어 감염, 4월 정보 유출도 확인",
+    "summary": "파일서버 감염을 조사하다 4월에도 파일이 빠져나간 사실이 드러났다. 임직원 주민등록번호가 포함됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "동성제약, 이용자·임직원 개인정보 유출…임직원 주민번호 포함",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029386",
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-woori-bank",
+    "org": "우리은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-17",
+    "occurredAt": null,
+    "title": "제휴서비스 신청 시스템에서 1만4175건 유출",
+    "summary": "은행 직원 1만3437건과 제휴 신청인 738건의 이름과 연락처가 유출됐다. 뱅킹 시스템은 공격 대상이 아니었다.",
+    "affected": {
+      "count": 14175,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "우리도 1.4만건 유출… 4대 은행 결국 다 해킹 피해",
+        "publisher": "디지털타임스",
+        "url": "https://www.dt.co.kr/article/12101200",
+        "publishedAt": "2026-12-17"
+      },
+      {
+        "title": "우리은행·SC제일은행도 뚫렸다…개인정보 1만4천건 유출(종합2보)",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261217100152002",
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-tmoney-mobility",
+    "org": "티머니모빌리티",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-12-17",
+    "occurredAt": "2026-12-14",
+    "title": "결제 관리 웹과 그룹웨어에서 고객 정보 유출",
+    "summary": "1차 공지 사흘 뒤 그룹웨어에서도 추가 유출이 확인됐고 주민등록번호와 계좌번호가 포함됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "티머니모빌리티, 모바일 그룹웨어 추가 유출···주민번호·계좌 포함",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029403",
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-sc-bank",
+    "org": "SC제일은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-17",
+    "occurredAt": "2026-12-13",
+    "title": "인터넷뱅킹 부가서비스에서 236명 계좌 유출",
+    "summary": "이용자 번호와 입출금 계좌번호가 유출됐고, 이미 떠돌던 주민등록번호가 공격에 쓰였다.",
+    "affected": {
+      "count": 236,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "우리은행·SC제일은행도 뚫렸다…개인정보 1만4천건 유출(종합2보)",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261217100152002",
+        "publishedAt": "2026-12-17"
+      },
+      {
+        "title": "SC제일은행 본인인증 허점…유출 주민번호로 계좌정보 탈취·출금 시도",
+        "publisher": "1코노미뉴스",
+        "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52269",
+        "publishedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-qanda",
+    "org": "콴다",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-17",
+    "occurredAt": null,
+    "title": "학습 앱 회원 12만4748명 유출",
+    "summary": "첫 공지의 9490명에 11만5258명이 더해졌다. 학교와 학년, AI 튜터 대화 내용이 유출됐다.",
+    "affected": {
+      "count": 124748,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "AI 학습 플랫폼 콴다, 11.5만명 추가 정보 유출⋯피해 규모 13배로",
+        "publisher": "아이뉴스24",
+        "url": "http://www.inews24.com/view/9991647",
+        "publishedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-smilegate",
+    "org": "스마일게이트",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-16",
+    "occurredAt": "2026-12-13",
+    "title": "게임 플랫폼 스토브 등에서 6953건 유출",
+    "summary": "입점사와 회원의 이메일 주소, 회원번호가 조회됐다. 결제 정보는 포함되지 않았다.",
+    "affected": {
+      "count": 6953,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "스마일게이트, 개인정보 6953건 유출…'스토브' 입점사·회원정보 등(종합)",
+        "publisher": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026121616482812910",
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-poom",
+    "org": "아트박스 품",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-15",
+    "occurredAt": "2026-12-09",
+    "title": "온라인몰 회원 약 4만6000명 유출",
+    "summary": "웹 방화벽을 우회한 접근으로 이름과 아이디, 휴대전화번호가 유출됐다.",
+    "affected": {
+      "count": 46000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "아트박스 쇼핑몰 품(POOM), 4만 6천 명 개인정보 유출",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029034",
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-dcb",
+    "org": "부산디자인진흥원",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-15",
+    "occurredAt": "2026-12-01",
+    "title": "디자인 플랫폼 회원 1만5117명 유출",
+    "summary": "파일 내려받기 기능의 취약점으로 경력 증빙과 사업자등록증도 빠져나갔다.",
+    "affected": {
+      "count": 15117,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "부산디자인진흥원 온라인 플랫폼 해킹…회원 1만5117명 개인정보 유출",
+        "publisher": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2661325",
+        "publishedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-k-eta",
+    "org": "법무부",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-14",
+    "occurredAt": "2026-12-13",
+    "title": "전자여행허가 사이트에서 외국인 1만2000명 유출",
+    "summary": "K-ETA 홈페이지의 보안 취약점을 노린 공격이었다.",
+    "affected": {
+      "count": 12000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "개인정보 또 털렸다…이번엔 법무부 ‘전자여행허가’ 사이트",
+        "publisher": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612142149005",
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-hanmi",
+    "org": "한미약품",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-12-14",
+    "occurredAt": "2026-12-10",
+    "title": "그룹 3사 해킹, 건강정보 유출 가능성",
+    "summary": "주민등록번호와 계좌번호, 건강·의료 정보까지 유출 가능 항목에 들어 있다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한미약품그룹 해킹…주민번호·건강정보까지 유출 가능성",
+        "publisher": "동아일보",
+        "url": "https://www.donga.com/news/Economy/article/all/20261214/135199760/1",
+        "publishedAt": "2026-12-14"
+      },
+      {
+        "title": "한미사이언스 개인정보 유출···주민번호·계좌·의료정보 포함",
+        "publisher": "서울파이낸스",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=645770",
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-nice-ict",
+    "org": "나이스정보통신",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-13",
+    "occurredAt": "2026-12-09",
+    "title": "결제망 사업자에서 4만5980건 유출",
+    "summary": "가맹점 부가서비스와 단말기 관리 시스템이 침해돼 가맹점과 임직원 정보가 유출됐다.",
+    "affected": {
+      "count": 45980,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "나이스정보통신, 해킹으로 개인정보 4만5,980건 유출…임직원 ID·비밀번호까지",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210213",
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-pulmuone",
+    "org": "풀무원",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-12",
+    "occurredAt": "2026-12-09",
+    "title": "공식몰 고객 57만 명 유출",
+    "summary": "주소와 연락처에 더해 공동현관 비밀번호 5800여 건도 유출됐다.",
+    "affected": {
+      "count": 570000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호 5800여건 포함",
+        "publisher": "뉴스로드",
+        "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69425",
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-goodoc-dump",
+    "org": "굿닥",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-12-12",
+    "occurredAt": null,
+    "title": "환자 예약정보 580만 건 공개 주장",
+    "summary": "다크웹에 의료기관 64곳의 예약정보를 공개한다는 글이 올라왔다. 중복 기록이 많아 피해자 수로 볼 수는 없다.",
+    "affected": null,
+    "status": "claimed",
+    "sources": [
+      {
+        "title": "[단독] 굿닥 해킹 데이터 580만 건 다크웹 무료 공개 정황…64개 의료기관 예약정보·주민등록번호까지",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210202",
+        "publishedAt": "2026-12-12"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-kia-shop",
+    "org": "기아샵",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-11",
+    "occurredAt": "2026-12-04",
+    "title": "클라우드 업체 해킹 여파로 90만 명 유출",
+    "summary": "운영사가 쓰는 클라우드 설비를 통해 서버가 뚫려 회원정보와 차대번호가 유출됐다.",
+    "affected": {
+      "count": 900000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "NHN클라우드 해킹 여파…기아샵 고객 90만명 개인정보 유출",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261211_0003906068",
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-gangnam-unni-2",
+    "org": "강남언니",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-12-11",
+    "occurredAt": "2026-07-02",
+    "title": "시술 상담 정보 등 172만 명 추가 유출",
+    "summary": "9월 사고를 조사하다 7월 유출이 뒤늦게 확인됐다. 시술 정보와 사진도 포함됐다.",
+    "affected": {
+      "count": 1720000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독] \"시술 사진 또 털렸다\"…강남언니, 172만명 피해",
+        "publisher": "한스경제",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893119",
+        "publishedAt": "2026-12-11"
+      },
+      {
+        "title": "[차가운 강남언니②] 유출 터지자 해킹 상담 창구 셧다운…강남언니의 침묵",
+        "publisher": "한스경제",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894359",
+        "publishedAt": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-cu",
+    "org": "CU",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-11",
+    "occurredAt": null,
+    "title": "고객센터 개인정보 497건 유출",
+    "summary": "이름과 휴대전화번호, 이메일 등이 유출됐다.",
+    "affected": {
+      "count": 497,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "CU 고객센터 개인정보 497건 유출…성명·휴대전화번호·이메일 등",
+        "publisher": "뉴스1",
+        "url": "https://www.news1.kr/industry/distribution/6384210",
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-ssu",
+    "org": "숭실대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-10",
+    "occurredAt": null,
+    "title": "클라우드 업체 침해로 3만1718명 유출",
+    "summary": "연구실 안전관리 등 두 시스템의 학생과 졸업생, 교직원 정보가 유출됐다.",
+    "affected": {
+      "count": 31718,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "숭실대, 클라우드 인프라 침해로 3만 1,718명 개인정보 유출",
+        "publisher": "글로벌이코노믹",
+        "url": "https://www.globale.co.kr/news/articleView.html?idxno=42175",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-seoultech",
+    "org": "서울과기대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-10",
+    "occurredAt": "2026-12-04",
+    "title": "통합정보시스템 뚫려 학생 996명 유출",
+    "summary": "주민등록번호와 학번, 주소, 계좌번호가 유출됐다.",
+    "affected": {
+      "count": 996,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "서울과기대, 학생 996명 개인정보 유출…\"학번부터 계좌번호까지\"",
+        "publisher": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261210001198",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-lotte-on",
+    "org": "롯데온",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-10",
+    "occurredAt": "2026-12-05",
+    "title": "고객 714만 명 개인정보 유출",
+    "summary": "환불계좌가 함께 유출됐을 가능성도 있다.",
+    "affected": {
+      "count": 7140000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "롯데온, 고객 714만명 개인정보 유출…환불계좌 유출 가능성도",
+        "publisher": "뉴스1",
+        "url": "https://www.news1.kr/industry/distribution/6382842",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-coway",
+    "org": "코웨이",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-10",
+    "occurredAt": "2026-12-08",
+    "title": "판매인용 주문 시스템에서 고객 7만8000명 유출",
+    "summary": "인증 취약점을 이용해 정상 조회처럼 위장하고 고객 목록을 모았다.",
+    "affected": {
+      "count": 78000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "코웨이 고객 7만8천명 정보 유출…\"경로 즉각 차단·피해 예방\"",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261210140400030",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-court",
+    "org": "법원행정처",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-10",
+    "occurredAt": "2026-12-07",
+    "title": "비공개 판례 21건 열람, 29명 실명 유출",
+    "summary": "판례 검색 서비스의 우회 경로로 비공개 판례가 열람돼 29명의 이름과 1명의 형 선고 내역이 유출됐다.",
+    "affected": {
+      "count": 29,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "대법원 비공개 판례 데이터 21건 유출…29명 성명·형선고 내역 노출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210176",
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-tplus",
+    "org": "티플러스",
+    "category": "telecom",
+    "attack": "leak",
+    "date": "2026-12-09",
+    "occurredAt": "2026-12-04",
+    "title": "알뜰폰 회원 1234명 유출",
+    "summary": "이름과 생년월일, 주소, 휴대전화번호 등이 유출됐다.",
+    "affected": {
+      "count": 1234,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독] 알뜰폰 업계 줄줄이 뚫렸다...열흘 새 5개사 개인정보 유출",
+        "publisher": "아이뉴스24",
+        "url": "https://www.inews24.com/view/2035946",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-soop",
+    "org": "SOOP",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-09",
+    "occurredAt": "2026-12-06",
+    "title": "이용자 668명 개인정보 유출",
+    "summary": "시스템 보안 취약점을 악용한 공격이었고 연동용 인증 토큰을 무효화했다.",
+    "affected": {
+      "count": 668,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "SOOP 해킹에 668명 개인정보 유출…연동용 토큰 무효화(종합)",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261209109051017",
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-seoul-health",
+    "org": "서울시 통합건강증진사업지원단",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-09",
+    "occurredAt": "2026-12-02",
+    "title": "탈퇴 회원까지 전체 회원 2832명 유출",
+    "summary": "관리자 계정으로 회원 목록을 내려받고 며칠 뒤 데이터베이스와 백업 파일도 빼냈다.",
+    "affected": {
+      "count": 2832,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독] 서울시 통합건강증진사업지원단 해킹, 탈퇴 회원 포함 2,832명 개인정보 유출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210124",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-ksa-school",
+    "org": "한국과학영재학교",
+    "category": "education",
+    "attack": "intrusion",
+    "date": "2026-12-09",
+    "occurredAt": null,
+    "title": "재학생이 4개월간 교내 서버 해킹",
+    "summary": "교내 1학년 학생이 교내 메신저와 다른 서버를 해킹했다. 시험지와 입시 자료 유출 의혹도 제기됐다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "4개월간 학생 해킹 몰랐던 영재학교…입시자료 유출 의혹까지",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261209000900017",
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-kcc",
+    "org": "KCC",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-12-09",
+    "occurredAt": "2026-12-05",
+    "title": "거래처 주문 시스템에서 6만2000여 명 유출",
+    "summary": "직원과 운송기사의 이름과 연락처, 차량 번호 등이 포함됐다.",
+    "affected": {
+      "count": 62000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "KCC 인터넷 주문 시스템 해킹…6만 2천여 명 개인정보 유출",
+        "publisher": "국제뉴스",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776332",
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-payco",
+    "org": "NHN페이코",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-08",
+    "occurredAt": "2026-11-29",
+    "title": "간편결제 회원 606만 명 유출",
+    "summary": "로그인 아이디·비밀번호, 결제 비밀번호와 카드 정보는 유출되지 않았다고 밝혔다.",
+    "affected": {
+      "count": 6060000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "NHN페이코 해킹으로 606만명 개인정보 유출…“결제·카드 정보는 제외”",
+        "publisher": "조선일보",
+        "url": "https://www.chosun.com/economy/stock-finance/2026/12/08/TECRS33NH5G6NLGFIMNI2EKTQQ/",
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-ksd",
+    "org": "예탁결제원",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-08",
+    "occurredAt": null,
+    "title": "증권대행 홈페이지에서 주주 63명 유출",
+    "summary": "금융실명제 이전에 등록된 개인주주 자료 1만6888건도 유출 대상에 들어갔다.",
+    "affected": {
+      "count": 63,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "예탁결제원 해킹으로 주주 63명 정보 유출…“금융거래정보는 제외”",
+        "publisher": "시사저널",
+        "url": "https://www.sisajournal.com/news/articleView.html?idxno=397255",
+        "publishedAt": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-hyundai-card",
+    "org": "현대카드",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-08",
+    "occurredAt": "2026-12-04",
+    "title": "가맹점주 정보 약 84만 건 유출",
+    "summary": "적립률 조회 API 오류로 로그인 없이 가맹점주 이름과 암호화된 계좌번호 등이 조회됐다.",
+    "affected": {
+      "count": 840000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "현대카드 84만건 유출, 10년 전 외주 '개발 오류'가 불렀다",
+        "publisher": "뉴스1",
+        "url": "https://www.news1.kr/finance/general-finance/6397880",
+        "publishedAt": "2026-12-24"
+      },
+      {
+        "title": "현대카드, 가맹점주 80만명 개인정보 유출... AI 악용 가능성",
+        "publisher": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147861",
+        "publishedAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-kg-mobile",
+    "org": "KG모바일",
+    "category": "telecom",
+    "attack": "leak",
+    "date": "2026-12-07",
+    "occurredAt": null,
+    "title": "알뜰폰 고객 문의 3만6000건 유출",
+    "summary": "이름과 번호가 담긴 문의 내역이 새어 나갔고 회사는 한 달 뒤에야 알았다.",
+    "affected": {
+      "count": 36000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독] 알뜰폰 KG모바일, 이름·번호 담긴 고객 문의 3만6000건 샜다… 회사 측은 한 달 지나고 알아",
+        "publisher": "조선일보",
+        "url": "https://www.chosun.com/economy/tech_it/2026/12/10/GA4GEZRZGQ3GKMJQMFSWIMZXGQ/",
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-lf-mall",
+    "org": "LF몰",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-07",
+    "occurredAt": null,
+    "title": "고객 15만3376명 유출",
+    "summary": "아이디와 암호화된 비밀번호, 이름, 휴대전화번호 등 7개 항목이 유출됐다.",
+    "affected": {
+      "count": 153376,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "LF몰, 고객 15만3376명 개인정보 유출…휴대폰번호 등 7개 항목",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261207_0003898639",
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-kdb",
+    "org": "산업은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-07",
+    "occurredAt": null,
+    "title": "고객 216명 주민번호·계좌번호 유출",
+    "summary": "로그인 인증 취약점을 노린 두 차례 공격에 17개 국가·지역의 IP가 쓰였다.",
+    "affected": {
+      "count": 216,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "산은 해킹에 17개국·지역 IP 동원…금융당국 합동조사 종료",
+        "publisher": "데일리안",
+        "url": "https://m.dailian.co.kr/news/view/1725544/%EC%82%B0%EC%9D%80-%ED%95%B4%ED%82%B9-17%EA%B0%9C%EA%B5%AD%EC%A7%80%EC%97%AD-IP-%EB%8F%99%EC%9B%90%EA%B8%88%EC%9C%B5-2026",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-prosecution",
+    "org": "공소청",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-06",
+    "occurredAt": null,
+    "title": "전·현직 직원 1만3927명 유출",
+    "summary": "직원 전용 복지 사이트에서 이름과 소속 등이 유출됐다.",
+    "affected": {
+      "count": 13927,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "공소청 전현직 직원 개인정보 1만3927명 유출…“보이스피싱 유의”",
+        "publisher": "세계일보",
+        "url": "https://www.segye.com/newsView/20261206507639",
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-lg-ensol",
+    "org": "LG에너지솔루션",
+    "category": "other",
+    "attack": "ransomware",
+    "date": "2026-12-06",
+    "occurredAt": "2026-12-06",
+    "title": "사이버 공격으로 국내외 시스템 차단",
+    "summary": "랜섬웨어로 추정되는 공격을 받아 시스템을 선제적으로 끊고 피해를 조사하고 있다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "[단독]LG에너지솔루션, 외부 사이버 공격에 국내외 시스템 차단",
+        "publisher": "노컷뉴스",
+        "url": "https://nocutnews.co.kr/news/6617706",
+        "publishedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-freet",
+    "org": "프리텔레콤",
+    "category": "telecom",
+    "attack": "leak",
+    "date": "2026-12-05",
+    "occurredAt": "2026-11-30",
+    "title": "알뜰폰 고객 5만7731명 유출",
+    "summary": "회원정보와 요금 납부정보, 셀프개통 주문정보가 외부로 반출됐다.",
+    "affected": {
+      "count": 57731,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-11st",
+    "org": "11번가",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-05",
+    "occurredAt": null,
+    "title": "판매자 등 7485명 정보 유출",
+    "summary": "피해자 대부분은 판매자이며 이름과 휴대전화번호, 이메일이 유출됐다.",
+    "affected": {
+      "count": 7485,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261205045000030",
+        "publishedAt": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-trost",
+    "org": "트로스트",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-12-04",
+    "occurredAt": "2026-11-26",
+    "title": "심리상담 기록과 감정일기 유출",
+    "summary": "정신과 진료 경험과 상담사 메모까지 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "심리상담 플랫폼 트로스트 해킹…정신과 진료 경험·상담사 메모·감정일기까지 유출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-thinkbig",
+    "org": "웅진씽크빅",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-04",
+    "occurredAt": null,
+    "title": "보름 새 여섯 차례 유출 공지",
+    "summary": "유출된 시스템과 서비스가 16개로 늘었고 아동 정보와 암호화된 주민등록번호도 포함됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "웅진씽크빅, 보름새 6차례 정보 유출 공지…이번엔 주민번호까지",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261220021900030",
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-segye",
+    "org": "세계일보",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-12-04",
+    "occurredAt": null,
+    "title": "10년치 입사지원자 정보 유출",
+    "summary": "입사지원자의 개인정보가 유출돼 사과문을 냈다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "세계일보, 10년치 입사지원자 개인정보 유출…\"깊이 사과\"",
+        "publisher": "조선일보",
+        "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490254.html",
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03-lezhin",
+    "org": "레진코믹스",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-03",
+    "occurredAt": null,
+    "title": "웹툰 회원 324만 건 유출",
+    "summary": "생년월일과 이메일이 담긴 정보가 유출됐고 고객 문의 약 4만9000건도 포함됐다.",
+    "affected": {
+      "count": 3240000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려",
+        "publisher": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147757",
+        "publishedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02-univ-18",
+    "org": "대학 18곳",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-02",
+    "occurredAt": null,
+    "title": "전국 대학 18곳에서 계정 6만8644개 유출",
+    "summary": "인제대 2만4011개, 부산대 1만2170개 등 대학 정보시스템이 잇따라 뚫렸다.",
+    "affected": {
+      "count": 68644,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "대학 18곳서 개인정보 6만8644개 계정 유출…부산대 등 8곳 추가 확인",
+        "publisher": "뉴스웍스",
+        "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905314",
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "title": "주진우 \"인제대·부산대 등 대학 18곳서 6.8만개 계정 정보 유출\"",
+        "publisher": "뉴스1",
+        "url": "https://www.news1.kr/politics/assembly/6374184",
+        "publishedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-nh-sec",
+    "org": "NH투자증권",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-01",
+    "occurredAt": "2026-11-28",
+    "title": "직원·고객 7961명 정보 유출",
+    "summary": "첫 발표 때 5102명이던 피해가 추가 조사로 늘었다.",
+    "affected": {
+      "count": 7961,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "NH증권, 2859명 정보 추가 유출…해킹 피해 7961명으로 확대",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261204_0003896700",
+        "publishedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-hanwha-life",
+    "org": "한화생명",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-01",
+    "occurredAt": "2026-11-30",
+    "title": "고객·설계사 288명 유출",
+    "summary": "다이렉트 홈페이지에 외부인이 접근해 이름과 생년월일, 주소 등이 유출됐다.",
+    "affected": {
+      "count": 288,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
+        "publisher": "SBS",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872672",
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-skylife",
+    "org": "KT스카이라이프",
+    "category": "telecom",
+    "attack": "leak",
+    "date": "2026-11-30",
+    "occurredAt": "2026-11-27",
+    "title": "고객 휴대전화번호 등 7만여 건 유출",
+    "summary": "업무 시스템에 외부인이 접근해 휴대전화번호와 고객관리번호가 유출됐다.",
+    "affected": {
+      "count": 70000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "KT스카이라이프 해킹…고객 휴대전화번호·관리번호 7만여 건 유출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209852",
+        "publishedAt": "2026-11-30"
+      },
+      {
+        "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중",
+        "publisher": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147628",
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-krx",
+    "org": "한국거래소",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-30",
+    "occurredAt": null,
+    "title": "상장공시시스템에 악성코드, 138명 유출",
+    "summary": "공시 시스템에 악성코드가 심어져 개인정보가 유출됐고 금융투자협회에서도 16명이 유출됐다.",
+    "affected": {
+      "count": 138,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "거래소 이어 금융투자협회도 해킹…16명 개인정보 유출(종합)",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261130_0003889233",
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-keimyung",
+    "org": "계명대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-11-30",
+    "occurredAt": null,
+    "title": "학사 모바일 서버에서 2만4900건 유출",
+    "summary": "재학생과 졸업생, 교직원 정보가 담긴 자료 일부가 빠져나갔다.",
+    "affected": {
+      "count": 24900,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "대구·경북 대학가 해킹 비상… 계명대도 개인정보 2만4900건 유출",
+        "publisher": "경북도민일보",
+        "url": "https://www.hidomin.com/news/articleView.html?idxno=731715",
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-danawa",
+    "org": "다나와",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-11-29",
+    "occurredAt": "2026-11-25",
+    "title": "사흘간 서비스 중단, 회원 정보 유출",
+    "summary": "이름과 아이디, 휴대전화번호가 유출됐고 주문 내역과 상담 내용도 유출됐을 수 있다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "사흘간 먹통 된 다나와…\"해킹에 개인정보 유출\"",
+        "publisher": "머니투데이",
+        "url": "https://www.mt.co.kr/tech/2026/11/29/2026112915294370210",
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-sunchang-lib",
+    "org": "순창군립도서관",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-11-28",
+    "occurredAt": "2026-11-25",
+    "title": "도서관 이용자 정보 7000여 건 유출",
+    "summary": "도서관리시스템이 공격받아 서비스를 일시 중단했다.",
+    "affected": {
+      "count": 7000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "순창군립도서관 해킹으로 개인정보 유출…관리시스템 일시 중단",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261129008400055",
+        "publishedAt": "2026-11-29"
+      },
+      {
+        "title": "순창군립도서관 해킹…개인정보 7,000여 건 유출, ‘회수·삭제’ 검증은 어떻게?",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209831",
+        "publishedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28-epost",
+    "org": "인터넷우체국",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-11-28",
+    "occurredAt": "2026-11-17",
+    "title": "배달장소 변경 서비스에서 73만여 명 유출",
+    "summary": "처음 11만여 명으로 발표됐으나 8일간의 공격을 조사한 결과 73만여 명으로 늘었다.",
+    "affected": {
+      "count": 730000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "인터넷우체국 해킹에 11만4000명 개인정보 유출",
+        "publisher": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147603",
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "title": "인터넷우체국 해킹, 개인정보 유출 73만여 명으로 확대…8일간 공격 왜 몰랐나",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209858",
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-27-suhyup-bank",
+    "org": "수협은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-27",
+    "occurredAt": null,
+    "title": "고객 54명 대출·신용 정보 유출",
+    "summary": "주민등록번호와 서비스 코드를 반복 입력해 고객 정보를 조회한 것으로 파악됐다.",
+    "affected": {
+      "count": 54,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "수협은행도 해킹 사고…고객 54명 정보 유출",
+        "publisher": "조선비즈",
+        "url": "https://biz.chosun.com/stock/finance/2026/11/27/WKULNTLPIFFQZEOFHCLLPZEEMA/",
+        "publishedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-donga-univ",
+    "org": "동아대 도서관",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-11-26",
+    "occurredAt": null,
+    "title": "전자책 대여 시스템에서 6만5895건 유출",
+    "summary": "도서관 전자책 대여 시스템이 해킹돼 이용자 정보가 유출됐다.",
+    "affected": {
+      "count": 65895,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "동아대 도서관 전자책 대여 시스템 해킹…개인정보 6만5,895건 유출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209880",
+        "publishedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-26-oliveyoung",
+    "org": "CJ올리브영",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-11-26",
+    "occurredAt": "2026-11-23",
+    "title": "업무시스템 해킹으로 790명 유출",
+    "summary": "회원번호가 유출됐고 일부는 이름과 전화번호, 생년월일도 포함됐다.",
+    "affected": {
+      "count": 790,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261126192200030",
+        "publishedAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-kis-savings",
+    "org": "한국투자저축은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-25",
+    "occurredAt": "2026-11-22",
+    "title": "모바일 홈페이지에서 고객 8만6611명 유출",
+    "summary": "이름과 생년월일, 휴대전화번호, 연계정보가 유출됐다. 금융거래 정보는 유출되지 않았다고 밝혔다.",
+    "affected": {
+      "count": 86611,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한국투자저축은행서도 8.6만명 정보유출…저축은행권 최대 규모",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261125_0003883496",
+        "publishedAt": "2026-11-25"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24-nhn-kcp",
+    "org": "NHN KCP",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-24",
+    "occurredAt": "2026-11-17",
+    "title": "고객 조회 페이지에서 매출전표 160건 조회",
+    "summary": "가려진 주문자명과 현금영수증 번호가 조회됐다. 결제대행사 세 곳에서 사고가 잇따랐다.",
+    "affected": {
+      "count": 160,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독]NHN KCP·KIS정보통신·웰컴페이먼츠도 뚫렸다…금융위, PG사 긴급 소집",
+        "publisher": "전자신문",
+        "url": "https://www.etnews.com/20261124000100",
+        "publishedAt": "2026-11-24"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-kicc",
+    "org": "한국정보통신",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-23",
+    "occurredAt": "2026-11-20",
+    "title": "가맹점 서버 뚫려 사업자·판매자 정보 유출",
+    "summary": "가맹점 서버에 외부인이 접근해 정보가 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한국정보통신(KICC) 해킹당해…가맹점 서버 비인가 접근으로 사업자·판매자 정보 유출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209734",
+        "publishedAt": "2026-11-25"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-23-kurly",
+    "org": "컬리",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-11-23",
+    "occurredAt": "2026-11-17",
+    "title": "큐레이터 등 약 1만900명 유출",
+    "summary": "인증정보를 빼앗아 업무 시스템에 들어갔다. 임직원 199명과 고객 2명의 정보도 추가로 확인됐다.",
+    "affected": {
+      "count": 10900,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "컬리, 임직원 199명·회원 2명 개인정보 추가 유출 확인",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261123065400030",
+        "publishedAt": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-23-hd-robotics",
+    "org": "HD현대로보틱스",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-11-23",
+    "occurredAt": "2026-11-19",
+    "title": "홈페이지 가입자 정보 유출",
+    "summary": "이름과 아이디, 암호화된 비밀번호 등 최대 10개 항목이 유출됐을 수 있다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "HD현대로보틱스 홈페이지 해킹⋯가입자 개인정보 최대 10개 항목 유출",
+        "publisher": "아이뉴스24",
+        "url": "http://www.inews24.com/view/2029384",
+        "publishedAt": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-22-kepco",
+    "org": "한국전력",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-11-22",
+    "occurredAt": null,
+    "title": "한전ON·전자조달에서 152만 명 유출",
+    "summary": "주민등록번호와 계좌번호, 카드번호, 요금 정보 등이 유출됐다. 고객 65만 명과 조달 이용자 87만 명이다.",
+    "affected": {
+      "count": 1520000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한전, 이번엔 152만명 개인정보 유출",
+        "publisher": "세계일보",
+        "url": "https://www.segye.com/newsView/20261122510361",
+        "publishedAt": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-21-samsung-sec",
+    "org": "삼성증권",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-21",
+    "occurredAt": null,
+    "title": "고객의 소리 첨부파일 탈취, 1만3895명 유출",
+    "summary": "일부 고객은 계좌 비밀번호와 주민등록번호, 잔고까지 유출됐다.",
+    "affected": {
+      "count": 13895,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "삼성증권, 정보 유출 사고 수습 나서...고객 피해 보상 마련",
+        "publisher": "전자신문",
+        "url": "https://www.etnews.com/20261213000001",
+        "publishedAt": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-19-postech",
+    "org": "포스텍",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-11-19",
+    "occurredAt": null,
+    "title": "포털 세 곳에서 2만5551건 유출",
+    "summary": "연구실 서버의 불법 채굴 프로그램을 조사하다 포털 침해가 드러났다.",
+    "affected": {
+      "count": 25551,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "교내 사이트에서 개인정보 약 2만 5천 건 유출",
+        "publisher": "포항공대신문",
+        "url": "https://times.postech.ac.kr/news/articleView.html?idxno=24442",
+        "publishedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-19-jj-univ",
+    "org": "전주대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-11-19",
+    "occurredAt": "2026-11-16",
+    "title": "온라인 교양 과정에서 주민번호 2만5000건 유출",
+    "summary": "학생과 졸업생, 교직원의 정보가 유출돼 서비스를 중단했다.",
+    "affected": {
+      "count": 25000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "전주대학교 온라인 교양 과정 해킹, 2만5천여건 개인정보 유출 충격",
+        "publisher": "공감신문",
+        "url": "https://www.gokorea.kr/news/articleView.html?idxno=886325",
+        "publishedAt": "2026-11-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-19-hana-savings",
+    "org": "하나저축은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-19",
+    "occurredAt": "2026-11-16",
+    "title": "모바일 웹 침입으로 고객 552명 유출",
+    "summary": "고객확인 재이행 시스템에 외부인이 침입했다.",
+    "affected": {
+      "count": 552,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "하나저축은행도 해킹 피해…고객 552명 개인정보 유출",
+        "publisher": "데일리안",
+        "url": "https://www.dailian.co.kr/news/view/1719256/",
+        "publishedAt": "2026-11-25"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-18-yu",
+    "org": "영남대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-11-18",
+    "occurredAt": "2026-11-16",
+    "title": "도서관·취업 홈페이지 해킹",
+    "summary": "학번과 이름, 휴대전화번호가 유출됐고 전자책 홈페이지에서는 비밀번호도 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "영남대·대구한의대·경일대 해킹…개인정보 유출",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261118_0003874082",
+        "publishedAt": "2026-11-18"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-16-mois-mail",
+    "org": "행정기관 업무메일",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-11-16",
+    "occurredAt": null,
+    "title": "업무용 이메일 300여 계정 해킹",
+    "summary": "통합인증 취약점을 악용해 행정업무용 메일 계정에 비정상 접속했다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "행정기관 업무용 이메일 해킹...300여 개 계정 피해",
+        "publisher": "YTN",
+        "url": "https://www.ytn.co.kr/_ln/0115_202611161457262027",
+        "publishedAt": "2026-11-16"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-16-hansung",
+    "org": "한성대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-11-16",
+    "occurredAt": "2026-11-16",
+    "title": "웹메일 계정 약 2만5000건 유출",
+    "summary": "두 시간 동안 종합정보시스템에 침입해 이메일과 암호화된 비밀번호를 빼냈다.",
+    "affected": {
+      "count": 25000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한성대학교 해킹으로 웹메일 계정 2만5천 건 유출…암호화된 비밀번호까지 노출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209558",
+        "publishedAt": "2026-11-17"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-16-chak",
+    "org": "조폐공사 착",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-11-16",
+    "occurredAt": null,
+    "title": "지역상품권 앱에서 3083명 유출",
+    "summary": "API 인증 허점으로 이름과 계좌번호 등이 유출됐다. 상품권 잔액 피해는 없었다.",
+    "affected": {
+      "count": 3083,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "‘AI에 뚫렸나’ 조폐공사 착 해킹에 3083명 개인정보 유출…\"최근 금융권 AI 해킹과 유사\"",
+        "publisher": "세계일보",
+        "url": "https://www.segye.com/newsView/20261116514197",
+        "publishedAt": "2026-11-16"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-14-yellow-umbrella",
+    "org": "노란우산",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-14",
+    "occurredAt": "2026-11-11",
+    "title": "소상공인 공제 가입자 36만 명 유출 의심",
+    "summary": "주민등록번호 앞자리와 주소, 연락처가 조회된 정황이 있다. 처음 신고한 20만5000명보다 늘었다.",
+    "affected": {
+      "count": 362000,
+      "unit": "명"
+    },
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "‘노란우산’ 개인정보 유출 의심 규모 36만명으로 늘어… 가입자 5명 중 1명꼴",
+        "publisher": "천지일보",
+        "url": "https://www.newscj.com/news/articleView.html?idxno=3449730",
+        "publishedAt": "2026-11-18"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-14-dooray",
+    "org": "NHN두레이",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-11-14",
+    "occurredAt": "2026-11-12",
+    "title": "협업 도구에서 고객사 정보와 API 키 유출",
+    "summary": "일부 고객사 계정에 외부인이 접근해 API 서비스를 중단했다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "NHN두레이 개인정보 유출 확인... API 키도 유출",
+        "publisher": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147282",
+        "publishedAt": "2026-11-16"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-13-startup-all",
+    "org": "모두의 창업",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-11-13",
+    "occurredAt": "2026-11-11",
+    "title": "창업 지원 솔루션 업체에서 2만28명 유출",
+    "summary": "정부 창업 사업 2차 참가자 818명이 포함됐다. 1차 때에 이어 다시 발생했다.",
+    "affected": {
+      "count": 20028,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "‘모두의 창업’ 2차도 개인정보 유출… 또 API 취약점 해킹",
+        "publisher": "천지일보",
+        "url": "https://www.newscj.com/news/articleView.html?idxno=3448605",
+        "publishedAt": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-13-socar",
+    "org": "쏘카",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-11-13",
+    "occurredAt": null,
+    "title": "사내 시스템 뚫려 임직원·협력사 정보 노출",
+    "summary": "이름과 사내 이메일, 일부 휴대전화번호가 조회됐다. 일반 고객 정보는 포함되지 않았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "쏘카 내부 시스템 해킹···임직원·협력사 일부 개인정보 노출",
+        "publisher": "뉴스웨이",
+        "url": "https://www.newsway.co.kr/news/view?ud=2026111321004232035",
+        "publishedAt": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-13-myrealtrip",
+    "org": "마이리얼트립",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-11-13",
+    "occurredAt": "2026-11-09",
+    "title": "2주 만에 다시 뚫려 여권 정보 유출",
+    "summary": "이용자와 동행자의 휴대전화번호와 여권번호가 유출됐다. 피해 규모는 공개되지 않았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "'마이리얼트립 또 털렸다' 2주새 두 번 해킹 당해…동행자 정보도 유출",
+        "publisher": "한국일보",
+        "url": "https://www.hankookilbo.com/news/article/A2026111316490004528",
+        "publishedAt": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-13-kb-capital",
+    "org": "KB캐피탈",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-13",
+    "occurredAt": "2026-11-10",
+    "title": "고객·협력사 직원 1811명 유출",
+    "summary": "이름과 생년월일, 휴대전화번호, 차량번호 등이 유출됐다.",
+    "affected": {
+      "count": 1811,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "'1811명 개인정보 유출' KB캐피탈, 후속조치에 만전",
+        "publisher": "이지경제",
+        "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242291",
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "title": "또 금융권 해킹…KB캐피탈·코인마켓 '플라이빗' 개인정보 유출",
+        "publisher": "노컷뉴스",
+        "url": "https://www.nocutnews.co.kr/news/6606419",
+        "publishedAt": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-12-multicampus",
+    "org": "멀티캠퍼스",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-11-12",
+    "occurredAt": "2026-11-09",
+    "title": "기업 교육 플랫폼에서 약 7만 명 유출",
+    "summary": "고객사 임직원의 이름과 연락처, 부서명, 사번이 유출됐다. 인원은 잠정 규모다.",
+    "affected": {
+      "count": 70000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "삼성SDS 자회사 멀티캠퍼스 해킹, 임직원 개인정보 약 7만명 유출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209491",
+        "publishedAt": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-08-sm-ent",
+    "org": "SM엔터테인먼트",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-11-08",
+    "occurredAt": "2026-11-04",
+    "title": "전자결재시스템 침입, 임직원 정보 유출",
+    "summary": "이름과 계좌번호, 주민등록번호가 담긴 문서가 반출됐고 계열사도 피해를 입었다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "SM엔터 계열 디어유·드림메이커도 임직원 개인정보 유출",
+        "publisher": "녹색경제신문",
+        "url": "https://www.greened.kr/news/articleViewAmp.html?idxno=354122",
+        "publishedAt": "2026-11-09"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-07-mirae-sec",
+    "org": "미래에셋증권",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-07",
+    "occurredAt": "2026-11-04",
+    "title": "임직원 3만5255명과 일부 계좌번호 유출",
+    "summary": "휴대전화 인증 로그인과 사내 그룹웨어가 연이어 공격받았다.",
+    "affected": {
+      "count": 35255,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[속보] 미래에셋증권도 해킹…고객·임직원 정보 일부 유출",
+        "publisher": "중앙일보",
+        "url": "https://www.joongang.co.kr/article/25476570",
+        "publishedAt": "2026-11-07"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-06-ssg",
+    "org": "SSG닷컴",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-11-06",
+    "occurredAt": null,
+    "title": "API 취약점으로 고객 정보 유출",
+    "summary": "이름과 내부 고객번호가 대부분이다. 유출 규모는 공개하지 않았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "SSG닷컴, API 취약점으로 일부 고객 개인정보 유출…당국에 신고",
+        "publisher": "바이라인네트워크",
+        "url": "https://byline.network/2026/11/06_292182773/",
+        "publishedAt": "2026-11-06"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-06-hanpass",
+    "org": "한패스",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-06",
+    "occurredAt": "2026-11-01",
+    "title": "해외송금 앱 소득·외국인등록 증명 유출 정황",
+    "summary": "고객의 이름·국적·주소와 증명서 원본 등이 유출됐을 정황을 확인했다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한패스 해킹으로 고객 개인정보 유출…소득금액증명·외국인등록 사실증명까지 노출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209335",
+        "publishedAt": "2026-11-06"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-05-seoul-volunteer",
+    "org": "서울시자원봉사센터",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-11-05",
+    "occurredAt": "2026-09-19",
+    "title": "교육 플랫폼 회원 2만9550여 명 유출",
+    "summary": "악성코드로 데이터베이스 권한을 빼앗겼고 시의회 감사에서 드러났다.",
+    "affected": {
+      "count": 29550,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "서울시자원봉사센터 플랫폼서 3만 명 개인정보 유출",
+        "publisher": "KBS",
+        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8704711",
+        "publishedAt": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-02-hybe",
+    "org": "하이브",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-11-02",
+    "occurredAt": "2026-09-12",
+    "title": "임직원 주민번호·여권번호·의료정보 유출",
+    "summary": "전자결재에 연결된 외부 문서 솔루션이 두 차례 뚫려 내부 문서가 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "하이브 뚫렸다…임직원 주민번호·여권번호·의료정보 유출",
+        "publisher": "헤럴드경제",
+        "url": "https://biz.heraldcorp.com/article/10923268",
+        "publishedAt": "2026-11-02"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-01-moin",
+    "org": "모인",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-01",
+    "occurredAt": null,
+    "title": "해외송금 고객 신분증·통장 사본 유출",
+    "summary": "2023년 10월 19일 이전에 제출한 증빙서류가 유출됐다. 송금 처리 시스템은 제외됐다.",
+    "affected": {
+      "count": 1400,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독] 해외송금 핀테크서 신분증·통장 사본 털려…회원 아닌 제 3자 정보도 유출",
+        "publisher": "연합뉴스TV",
+        "url": "http://www.yonhapnewstv.co.kr/news/AKR20261101132513Afe",
+        "publishedAt": "2026-11-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-30-hanwha-systems",
+    "org": "한화시스템",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-10-30",
+    "occurredAt": "2026-10-27",
+    "title": "한화시스템·한화엔진 임직원 정보 유출",
+    "summary": "계열사의 외부 접속 계정을 이용해 내부망에 들어왔다. 이름과 연락처, 회사 이메일이 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한화시스템도 해킹 정황…ICT 임직원 개인정보 유출",
+        "publisher": "한겨레",
+        "url": "https://www.hani.co.kr/arti/economy/economy_general/1285099.html",
+        "publishedAt": "2026-10-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-30-gmarket",
+    "org": "G마켓",
+    "category": "commerce",
+    "attack": "theft",
+    "date": "2026-10-30",
+    "occurredAt": "2026-10-27",
+    "title": "모바일 상품권 번호 도용과 고객 정보 유출",
+    "summary": "외부 서비스의 API 취약점으로 상품권 번호가 유출돼 무단으로 쓰였다. 피해 금액은 전액 보상했다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "G마켓, 정보 유출 고객에 1만원 지급…e쿠폰 피해는 전액 보상",
+        "publisher": "이데일리",
+        "url": "https://www.sedaily.com/article/20108866",
+        "publishedAt": "2026-11-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-29-sk-planet",
+    "org": "SK플래닛",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-10-29",
+    "occurredAt": "2026-10-28",
+    "title": "기프티콘 일련번호와 고객 정보 유출",
+    "summary": "이름과 전화번호, 환급계좌 등이 유출된 것으로 추정된다. 유출된 기프티콘은 폐기 후 다시 보내기로 했다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "SK플래닛, 해킹으로 '기프티콘' 일련번호 등 개인정보 유출",
+        "publisher": "머니투데이방송",
+        "url": "https://news.mtn.co.kr/article/2026102920424752845",
+        "publishedAt": "2026-10-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-29-pknu",
+    "org": "국립부경대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-10-29",
+    "occurredAt": "2026-10-17",
+    "title": "등록금 수납 시스템에서 5108명 유출",
+    "summary": "수협은행이 처리하는 수납 시스템의 취약점으로 이름과 학번, 가상계좌가 유출됐다.",
+    "affected": {
+      "count": 5108,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "국립부경대 등록금 수납 시스템 해킹, 5108명 개인정보 유출",
+        "publisher": "중앙일보",
+        "url": "https://www.joongang.co.kr/article/25473978",
+        "publishedAt": "2026-10-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-29-jinair",
+    "org": "진에어",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-10-29",
+    "occurredAt": null,
+    "title": "회원 1454명 개인정보 유출",
+    "summary": "내부 시스템에 외부의 비정상 접근이 있었고 API 공격을 차단했다.",
+    "affected": {
+      "count": 1454,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "진에어, 외부 해킹에 회원 1454명 개인정보 유출… \"API 공격 차단 완료\"",
+        "publisher": "컨슈머타임스",
+        "url": "https://www.cstimes.com/news/articleView.html?idxno=725934",
+        "publishedAt": "2026-10-30"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-29-bithumb",
+    "org": "빗썸",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-29",
+    "occurredAt": "2026-10-12",
+    "title": "사내 그룹웨어 해킹으로 고객·임직원 유출",
+    "summary": "처음에 고객 6444명과 임직원 715명으로 공지했으나 이후 피해가 더 있는 것으로 확인됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "빗썸, 그룹웨어 해킹 후속 점검서 개인정보 추가 유출 확인",
+        "publisher": "노컷뉴스",
+        "url": "https://www.nocutnews.co.kr/news/6612719",
+        "publishedAt": "2026-11-25"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-28-onda",
+    "org": "온다",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-10-28",
+    "occurredAt": "2026-10-12",
+    "title": "숙박 예약관리 시스템에서 예약정보 조회",
+    "summary": "API를 통한 외부 접근으로 예약정보가 조회됐다. 같은 시기 호텔스토리에서도 사고가 있었다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "숙박 예약정보 잇단 침해…\"온다·호텔스토리도 뚫렸다\"",
+        "publisher": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026102811501994559",
+        "publishedAt": "2026-10-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-28-daishin",
+    "org": "대신증권",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-28",
+    "occurredAt": "2026-10-17",
+    "title": "계좌개설 연계 서버에서 고객 3만8490명 유출",
+    "summary": "정상 요청으로 위장한 신호를 전수조사한 끝에 계좌번호 등의 유출이 확인됐다.",
+    "affected": {
+      "count": 38490,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "대신증권 3만8490명 정보 유출…계좌번호도 털렸다",
+        "publisher": "동행미디어 시대",
+        "url": "https://www.sidae.com/article/2026102809012598578",
+        "publishedAt": "2026-10-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-26-ticketbay",
+    "org": "티켓베이",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-10-26",
+    "occurredAt": "2026-10-21",
+    "title": "티켓 거래 회원 약 1만6000명 유출",
+    "summary": "이름과 아이디에 더해 공연명과 주문내역까지 유출됐다.",
+    "affected": {
+      "count": 16000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "티켓베이 해킹으로 회원 1만6천명 개인정보 유출…공연·주문내역까지 노출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209054",
+        "publishedAt": "2026-10-26"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-26-mirae-life",
+    "org": "미래에셋생명",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-26",
+    "occurredAt": "2026-10-25",
+    "title": "보험업권 첫 해킹 유출 신고",
+    "summary": "홈페이지와 청약시스템에서 이상 징후를 발견했고 유출 규모는 확정되지 않았다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "‘보험업계 첫 해킹’ 미래에셋생명…보안 관리·내부통제 시험대",
+        "publisher": "이코노미스트",
+        "url": "https://economist.co.kr/article/view/ecn202611040020",
+        "publishedAt": "2026-11-06"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-25-giftiel",
+    "org": "기프티엘",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-10-25",
+    "occurredAt": "2026-10-22",
+    "title": "모바일 교환권 고객 1만8359명 유출",
+    "summary": "이름과 연락처, 환불 계좌번호가 유출됐다.",
+    "affected": {
+      "count": 18359,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "롯데 계열 기프티엘 해킹…고객 1만8359명 개인정보 유출",
+        "publisher": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261026000113",
+        "publishedAt": "2026-10-26"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-23-korean-air-pnr",
+    "org": "대한항공",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-10-23",
+    "occurredAt": null,
+    "title": "협력사 해킹으로 예약기록 10만6661건 유출",
+    "summary": "예약 시스템 업체 아마데우스가 해킹 계정을 차단하고 27일 뒤에야 알렸다.",
+    "affected": {
+      "count": 106661,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독]대한항공 협력사, 해킹 차단하고 27일 뒤 알렸다…10.7만건 유출",
+        "publisher": "뉴스1",
+        "url": "https://www.news1.kr/industry/general-industry/6350193",
+        "publishedAt": "2026-11-11"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-22-yonsei",
+    "org": "연세대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-10-22",
+    "occurredAt": "2026-10-20",
+    "title": "포털 해킹으로 1만여 명 이름·학번 유출",
+    "summary": "학내 구성원의 이름과 학번 등이 유출됐다.",
+    "affected": {
+      "count": 10000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "연세대도 뚫렸다…1만여명 이름·학번 유출",
+        "publisher": "문화일보",
+        "url": "https://www.munhwa.com/article/11625446",
+        "publishedAt": "2026-10-22"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-21-nolbal",
+    "org": "놀이의발견",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-10-21",
+    "occurredAt": "2026-10-18",
+    "title": "키즈 플랫폼 회원 약 6만7000명 유출",
+    "summary": "관리 시스템에 외부인이 접속해 닉네임과 휴대전화번호, 이메일을 조회했다.",
+    "affected": {
+      "count": 67000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "키즈 플랫폼 ‘놀이의발견’, 관리 시스템 해킹으로 회원 개인정보 유출",
+        "publisher": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=146600",
+        "publishedAt": "2026-10-21"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-19-hollys",
+    "org": "할리스",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-10-19",
+    "occurredAt": null,
+    "title": "멤버십 회원정보 약 276만 건 유출",
+    "summary": "가상화폐 채굴을 노리고 클라우드에 침입한 해커가 2020년 2월까지 쌓인 고객 데이터를 빼냈다.",
+    "affected": {
+      "count": 2760000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "할리스, 가상화폐 채굴 노린 클라우드 해킹 당해...\"멤버십 회원정보 276만건 유출\"",
+        "publisher": "빅데이터뉴스",
+        "url": "https://www.thebigdata.co.kr/view.php?ud=202610191504187082bbceadc3c9_23",
+        "publishedAt": "2026-10-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-16-gopax",
+    "org": "고팍스",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-14",
+    "occurredAt": null,
+    "title": "고객 7명·임직원 2명 계정 조회",
+    "summary": "9월 초부터 비정상 접근이 있었고 금융당국 발표 이틀 뒤에 공지했다. 자산 손실은 없다고 밝혔다.",
+    "affected": {
+      "count": 9,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "해킹 피해 고팍스, 뒤늦은 사과",
+        "publisher": "이데일리",
+        "url": "https://www.sedaily.com/article/20102908",
+        "publishedAt": "2026-10-18"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14-kdb-capital",
+    "org": "산은캐피탈",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-14",
+    "occurredAt": "2026-10-12",
+    "title": "고객 848명 주민번호 등 유출",
+    "summary": "외부의 비정상 접속으로 이름과 주민등록번호, 생년월일이 유출됐다.",
+    "affected": {
+      "count": 848,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "산은캐피탈도 해킹 피해…“848명 이름·주민번호·생년월일 유출”",
+        "publisher": "KBS",
+        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8685538",
+        "publishedAt": "2026-10-14"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14-drug-safety",
+    "org": "의약품안전관리원",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-10-14",
+    "occurredAt": null,
+    "title": "홈페이지 임상시험 정보에서 1195명 유출",
+    "summary": "비정상 접근으로 홈페이지 안의 임상시험 정보가 유출됐다.",
+    "affected": {
+      "count": 1195,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "“의약품안전나라 개인정보 1195명 유출” 사과",
+        "publisher": "데일리메디",
+        "url": "https://www.dailymedi.com/news/news_view.php?wr_id=941524",
+        "publishedAt": "2026-10-14"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13-malgnsoft",
+    "org": "맑은소프트",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-10-13",
+    "occurredAt": null,
+    "title": "온라인 교육 업체에서 237만 건 유출",
+    "summary": "국민권익위와 국방부 등 고객사 20여 곳이 피해를 입었다. 정확한 규모는 확인 중이다.",
+    "affected": {
+      "count": 2370000,
+      "unit": "건"
+    },
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "맑은소프트 해킹에 개인정보 237만건 유출…20여곳 피해",
+        "publisher": "디지털타임스",
+        "url": "https://www.dt.co.kr/article/12088835",
+        "publishedAt": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13-kfcc",
+    "org": "새마을금고",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-13",
+    "occurredAt": "2026-10-10",
+    "title": "고객 400명대 주민번호 등 유출",
+    "summary": "연휴를 틈탄 공격으로 이름과 주소, 주민등록번호가 유출됐다.",
+    "affected": {
+      "count": 400,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "새마을금고, 400명대 고객정보 유출…\"피해발생시 전액보상\"(종합)",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261013155951002",
+        "publishedAt": "2026-10-13"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-04-welcome-savings",
+    "org": "웰컴저축은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-04",
+    "occurredAt": null,
+    "title": "법인 고객 정보 약 2200건 유출",
+    "summary": "법인명과 담당자 이름, 이메일, 전화번호가 유출된 것으로 추정된다.",
+    "affected": {
+      "count": 2200,
+      "unit": "건"
+    },
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "웰컴저축은행도 해킹···법인고객 정보 2200건 유출",
+        "publisher": "서울파이낸스",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=639332",
+        "publishedAt": "2026-10-04"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-03-yegaram",
+    "org": "예가람저축은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-03",
+    "occurredAt": "2026-09-30",
+    "title": "고객 약 4만 명 개인정보 유출",
+    "summary": "이름과 생년월일, 연락처가 담긴 서버에 해커가 접근했다.",
+    "affected": {
+      "count": 40000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "AI 해킹에 비상 걸린 韓금융…은행 이어 현대캐피탈·예가람저축은행도 뚫렸다",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261003_0003813692",
+        "publishedAt": "2026-10-03"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-03-hyundai-capital",
+    "org": "현대캐피탈",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-03",
+    "occurredAt": "2026-09-27",
+    "title": "주택대출 모집인 146명 유출",
+    "summary": "조회 페이지가 공격받아 이름과 주민등록번호 등이 유출됐다. 고객 정보는 유출되지 않았다고 밝혔다.",
+    "affected": {
+      "count": 146,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "현대캐피탈도 해킹‥주택대출 모집인 146명 정보 유출",
+        "publisher": "MBC",
+        "url": "https://imnews.imbc.com/news/2026/econo/article/6855591_36932.html",
+        "publishedAt": "2026-10-03"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-02-hana-bank",
+    "org": "하나은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-02",
+    "occurredAt": null,
+    "title": "영업지원시스템에서 89명 유출",
+    "summary": "주민등록번호와 이름, 주소, 직장명이 유출됐다. 뱅킹 시스템과는 별개라고 밝혔다.",
+    "affected": {
+      "count": 89,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "하나은행도 AI 해킹 뚫렸다…89명 개인정보 유출",
+        "publisher": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261002160200002",
+        "publishedAt": "2026-10-02"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-02-busan-bank",
+    "org": "부산은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-10-02",
+    "occurredAt": "2026-10-01",
+    "title": "AI 해킹 공격에 외주 직원 11명 유출",
+    "summary": "주요 공격은 막았으나 일부 웹페이지에서 외주 개발직원의 이름과 연락처가 노출됐다.",
+    "affected": {
+      "count": 11,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "부산은행도 AI 해킹 공격 피해… 외주 직원 11명 개인정보 유출",
+        "publisher": "부산일보",
+        "url": "https://www.busan.com/view/busan/view.php?code=2026100218570899759",
+        "publishedAt": "2026-10-02"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-29-gov24-kids",
+    "org": "정부24",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-09-29",
+    "occurredAt": "2026-08-17",
+    "title": "어린이포털 통해 서버 메모리 자료 유출",
+    "summary": "주민등록번호 36개 등이 포함됐고, 한 달이 넘도록 정확한 피해 규모가 파악되지 않았다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "'정부24' 사상 첫 해킹…주민번호 등 개인정보 유출",
+        "publisher": "경인방송",
+        "url": "https://news.ifm.kr/news/articleView.html?idxno=480460",
+        "publishedAt": "2026-09-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-28-bok",
+    "org": "한국은행",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-09-28",
+    "occurredAt": "2026-05-09",
+    "title": "연수업체 해킹으로 직원 186명 유출",
+    "summary": "외부 온라인 연수업체의 깃허브가 뚫려 이름과 직급, 연락처가 유출됐다.",
+    "affected": {
+      "count": 186,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "한국은행 직원 186명 개인정보 유출…외부 연수업체 해킹",
+        "publisher": "메디컬투데이",
+        "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=616537",
+        "publishedAt": "2026-09-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-23-gabia",
+    "org": "가비아",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-09-23",
+    "occurredAt": "2026-09-21",
+    "title": "고객 2998명 개인정보 유출",
+    "summary": "외부 요청을 충분히 검증하지 않은 웹 기능으로 내부 시스템이 뚫렸다.",
+    "affected": {
+      "count": 2998,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "가비아 고객 3000명 정보 유출… “검증 미흡이 원인”",
+        "publisher": "천지일보",
+        "url": "https://www.newscj.com/news/articleView.html?idxno=3435229",
+        "publishedAt": "2026-09-23"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-18-think-hwangso",
+    "org": "생각하는황소",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-09-18",
+    "occurredAt": "2026-09-17",
+    "title": "수학학원 시험 예약 사이트 해킹",
+    "summary": "시험을 예약한 학부모와 학생 전원의 정보가 유출됐을 가능성이 높다고 공지했다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "수학학원 ’생각하는황소’ 사이트 해킹…“학부모·학생 정보 유출 가능성“",
+        "publisher": "연합뉴스TV",
+        "url": "http://www.yonhapnewstv.co.kr/news/AKR20260918170359Nm4",
+        "publishedAt": "2026-09-18"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-06-weverse",
+    "org": "위버스",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-09-06",
+    "occurredAt": "2026-07-27",
+    "title": "팬 플랫폼 계정 42만2584건 유출",
+    "summary": "7월과 8월 두 차례에 걸쳐 내부 식별정보와 구매 정보가 유출됐다.",
+    "affected": {
+      "count": 422584,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "하이브 팬 플랫폼 위버스, 개인정보 42만건 유출…외부 제보로 파악",
+        "publisher": "딜사이트",
+        "url": "https://dealsite.co.kr/articles/168566",
+        "publishedAt": "2026-09-07"
+      }
+    ]
+  },
+  {
+    "id": "2026-08-28-29cm",
+    "org": "29CM",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-08-28",
+    "occurredAt": null,
+    "title": "주문정보 등 16만여 건에 3만여 건 추가 유출",
+    "summary": "이름과 휴대전화번호, 주소가 담긴 주문정보가 유출됐고 9월에 추가 유출이 드러났다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독] 무신사 ‘29CM’서 개인정보 3만건 추가 유출",
+        "publisher": "한겨레",
+        "url": "https://www.hani.co.kr/arti/economy/economy_general/1279785.html",
+        "publishedAt": "2026-09-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-08-26-calt",
+    "org": "한국도심공항",
+    "category": "other",
+    "attack": "intrusion",
+    "date": "2026-08-26",
+    "occurredAt": null,
+    "title": "홈페이지 침해 정황 공지",
+    "summary": "당시에는 고객 정보 유출 여부가 확인되지 않아 전문기관과 점검한다고 밝혔다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "한국도심공항 홈페이지 침해 정황…“개인정보 유출 확인 중”",
+        "publisher": "아이티데일리",
+        "url": "https://www.itdaily.kr/news/articleView.html?idxno=241326",
+        "publishedAt": "2026-09-01"
+      }
+    ]
+  },
+  {
+    "id": "2026-08-21-jls",
+    "org": "정상어학원",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-08-21",
+    "occurredAt": "2026-08-17",
+    "title": "학원 회원 이름·연락처·학교 유출",
+    "summary": "대량 접근을 탐지해 차단했으나 학교와 학년, 암호화된 비밀번호 등이 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "정상어학원 회원 개인정보 유출…이름·연락처·학교 등 포함",
+        "publisher": "KBS",
+        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8642836",
+        "publishedAt": "2026-08-21"
+      }
+    ]
+  },
+  {
+    "id": "2026-08-20-cert-agency",
+    "org": "민간 인증기관",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-08-20",
+    "occurredAt": null,
+    "title": "서버 해킹으로 주요 인물 정보 유출",
+    "summary": "청와대 고위급 인사의 정보가 포함돼 경찰이 수사한다. 북한 연계 조직의 102곳 해킹도 별도로 수사 중이다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "민간 인증기관 해킹에 靑인사 개인정보 유출…北 해킹도 별도 수사(종합)",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20260820_0003756400",
+        "publishedAt": "2026-08-20"
+      }
+    ]
+  },
+  {
+    "id": "2026-08-23-fly",
+    "org": "플라이",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-08-19",
+    "occurredAt": null,
+    "title": "배달 플랫폼 유출 인정, 의심 약 33만 건",
+    "summary": "공격자는 4790만 건을 확보했다고 주장하지만 회사는 약 33만 건으로 보고 있다.",
+    "affected": {
+      "count": 330000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[단독] 플라이, 개인정보 유출 공식 확인…“의심 건수 약 33만건, 4,790만건은 공격자 주장”",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=208155",
+        "publishedAt": "2026-08-23"
+      }
+    ]
+  },
+  {
+    "id": "2026-08-16-sogang",
+    "org": "서강대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-08-16",
+    "occurredAt": null,
+    "title": "홈페이지 서버 해킹으로 약 18만 건 유출",
+    "summary": "비밀번호를 무작위로 대입하는 방식으로 뚫렸고 재학생과 졸업생이 모두 포함됐다.",
+    "affected": {
+      "count": 180000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "'박근혜 전 대통령 포함' 서강대 해킹에 개인정보 18만 건 유출",
+        "publisher": "대전일보",
+        "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2294723",
+        "publishedAt": "2026-08-16"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-28-wemix-usd",
+    "org": "위믹스달러",
+    "category": "finance",
+    "attack": "theft",
+    "date": "2026-07-27",
+    "occurredAt": null,
+    "title": "브리지 해킹으로 약 77억 원 유출",
+    "summary": "비정상 발행된 위믹스달러가 외부로 빠져나갔다. 2025년에 이은 두 번째 사고다.",
+    "affected": {
+      "count": 7700000000,
+      "unit": "원"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "‘위믹스’ 1년 만에 또 보안사고… 77억원 규모 해킹 유출, 신뢰 회복 ‘빨간불’",
+        "publisher": "이데일리",
+        "url": "https://www.ceoscoredaily.com/page/view/2026072815334406566",
+        "publishedAt": "2026-07-28"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-26-chaevi",
+    "org": "채비",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-07-26",
+    "occurredAt": "2026-07-23",
+    "title": "전기차 충전 고객 29만8333건 유출",
+    "summary": "조사 과정에서 2025년 1월 유출도 뒤늦게 확인됐다.",
+    "affected": {
+      "count": 298333,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "'보안 고도화 됐지만..'채비, 29만건 개인정보 유출..전기차 충전 업계 과징금에 촉각",
+        "publisher": "한국정경신문",
+        "url": "https://kpenews.com/View.aspx?No=4181644",
+        "publishedAt": "2026-08-11"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-09-cresoty",
+    "org": "크레소티",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-07-10",
+    "occurredAt": "2026-07-01",
+    "title": "처방전 스캔 시스템에서 환자 정보 유출",
+    "summary": "환자 이름과 생년월일, 병원과 약국 정보가 유출됐을 수 있다. 주민등록번호는 암호화돼 있었다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "크레소티 처방전 인식 시스템 해킹…약사·환자 개인정보 유출",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=207632",
+        "publishedAt": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "2026-06-29-kfia",
+    "org": "한국식품산업협회",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-06-28",
+    "occurredAt": null,
+    "title": "식품안전 교육 사이트 11만3000명 유출 가능성",
+    "summary": "교육 사이트 위탁업체 서버에서 개인정보가 담긴 파일이 만들어진 흔적이 발견됐다.",
+    "affected": {
+      "count": 113000,
+      "unit": "명"
+    },
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "한국식품산업협회 해킹 11만명 개인정보 유출",
+        "publisher": "세이프타임즈",
+        "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=243810",
+        "publishedAt": "2026-06-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-06-11-fastcampus",
+    "org": "패스트캠퍼스",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-06-11",
+    "occurredAt": "2026-05-09",
+    "title": "깃허브 계정 탈취로 회원 정보 유출",
+    "summary": "운영사 데이원컴퍼니의 여러 교육 서비스 회원의 이름과 연락처, 암호화된 비밀번호가 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "IT 교육기업도 못 막은 해킹…패스트캠퍼스 운영사",
+        "publisher": "데일리팝",
+        "url": "http://www.dailypop.kr/news/articleView.html?idxno=99636",
+        "publishedAt": "2026-06-12"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-24-vol-1365",
+    "org": "1365 자원봉사포털",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-05-24",
+    "occurredAt": "2026-05-19",
+    "title": "자원봉사포털 유출 피해 8785명으로 확대",
+    "summary": "행정안전부가 운영하는 포털이 공격받아 이름과 휴대전화번호가 유출됐다.",
+    "affected": {
+      "count": 8785,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "또 개인정보 털린 '국내 최대 자원봉사 플랫폼' 행안부 ‘1365 자원봉사포털’",
+        "publisher": "경향신문",
+        "url": "https://www.khan.co.kr/article/202605242114005",
+        "publishedAt": "2026-05-24"
+      },
+      {
+        "title": "'정부24' 사상 첫 해킹…주민번호 등 개인정보 유출",
+        "publisher": "경인방송",
+        "url": "https://news.ifm.kr/news/articleView.html?idxno=480460",
+        "publishedAt": "2026-09-29"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-24-catch",
+    "org": "캐치",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-03-24",
+    "occurredAt": "2026-03-20",
+    "title": "채용 플랫폼 회원 정보 유출",
+    "summary": "나흘에 걸친 홈페이지 공격으로 생년월일과 연락처, 주소가 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "취업 준비하다 개인정보 털렸네…진학사 '캐치', 해킹에 회원정보 유출",
+        "publisher": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026032416232041841",
+        "publishedAt": "2026-03-24"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-07-hyundai-elevator",
+    "org": "현대엘리베이터",
+    "category": "other",
+    "attack": "ransomware",
+    "date": "2026-03-07",
+    "occurredAt": null,
+    "title": "랜섬웨어 조직이 설계도면 탈취 주장",
+    "summary": "에베레스트가 피해 기업으로 등록하고 설계도면 등 샘플 6장을 공개했다.",
+    "affected": null,
+    "status": "claimed",
+    "sources": [
+      {
+        "title": "[단독] 국제 랜섬웨어 \"현대엘리베이터 해킹 성공\" 주장",
+        "publisher": "지디넷코리아",
+        "url": "https://zdnet.co.kr/view/?no=20260307210627",
+        "publishedAt": "2026-03-08"
+      }
+    ]
+  },
+  {
+    "id": "2026-02-10-ksbns",
+    "org": "한국뇌신경과학회",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-02-10",
+    "occurredAt": null,
+    "title": "학회 홈페이지 침입, 회원 정보 유출 가능성",
+    "summary": "데이터가 변조된 정황이 있으며 비밀번호 등 10개 항목이 유출됐을 수 있다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "[M이코노미뉴스] 뇌신경과학회 홈페이지 해킹...회원 개인정보 유출 가능성 확인",
+        "publisher": "M이코노미뉴스",
+        "url": "https://www.m-economynews.com/news/article.html?no=64543",
+        "publishedAt": "2026-02-10"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-12-kyowon",
+    "org": "교원그룹",
+    "category": "education",
+    "attack": "ransomware",
+    "date": "2026-01-12",
+    "occurredAt": "2026-01-10",
+    "title": "랜섬웨어로 계열사 시스템 마비",
+    "summary": "학습지와 여행 등 계열사가 영향을 받았고 고객 정보 유출 여부를 조사했다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "미성년 자녀들 정보유출까지 됐나···빨간펜 ‘교원그룹’ 대규모 해킹사고 터졌다",
+        "publisher": "경향신문",
+        "url": "https://www.khan.co.kr/article/202601121358001",
+        "publishedAt": "2026-01-12"
+      },
+      {
+        "title": "[해킹이후] 교원그룹 랜섬웨어, 앞선 사례와 무엇이 달랐나",
+        "publisher": "이코노미톡뉴스",
+        "url": "http://www.economytalk.kr/news/articleView.html?idxno=424421",
+        "publishedAt": "2026-10-01"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-29-korean-air-staff",
+    "org": "대한항공",
+    "category": "other",
+    "attack": "leak",
+    "date": "2025-12-29",
+    "occurredAt": null,
+    "title": "기내식 협력사 해킹으로 임직원 3만 건 유출",
+    "summary": "KC&D 서버에 남아 있던 임직원의 이름과 계좌번호 등이 유출됐다.",
+    "affected": {
+      "count": 30000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "대한항공도 임직원 개인정보 3만건 유출",
+        "publisher": "경향신문",
+        "url": "https://www.khan.co.kr/article/202512290920011",
+        "publishedAt": "2025-12-29"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-28-inha",
+    "org": "인하대",
+    "category": "education",
+    "attack": "ransomware",
+    "date": "2025-12-28",
+    "occurredAt": "2025-12-28",
+    "title": "랜섬웨어로 홈페이지 14시간 마비",
+    "summary": "랜섬웨어 조직 건라가 650GB를 탈취했다고 주장했고 학교는 학번과 연락처 유출을 인정했다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "랜섬웨어그룹 건라 \"인하대 해킹...학점·사진등 업로드\"",
+        "publisher": "지디넷코리아",
+        "url": "https://zdnet.co.kr/view?no=20251230101840",
+        "publishedAt": "2025-12-30"
+      },
+      {
+        "title": "인하대 구성원 개인정보 털렸다… 학번, 휴대폰 번호, 주소 유출",
+        "publisher": "경인일보",
+        "url": "https://www.kyeongin.com/article/1757501",
+        "publishedAt": "2026-01-09"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-26-shinsegae",
+    "org": "신세계",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2025-12-26",
+    "occurredAt": null,
+    "title": "임직원·협력사 직원 8만여 명 유출",
+    "summary": "사내 인트라넷에서 이름과 사번, 부서가 유출됐다. 고객 정보는 포함되지 않았다.",
+    "affected": {
+      "count": 80000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "신세계, 직원·협력사 8만명 개인정보 유출",
+        "publisher": "한국경제",
+        "url": "https://www.hankyung.com/article/2025122671971",
+        "publishedAt": "2025-12-26"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-27-upbit",
+    "org": "업비트",
+    "category": "finance",
+    "attack": "theft",
+    "date": "2025-11-27",
+    "occurredAt": "2025-11-27",
+    "title": "가상자산 445억 원 탈취",
+    "summary": "솔라나 계열 자산이 알 수 없는 지갑으로 전송됐다. 회원 피해는 회사 자산으로 메우기로 했다.",
+    "affected": {
+      "count": 44500000000,
+      "unit": "원"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "2019년 북한에 580억원 해킹당한 날, 업비트 6년만에 445억원 해킹사고 또 당했다",
+        "publisher": "경향신문",
+        "url": "https://www.khan.co.kr/article/202511271415001",
+        "publishedAt": "2025-11-27"
+      },
+      {
+        "title": "[업비트 해킹] 잔칫날 해킹 당한 업비트....김형년 부회장, 일정 취소 후 사태 진압 나서",
+        "publisher": "블록미디어",
+        "url": "https://www.blockmedia.co.kr/archives/1011940",
+        "publishedAt": "2025-11-27"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-20-coupang",
+    "org": "쿠팡",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2025-11-20",
+    "occurredAt": "2025-06-24",
+    "title": "고객 계정 약 3370만 건 유출",
+    "summary": "전직 직원이 공격했다. 합동조사단은 성명·이메일 3367만3817건 유출과 전화번호·주소 등이 담긴 배송지 목록 1억4000만여 건 조회를 구분했다.",
+    "affected": {
+      "count": 33673817,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "국내기업 해킹에 '속수무책' … SKT·KT·롯데카드·넷마블·업비트·쿠팡까지 업종불문",
+        "publisher": "뉴데일리",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2025/12/01/2025120100279.html",
+        "publishedAt": "2025-12-01"
+      },
+      {
+        "title": "쿠팡 VS 정부 조사단 개인정보 유출 건수 차이나는 이유",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20260210_0003510149",
+        "publishedAt": "2026-02-10"
+      }
+    ]
+  },
+  {
+    "id": "2025-10-17-onnara",
+    "org": "온나라시스템",
+    "category": "government",
+    "attack": "intrusion",
+    "date": "2025-10-17",
+    "occurredAt": null,
+    "title": "정부 업무망 해킹, 공무원 인증서 650명분 유출",
+    "summary": "공무원 업무 시스템에 외부인이 접근한 정황과 인증서 유출이 확인됐다.",
+    "affected": {
+      "count": 650,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "행안부 \"'온나라' 해킹 정황 확인…공무원 650명 인증서 유출\"(종합)",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20251017_0003366706",
+        "publishedAt": "2025-10-17"
+      }
+    ]
+  },
+  {
+    "id": "2025-09-21-asset-managers",
+    "org": "자산운용사 20여 곳",
+    "category": "finance",
+    "attack": "ransomware",
+    "date": "2025-09-21",
+    "occurredAt": null,
+    "title": "전산 위탁업체 랜섬웨어로 내부자료 유출",
+    "summary": "랜섬웨어 조직 킬린이 위탁업체 서버를 해킹해 중소형 운용사들의 자료가 유출됐다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "헤럴드경제 미주판",
+        "publisher": "헤럴드경제",
+        "url": "https://www.heraldk.com/article/2025092117455217720",
+        "publishedAt": "2025-09-22"
+      }
+    ]
+  },
+  {
+    "id": "2025-09-11-kt-femto",
+    "org": "KT",
+    "category": "telecom",
+    "attack": "theft",
+    "date": "2025-09-11",
+    "occurredAt": null,
+    "title": "불법 기지국으로 1만6647명 유출·결제 피해",
+    "summary": "불법 초소형 기지국이 망에 접속해 개인정보가 유출됐다. 368명이 약 2억4000만 원의 무단 소액결제 피해를 입었다.",
+    "affected": {
+      "count": 16647,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "\"전화번호 유출 넘어 돈까지 빠졌다\"…KT 개인정보 유출에 과징금 540억",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20260730_0003729203",
+        "publishedAt": "2026-07-30"
+      },
+      {
+        "title": "KT, 무단 결제사고 추가 피해 확인…362명 2.4억 털렸다",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20250918_0003334576",
+        "publishedAt": "2025-09-18"
+      }
+    ]
+  },
+  {
+    "id": "2025-09-02-lotte-card",
+    "org": "롯데카드",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2025-09-02",
+    "occurredAt": null,
+    "title": "회원 297만 명 정보 유출",
+    "summary": "28만 명은 카드번호와 비밀번호 두 자리, CVC까지 유출됐다.",
+    "affected": {
+      "count": 2970000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "롯데카드, '해킹' 297만명 털렸다…28만명은 CVC도 유출",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20250918_0003334430",
+        "publishedAt": "2025-09-18"
+      }
+    ]
+  },
+  {
+    "id": "2025-08-18-welcome-group",
+    "org": "웰컴금융그룹",
+    "category": "finance",
+    "attack": "ransomware",
+    "date": "2025-08-18",
+    "occurredAt": null,
+    "title": "대부업 계열사 랜섬웨어 감염",
+    "summary": "계열사 웰릭스에프앤아이대부가 해외 해커 조직의 공격을 받아 고객 정보 유출 여부를 조사했다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "웰컴금융도 랜섬웨어 해킹당했다",
+        "publisher": "경향신문",
+        "url": "https://www.khan.co.kr/article/202508182031005",
+        "publishedAt": "2025-08-18"
+      }
+    ]
+  },
+  {
+    "id": "2025-08-11-yes24-2",
+    "org": "예스24",
+    "category": "commerce",
+    "attack": "ransomware",
+    "date": "2025-08-11",
+    "occurredAt": "2025-08-11",
+    "title": "두 달 만에 다시 랜섬웨어 공격",
+    "summary": "새벽부터 접속이 끊겨 시스템을 긴급 차단하고 복구 작업에 들어갔다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "예스24, 두달 만에 또 랜섬웨어 공격...“시스템 긴급 차단 후 복구 중”",
+        "publisher": "보안뉴스",
+        "url": "https://m.boannews.com/html/detail.html?idx=138650",
+        "publishedAt": "2025-08-11"
+      }
+    ]
+  },
+  {
+    "id": "2025-07-14-sgi",
+    "org": "SGI서울보증",
+    "category": "finance",
+    "attack": "ransomware",
+    "date": "2025-07-14",
+    "occurredAt": "2025-07-14",
+    "title": "랜섬웨어로 보증서 발급 중단",
+    "summary": "전산이 멈춰 보증 업무가 중단됐다가 며칠 뒤 재개됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "우려가 현실로…SGI서울보증, 초유의 전산장애 원인 \"랜섬웨어 추정\"",
+        "publisher": "뉴스1",
+        "url": "https://www.news1.kr/amp/finance/insurance-card/5845873",
+        "publishedAt": "2025-07-14"
+      },
+      {
+        "title": "'랜섬웨어 장애' SGI서울보증, 보증서 발급 재개",
+        "publisher": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2025071710151640642",
+        "publishedAt": "2025-07-17"
+      }
+    ]
+  },
+  {
+    "id": "2025-06-09-yes24",
+    "org": "예스24",
+    "category": "commerce",
+    "attack": "ransomware",
+    "date": "2025-06-09",
+    "occurredAt": "2025-06-09",
+    "title": "랜섬웨어로 닷새 동안 서비스 중단",
+    "summary": "도서 주문과 공연 예매가 멈췄고 해커가 금전을 요구했다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "'이틀째 먹통' 예스24 해킹 당해...해커 측 금전 요구 중",
+        "publisher": "YTN",
+        "url": "https://www.ytn.co.kr/_ln/0103_202506101605023356",
+        "publishedAt": "2025-06-10"
+      },
+      {
+        "title": "[딜라이트닷넷] 서프샤크 “예스24 사용자 피해, 데이터 암호화 규모에 달려”",
+        "publisher": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2025061610051451935",
+        "publishedAt": "2025-06-16"
+      }
+    ]
+  },
+  {
+    "id": "2025-06-07-nrf",
+    "org": "한국연구재단",
+    "category": "government",
+    "attack": "leak",
+    "date": "2025-06-07",
+    "occurredAt": null,
+    "title": "논문투고 시스템 해킹으로 12만 명 유출",
+    "summary": "처음에는 유출이 없다고 했으나 이후 정부 조사로 유출이 확인돼 과징금을 받았다.",
+    "affected": {
+      "count": 120000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "연구자 등 12만명 정보 털린 한국연구재단 과징금 7억 제재",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20260128_0003494124",
+        "publishedAt": "2026-01-29"
+      },
+      {
+        "title": "한국연구재단 논문투고 시스템 ‘잼스’ 해킹 시도",
+        "publisher": "보안뉴스",
+        "url": "https://m.boannews.com/html/detail.html?idx=137559",
+        "publishedAt": "2025-06-07"
+      }
+    ]
+  },
+  {
+    "id": "2025-05-28-tiffany",
+    "org": "티파니",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2025-05-28",
+    "occurredAt": "2025-04-08",
+    "title": "국내 고객 정보 유출",
+    "summary": "고객 관리 플랫폼에 외부인이 접근했다. 직원이 전화 사기에 속아 권한을 넘긴 것으로 조사됐다.",
+    "affected": {
+      "count": 4600,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "명품·패션 가리지 않네…유통업계로 번진 '개인정보 유출' - 경제 | 기사",
+        "publisher": "더팩트",
+        "url": "https://news.tf.co.kr/read/economy/2209721.htm",
+        "publishedAt": "2025-05-28"
+      },
+      {
+        "title": "클라우드 계정 뺏긴 루이비통·보이스피싱에 속은 디올·티파니…韓 개인정보 털린 명품 브랜드들",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20260212_0003512428",
+        "publishedAt": "2026-02-12"
+      }
+    ]
+  },
+  {
+    "id": "2025-05-13-dior",
+    "org": "디올",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2025-05-13",
+    "occurredAt": null,
+    "title": "국내 고객 약 195만 명 유출",
+    "summary": "직원이 전화 사기에 속아 접근 권한을 넘겼고 연락처와 구매 정보가 유출됐다.",
+    "affected": {
+      "count": 1950000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "클라우드 계정 뺏긴 루이비통·보이스피싱에 속은 디올·티파니…韓 개인정보 털린 명품 브랜드들",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20260212_0003512428",
+        "publishedAt": "2026-02-12"
+      },
+      {
+        "title": "명품·패션 가리지 않네…유통업계로 번진 '개인정보 유출' - 경제 | 기사",
+        "publisher": "더팩트",
+        "url": "https://news.tf.co.kr/read/economy/2209721.htm",
+        "publishedAt": "2025-05-28"
+      }
+    ]
+  },
+  {
+    "id": "2025-05-02-albamon",
+    "org": "알바몬",
+    "category": "other",
+    "attack": "leak",
+    "date": "2025-05-02",
+    "occurredAt": "2025-04-30",
+    "title": "임시저장 이력서 약 2만2000건 유출",
+    "summary": "이력서 미리보기 기능에 비정상 접근이 있었고 이름과 전화번호가 포함됐다.",
+    "affected": {
+      "count": 22000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "알바몬도 해킹···이력서 정보 2만2000건 유출, 이름·전화번호 등 포함",
+        "publisher": "경향신문",
+        "url": "https://www.khan.co.kr/article/202505021208001",
+        "publishedAt": "2025-05-02"
+      }
+    ]
+  },
+  {
+    "id": "2025-04-23-ks-job",
+    "org": "KS한국고용정보",
+    "category": "other",
+    "attack": "leak",
+    "date": "2025-04-23",
+    "occurredAt": "2025-04-19",
+    "title": "직원 신분증·통장 사본까지 유출",
+    "summary": "인사시스템이 뚫려 급여 정보와 가족관계증명서 등도 유출됐다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "KS한국고용정보, 인사시스템 해킹 당해…직원 사진·급여 정보 ‘탈탈’",
+        "publisher": "보안뉴스",
+        "url": "https://m.boannews.com/html/detail.html?idx=136972",
+        "publishedAt": "2025-04-23"
+      },
+      {
+        "title": "KS한국고용정보 임직원 개인정보 유출…법인보험대리점서도 해킹 공격",
+        "publisher": "SBS",
+        "url": "https://biz.sbs.co.kr/amp/article/20000231346",
+        "publishedAt": "2025-04-28"
+      }
+    ]
+  },
+  {
+    "id": "2025-04-22-skt",
+    "org": "SK텔레콤",
+    "category": "telecom",
+    "attack": "leak",
+    "date": "2025-04-22",
+    "occurredAt": null,
+    "title": "유심 정보 해킹, 전체 이용자 2324만 명 유출",
+    "summary": "휴대전화번호와 유심 인증키 등 25종이 유출돼 역대 최대 과징금을 받았다.",
+    "affected": {
+      "count": 23244649,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "'유심 해킹' SKT, 고객 정보 털렸다…개보위 \"법 준수 여부 조사\"",
+        "publisher": "머니투데이",
+        "url": "https://www.mt.co.kr/tech/2025/04/22/2025042216060116049",
+        "publishedAt": "2025-04-22"
+      },
+      {
+        "title": "SKT 과징금 1300억…개인정보 유출 탐지부터 통지까지 모두 늦었다",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20250828_0003306373",
+        "publishedAt": "2025-08-28"
+      }
+    ]
+  },
+  {
+    "id": "2025-03-06-blackyak",
+    "org": "블랙야크",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2025-03-06",
+    "occurredAt": "2025-03-04",
+    "title": "홈페이지 회원 34만2253명 유출",
+    "summary": "이름과 생년월일, 휴대전화번호, 주소 등이 유출됐다.",
+    "affected": {
+      "count": 342253,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "블랙야크, 약 34만2253명 개인정보 유출",
+        "publisher": "보안뉴스",
+        "url": "https://m.boannews.com/html/detail.html?idx=136385",
+        "publishedAt": "2025-03-06"
+      }
+    ]
+  },
+  {
+    "id": "2025-03-04-wemix",
+    "org": "위믹스",
+    "category": "finance",
+    "attack": "theft",
+    "date": "2025-03-04",
+    "occurredAt": null,
+    "title": "가상자산 약 90억 원 탈취",
+    "summary": "위메이드의 가상자산 865만여 개가 유출돼 시세와 주가가 급락했다.",
+    "affected": {
+      "count": 9000000000,
+      "unit": "원"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "[그래픽] 최근 위메이드 주가 및 위믹스 시세 변동",
+        "publisher": "이데일리",
+        "url": "https://ceoscoredaily.com/page/view/2025030610551991820",
+        "publishedAt": "2025-03-06"
+      }
+    ]
+  },
+  {
+    "id": "2025-02-27-gs-shop",
+    "org": "GS샵",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2025-02-27",
+    "occurredAt": "2024-06-21",
+    "title": "홈쇼핑 고객 정보 약 158만 건 유출",
+    "summary": "다른 곳에서 유출된 아이디와 비밀번호를 대입하는 공격이 여덟 달 가까이 이어졌다.",
+    "affected": {
+      "count": 1580000,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "편의점 이어 홈쇼핑도 털렸다…GS샵 158만건 개인정보 추가 유출",
+        "publisher": "경향신문",
+        "url": "https://www.khan.co.kr/article/202502271030001",
+        "publishedAt": "2025-02-27"
+      }
+    ]
+  },
+  {
+    "id": "2025-01-07-gs25",
+    "org": "GS리테일",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2025-01-07",
+    "occurredAt": "2024-12-27",
+    "title": "GS리테일 홈페이지 고객 9만여 명 유출",
+    "summary": "다른 곳에서 유출된 로그인 정보를 대입해 이름과 연락처, 주소를 빼냈다.",
+    "affected": {
+      "count": 90000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "GS리테일, 해킹 공격으로 9만여 명 개인정보 유출",
+        "publisher": "스마트투데이",
+        "url": "https://www.smarttoday.co.kr/ko-kr/articles/69349",
+        "publishedAt": "2025-01-07"
+      }
+    ]
+  }
+]

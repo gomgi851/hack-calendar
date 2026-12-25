@@ -12,6 +12,7 @@ const button = cva(
         plain: "hover:bg-shade",
         paper: "bg-paper hover:bg-shade",
         solid: "bg-ink text-paper hover:opacity-85",
+        shade: "bg-shade hover:brightness-95 dark:hover:brightness-125",
         line: "border bg-paper hover:bg-shade",
       },
       size: { md: "h-11 px-3.5 text-[15px]", icon: "size-11" },

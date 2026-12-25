@@ -51,6 +51,26 @@ export interface Incident {
   sources: Source[]
 }
 
+/** public/data/assessments.json : npm run classify 가 만든다. 키는 사건 또는 뉴스 id */
+export interface Assessment {
+  severity: "major" | "caution" | "minor"
+  /** criteria 의 키 */
+  reasons: string[]
+  /** 비슷한 사건 id */
+  similar: string[]
+}
+export interface AssessmentFile {
+  items: Record<string, Assessment>
+  criteria: Record<string, { label: string; text: string }>
+}
+
+/** 화면에서 쓰는 사건: 분류 결과를 합친 것 */
+export interface Case extends Incident {
+  severity: Assessment["severity"]
+  reasons: { label: string; text: string }[]
+  similar: Case[]
+}
+
 /** public/data/news.json : { updatedAt: ISO 문자열, items: NewsItem[] } 자동 수집된 기사 제목 */
 export interface NewsItem {
   id: string
