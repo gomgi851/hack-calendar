@@ -26,7 +26,7 @@ export function Filters(p: Props) {
   ))
   return (
     <div className="flex flex-col gap-2 xl:gap-6 xl:overflow-y-auto">
-      <div role="group" aria-label="분야" className="grid grid-cols-4 gap-1 md:grid-cols-8 xl:flex xl:flex-col xl:gap-0.5">
+      <div role="group" aria-label="분야" className="-mx-3 flex gap-1 overflow-x-auto px-3 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-8 md:px-0 xl:flex xl:flex-col xl:gap-0.5">
         <FilterItem icon={LayoutGrid} label="전체" count={p.total} on={!p.cats.length} onClick={() => p.onCats([])} />
         {CATEGORIES.map((c) => (
           <FilterItem key={c.id} icon={c.icon} label={c.label} count={p.catCount.get(c.id) ?? 0} on={p.cats.includes(c.id)} onClick={() => p.onCats(toggle(p.cats, c.id))} />
@@ -63,7 +63,7 @@ export function FilterItem({ icon: Icon, label, count, on, onClick, tag, row }: 
       onClick={onClick}
       className={cn(
         "flex min-w-0 items-center rounded-lg bg-paper px-2.5 font-semibold whitespace-nowrap transition-colors xl:h-10 xl:flex-row xl:justify-start xl:gap-2.5 xl:bg-transparent xl:text-[15px]",
-        row ? "h-11 gap-2 text-[15px] max-sm:gap-1 max-sm:px-2" : "h-[52px] flex-col justify-center gap-1 text-[13px]",
+        row ? "h-11 shrink-0 gap-2 text-[15px] max-sm:gap-1 max-sm:px-2" : "h-11 shrink-0 gap-1.5 text-[15px] md:h-[52px] md:flex-col md:justify-center md:gap-1 md:text-[13px]",
         on ? "bg-ink text-paper xl:bg-ink" : "hover:bg-shade xl:hover:bg-paper",
         !count && !on && "opacity-40",
       )}
@@ -71,8 +71,8 @@ export function FilterItem({ icon: Icon, label, count, on, onClick, tag, row }: 
       {tag ? <span className={cn("grid size-6 shrink-0 place-items-center rounded-md max-sm:hidden", tag)}><Icon className="size-4" aria-hidden /></span>
         : <Icon className={cn("size-5 shrink-0", !row && "max-xl:hidden")} aria-hidden />}
       {tag && <span className={cn("rounded-md px-1.5 py-0.5 text-sm sm:hidden", tag)}>{label}</span>}
-      <span className={cn("truncate", !row && "max-xl:order-last", tag && "max-sm:hidden")}>{label}</span>
-      <span className={cn("font-bold xl:ml-auto xl:text-[15px]", row ? "ml-auto" : "text-lg leading-none")}>{count}</span>
+      <span className={cn("truncate", !row && "md:max-xl:order-last", tag && "max-sm:hidden")}>{label}</span>
+      <span className={cn("font-bold xl:ml-auto xl:text-[15px]", row ? "ml-auto" : "leading-none md:text-lg")}>{count}</span>
     </button>
   )
 }

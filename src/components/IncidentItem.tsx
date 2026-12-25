@@ -1,4 +1,4 @@
-import { Check, ChevronDown, ExternalLink, Share2 } from "lucide-react"
+import { BellRing, Check, ChevronDown, ChevronRight, ExternalLink, Share2, ShieldCheck, type LucideIcon } from "lucide-react"
 import { useState } from "react"
 import type { Case } from "@/types"
 import { affectedLabel, shortDay } from "@/lib/calendar"
@@ -10,7 +10,7 @@ export function IncidentItem({ incident: i, open, onToggle, onIncident }: {
   incident: Case; open: boolean; onToggle: () => void; onIncident: (i: Case) => void
 }) {
   const level = severityOf(i.severity)
-  const primaryPlaybook = i.playbooks[0]
+  const playbook = i.playbooks[0]
   return (
     <article id={`i-${i.id}`} className="border-b last:border-b-0">
       <h3>
@@ -29,75 +29,99 @@ export function IncidentItem({ incident: i, open, onToggle, onIncident }: {
       {open && (
         <div className="px-5 pb-5">
           <p className="leading-relaxed">{i.summary}</p>
-          <dl className="mt-3 grid grid-cols-[4.75rem_minmax(0,1fr)_2.75rem_minmax(0,1fr)] gap-y-2 border-t pt-3 text-[15px] leading-6">
-            {i.vector && <Fact label="패턴" wide>{i.vector}</Fact>}
-            {(i.reasons.length > 0 || i.facts.length > 0) && (
-              <Fact label="판단" wide>
-                {i.reasons.map((r) => (
-                  <span key={r.label} className="block">
-                    <span>{r.label}</span>
-                    <span className="ml-1.5 text-sm font-normal text-soft">{r.text}</span>
-                  </span>
-                ))}
-                {i.facts.length > 0 && (
-                  <span className="mt-1 block text-sm font-medium text-soft">{i.facts.join(" · ")}</span>
-                )}
-              </Fact>
-            )}
-            <Fact label="분야">{category(i.category).label}</Fact>
-            <Fact label="공격">{attack(i.attack).label}</Fact>
-            <Fact label="상태">{STATUS[i.status]}</Fact>
-            <Fact label="침해">{i.occurredAt ? shortDay(i.occurredAt) : "미상"}</Fact>
-            {primaryPlaybook && (
-              <Fact label="권고 대응" wide>
-                <span className="block font-bold">{primaryPlaybook.title}</span>
-                <span className="block text-sm font-semibold text-alert">{primaryPlaybook.report}</span>
-                <ol className="mt-1 list-decimal space-y-0.5 pl-4 text-sm font-normal leading-snug">
-                  {primaryPlaybook.steps.map((step) => <li key={step}>{step}</li>)}
-                </ol>
-              </Fact>
-            )}
-            {i.advisories.length > 0 && (
-              <Fact label="최신 공지" wide>
-                <span className="flex flex-col gap-1">
-                  {i.advisories.map((a) => (
-                    <a key={a.id} href={a.url} target="_blank" rel="noreferrer" className="group inline-flex flex-wrap items-baseline gap-x-1.5 text-sm leading-snug hover:underline">
-                      <span className="font-bold text-soft">{a.publisher}</span>
-                      <span className="font-semibold">{a.title}</span>
-                      <span className="text-xs text-soft">{a.publishedAt.slice(2).replaceAll("-", ".")}</span>
-                      <ExternalLink className="size-3 shrink-0 self-center text-soft" aria-hidden />
-                    </a>
-                  ))}
-                </span>
-              </Fact>
-            )}
-            <Fact label="출처" wide>
+          <div className="mt-4 flex flex-wrap items-center gap-1.5">
+            {[category(i.category), attack(i.attack)].map((m) => <span key={m.label} className={CHIP}><m.icon className="size-4 text-soft" aria-hidden />{m.label}</span>)}
+            <span className={CHIP}>{STATUS[i.status]}</span>
+            {i.occurredAt && i.occurredAt !== i.date && <span className={CHIP}>{occurred(i)} 침해</span>}
+          </div>
+
+          {i.reasons.length > 0 && (
+            <Block title={`${level.label} 판단`}>
+              <ul className="flex flex-col gap-1.5">
+                {i.reasons.map((r) => <li key={r.label} title={r.text} className="flex items-center gap-2 font-semibold"><Check className="size-4 shrink-0 text-alert" aria-hidden />{r.label}</li>)}
+              </ul>
+            </Block>
+          )}
+
+          <Block title="출처">
+            <ul className="-mx-2">
               {i.sources.map((s) => (
-                <a key={s.url} href={s.url} target="_blank" rel="noreferrer" title={s.title} className={cn(LINK, "mr-4")}>{s.publisher}<ExternalLink className="size-3.5" aria-hidden /></a>
+                <li key={s.url}>
+                  <a href={s.url} target="_blank" rel="noreferrer" title={s.title} className={ROW}>
+                    <span className="shrink-0 font-bold">{s.publisher}</span>
+                    <span className="min-w-0 flex-1 truncate text-soft">{s.title}</span>
+                    <ExternalLink className="size-4 shrink-0 text-soft" aria-hidden />
+                  </a>
+                </li>
               ))}
-              <ShareButton incident={i} />
-            </Fact>
-            {i.similar.length > 0 && (
-              <Fact label="비슷한 사고" wide>
+            </ul>
+          </Block>
+
+          {i.similar.length > 0 && (
+            <Block title="비슷한 사고">
+              <div className="flex flex-wrap gap-1.5">
                 {i.similar.map((s) => (
-                  <button key={s.id} type="button" onClick={() => onIncident(s)} title={s.title} className={cn(LINK, "mr-4")}>
-                    {s.org}
-                    {i.similarWhy[s.id] && <span className="text-xs font-medium text-soft no-underline">({i.similarWhy[s.id]})</span>}
+                  <button key={s.id} type="button" onClick={() => onIncident(s)} title={[s.title, i.similarWhy[s.id]].filter(Boolean).join(", ")} className={cn(CHIP, "h-9 hover:brightness-95 dark:hover:brightness-125")}>
+                    {s.org}<ChevronRight className="-mr-1 size-4 text-soft" aria-hidden />
                   </button>
                 ))}
-              </Fact>
+              </div>
+            </Block>
+          )}
+
+          <div className="mt-5 flex flex-col gap-1.5">
+            {playbook && (
+              <Fold icon={ShieldCheck} title="대응 방법">
+                <p className="font-bold">{playbook.title}</p>
+                <p className="mt-0.5 text-sm font-semibold text-alert">{playbook.report}</p>
+                <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-[15px] leading-snug marker:text-soft">
+                  {playbook.steps.map((step) => <li key={step}>{step}</li>)}
+                </ol>
+              </Fold>
             )}
-          </dl>
+            {i.advisories.length > 0 && (
+              <Fold icon={BellRing} title="관련 공지" count={i.advisories.length}>
+                <ul className="-mx-2">
+                  {i.advisories.map((a) => (
+                    <li key={a.id}>
+                      <a href={a.url} target="_blank" rel="noreferrer" className={cn(ROW, "items-start")}>
+                        <span className="flex-1 leading-snug font-semibold">{a.title}<span className="mt-0.5 block text-sm font-normal text-soft">{a.publisher} {shortDay(a.publishedAt)}</span></span>
+                        <ExternalLink className="mt-0.5 size-4 shrink-0 text-soft" aria-hidden />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </Fold>
+            )}
+            <ShareButton incident={i} />
+          </div>
         </div>
       )}
     </article>
   )
 }
 
-const LINK = "inline-flex items-center gap-1 font-semibold underline decoration-line decoration-2 underline-offset-4 hover:decoration-ink"
+const CHIP = "inline-flex h-8 items-center gap-1.5 rounded-md bg-shade px-2.5 text-sm font-semibold whitespace-nowrap"
+const ROW = "flex items-center gap-2 rounded-lg px-2 py-2 text-[15px] hover:bg-shade"
+const BAR = "flex h-11 w-full items-center gap-2 rounded-lg bg-shade px-3 text-[15px] font-semibold hover:brightness-95 dark:hover:brightness-125"
 
-function Fact({ label, wide, children }: { label: string; wide?: boolean; children: React.ReactNode }) {
-  return <><dt className="text-soft">{label}</dt><dd className={cn("font-semibold", wide && "col-span-3")}>{children}</dd></>
+/** 해가 다르면 연도까지 */
+const occurred = (i: Case) => `${i.occurredAt!.slice(0, 4) === i.date.slice(0, 4) ? "" : `${i.occurredAt!.slice(0, 4)}년 `}${shortDay(i.occurredAt!)}`
+
+function Block({ title, children }: { title: string; children: React.ReactNode }) {
+  return <section className="mt-5"><h4 className="mb-2 text-sm font-bold text-soft">{title}</h4>{children}</section>
+}
+
+function Fold({ icon: Icon, title, count, children }: { icon: LucideIcon; title: string; count?: number; children: React.ReactNode }) {
+  return (
+    <details className="group">
+      <summary className={cn(BAR, "cursor-pointer list-none [&::-webkit-details-marker]:hidden")}>
+        <Icon className="size-[18px] text-soft" aria-hidden />{title}{count && <span className="text-soft">{count}</span>}
+        <ChevronDown className="ml-auto size-5 text-soft transition-transform group-open:rotate-180" aria-hidden />
+      </summary>
+      <div className="px-3 pt-3 pb-2">{children}</div>
+    </details>
+  )
 }
 
 function ShareButton({ incident: i }: { incident: Case }) {
@@ -114,8 +138,8 @@ function ShareButton({ incident: i }: { incident: Case }) {
     } catch { /* 공유 취소 */ }
   }
   return (
-    <button type="button" onClick={share} className={cn(LINK, "float-right")}>
-      {done ? <><Check className="size-3.5" />복사됨</> : <><Share2 className="size-3.5" />공유</>}
+    <button type="button" onClick={share} className={BAR}>
+      {done ? <><Check className="size-[18px] text-alert" />복사됨</> : <><Share2 className="size-[18px] text-soft" />공유</>}
     </button>
   )
 }

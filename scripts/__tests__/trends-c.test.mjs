@@ -1,3 +1,4 @@
+import { advisoryTopic } from "../trends/advisories.mjs"
 import { expect, it, vi } from "vitest"
 import { accept, article, merge, parse, translate } from "../trends/opinions.mjs"
 import { reports, series } from "../trends/jobs.mjs"
@@ -65,4 +66,11 @@ it("계약 위반과 정렬·기간 중복을 잡는다", () => {
   validate("jobs", data, now)
   data.series[0].points[1].period = "2026-01"
   expect(() => validate("jobs", data, now)).toThrow(/period/)
+})
+
+it("advisoryTopic 은 낱말 속 글자를 AI 로 보지 않는다", () => {
+  expect(advisoryTopic("Six Apart Movable Type contains a command injection")).toBe("web")
+  expect(advisoryTopic("Mail server failed login")).not.toBe("ai")
+  expect(advisoryTopic("AI 에이전트 보안 권고")).toBe("ai")
+  expect(advisoryTopic("Cisco Secure Firewall")).toBe("network")
 })

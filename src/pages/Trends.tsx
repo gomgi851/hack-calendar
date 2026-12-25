@@ -6,6 +6,7 @@ import {
 import { useEffect, useState } from "react"
 import { Chart } from "@/components/Chart"
 import { FilterItem } from "@/components/Filters"
+import { productName, vulnType } from "@/lib/vuln"
 import { Button } from "@/components/ui/button"
 import { dayLabel, groupBy, shiftDay, todayKST } from "@/lib/calendar"
 import { load } from "@/lib/data"
@@ -68,15 +69,15 @@ function Layout<T extends { topic: Topic }>({ all = [], items, picked, extras, e
   return (
     <div className="grid flex-1 grid-cols-[minmax(0,1fr)] content-start gap-4 xl:grid-cols-[164px_minmax(0,1fr)] xl:gap-x-6 2xl:gap-x-12">
       <div className="flex flex-col gap-2 xl:sticky xl:top-6 xl:gap-6 xl:self-start">
-        {topics.length > 2 && <div role="group" aria-label="주제" className="grid grid-cols-5 gap-1 md:grid-cols-10 xl:flex xl:flex-col xl:gap-0.5">
+        {topics.length > 2 && <div role="group" aria-label="주제" className="-mx-3 flex gap-1 overflow-x-auto px-3 [scrollbar-width:none] sm:mx-0 sm:px-0 md:grid md:grid-cols-10 xl:flex xl:flex-col xl:gap-0.5">
           <FilterItem icon={LayoutGrid} label="전체" count={items.length} on={!now} onClick={() => setTopic(null)} />
           {topics.map((t) => <FilterItem key={t.id} icon={t.icon} label={t.label} count={count(items, (i) => i.topic === t.id)} on={now === t.id} onClick={() => setTopic(now === t.id ? null : t.id)} />)}
         </div>}
-        <div role="group" aria-label={extraLabel} className="grid grid-cols-2 gap-1 md:flex md:flex-wrap xl:flex-col xl:gap-0.5">
+        <div role="group" aria-label={extraLabel} className="-mx-3 flex gap-1 overflow-x-auto px-3 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0 xl:flex-col xl:flex-nowrap xl:gap-0.5">
           {extras.map((e) => <FilterItem key={e.id} row icon={e.icon} label={e.label} count={e.count} on={e.on} onClick={e.toggle} />)}
         </div>
       </div>
-      <main className="flex min-w-0 flex-col gap-8">
+      <main className="flex max-w-5xl min-w-0 flex-col gap-8">
         {before}
         {ready && (shown.length ? render(shown) : <p className="grid min-h-60 place-content-center rounded-xl bg-paper font-semibold text-soft">맞는 항목 없음</p>)}
         {after}
@@ -133,8 +134,8 @@ function Advisories({ q }: { q: string }) {
                       {a.cve && <span className="font-mono text-sm font-bold text-alert">{a.cve}</span>}
                       {a.ransomware && <span className="text-xs font-extrabold text-alert">랜섬웨어 악용</span>}
                     </span>
-                    <span className="mt-1 block text-[17px] leading-snug font-extrabold">{a.title}<Out /></span>
-                    <span className="mt-1 block text-[15px] leading-snug text-soft">{a.action}</span>
+                    <span className="mt-1.5 block text-[17px] leading-snug font-extrabold">{a.product ? productName(a) : a.title}<Out /></span>
+                    {a.product && <span className="mt-0.5 block text-[15px] leading-snug text-soft">{vulnType(a)}</span>}
                   </span>
                   <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-semibold lg:flex-col lg:items-end lg:justify-center">
                     <span>{a.publisher}</span>

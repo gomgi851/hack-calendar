@@ -14,7 +14,7 @@ export function ListView({ incidents, openId, onOpen, onIncident, onReset }: {
       </div>
     )
   return (
-    <div className="flex flex-col gap-8">
+    <div className="flex max-w-5xl flex-col gap-8">
       {[...groupBy(incidents, (i) => i.date.slice(0, 7))].map(([m, inMonth]) => (
         <section key={m}>
           <h2 className="mb-2 text-2xl font-black tracking-tight">

@@ -1,7 +1,8 @@
 import { useEffect, useRef } from "react"
 import type { Case } from "@/types"
-import { affectedLabel, DAY_STEPS, dayLabel, getCalendarCells, heat, shiftDay, WEEKDAYS } from "@/lib/calendar"
+import { affectedLabel, dayLabel, getCalendarCells, shiftDay, WEEKDAYS } from "@/lib/calendar"
 import { cn } from "@/lib/utils"
+import { SeverityBar } from "./SeverityBar"
 import { SeverityBadge } from "./ui/badge"
 import { HoverCard, HoverCardContent, HoverCardTrigger } from "./ui/hover-card"
 
@@ -11,6 +12,7 @@ export function MonthView({ month, date, today, byDay, onDate }: {
   const cells = getCalendarCells(month)
   const grid = useRef<HTMLDivElement>(null)
   const moved = useRef(false)
+  const max = Math.max(...cells.map((c) => (c.inMonth && byDay.get(c.date)?.length) || 0))
   const tabDay = date.startsWith(month) ? date : `${month}-01`
 
   useEffect(() => {
@@ -36,7 +38,7 @@ export function MonthView({ month, date, today, byDay, onDate }: {
         {WEEKDAYS.map((w, i) => <span key={w} className={cn("px-2 text-sm font-semibold text-soft max-sm:text-center", i === 0 && "text-alert")}>{w}</span>)}
       </div>
       <div ref={grid} onKeyDown={onKeyDown}
-        className="grid auto-rows-[62px] grid-cols-7 gap-[3px] sm:gap-1.5 sm:auto-rows-[clamp(78px,min(11.2cqw,11dvh),108px)]">
+        className="grid auto-rows-[66px] grid-cols-7 gap-[3px] sm:gap-1.5 sm:auto-rows-[clamp(78px,min(11.2cqw,11dvh),108px)]">
         {cells.map((c) => {
           if (!c.inMonth) return <span key={c.date} />
           const items = byDay.get(c.date) ?? []
@@ -54,16 +56,15 @@ export function MonthView({ month, date, today, byDay, onDate }: {
               aria-label={`${dayLabel(c.date)}, 사고 ${n}건`}
               onClick={() => onDate(c.date)}
               className={cn(
-                "flex min-w-0 flex-col rounded-lg p-1.5 text-left transition-[filter] hover:brightness-[.97] sm:px-2.5 sm:py-2 dark:hover:brightness-125",
-                heat(n, DAY_STEPS),
-                future && "bg-paper/45 text-soft",
+                "flex min-w-0 flex-col rounded-lg p-1.5 text-left transition-colors sm:px-2.5 sm:py-2",
+                n ? "bg-paper hover:bg-shade" : "bg-paper/45 text-soft",
                 c.date === date && "outline-[3px] -outline-offset-[3px] outline-ink outline-solid",
               )}
             >
               <span className="flex w-full items-start justify-between gap-1 max-sm:flex-col">
                 <span className={cn("text-[13px] leading-5 font-semibold sm:text-sm", c.date === today && "rounded bg-ink px-1.5 text-paper")}>{c.day}</span>
                 {n > 0 && (
-                  <span className="text-[26px] leading-none font-black tracking-tight max-sm:self-end sm:text-[clamp(24px,3.2cqw,31px)]">{n}<span className="ml-px text-xs font-bold">건</span></span>
+                  <span className="text-[22px] leading-none font-black tracking-tight max-sm:self-end sm:text-[clamp(24px,3.2cqw,31px)]">{n}<span className="ml-px text-xs font-bold">건</span></span>
                 )}
               </span>
               {n > 0 && (
@@ -72,6 +73,7 @@ export function MonthView({ month, date, today, byDay, onDate }: {
                   {items.map((i) => <span key={i.id} className={cn("w-full truncate", i.severity === "major" ? "font-extrabold" : "font-medium")}>{i.org}</span>)}
                 </span>
               )}
+              {n > 0 && <SeverityBar items={items} max={max} className="mt-auto h-1 shrink-0 sm:mt-1.5 sm:h-[5px]" />}
             </button>
           )
           if (!n) return cell

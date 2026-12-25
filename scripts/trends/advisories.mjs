@@ -14,16 +14,24 @@ export const KISA_FEEDS = [
 ]
 export const CISA_KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 
-function advisoryTopic(text) {
+/** 영문 낱말은 앞뒤가 글자가 아닐 때만 맞다. "contains" 속 ai 는 AI 가 아니다 */
+const word = (list) => new RegExp(`(?<![a-z])(?:${list})(?![a-z])`, "i")
+const TOPIC_RULES = [
+  ["ai", word("ai|llm|agent|chatgpt|copilot"), /에이전트|인공지능/],
+  ["malware", word("ransomware|malware"), /랜섬웨어|악성코드|트로이목마|백도어/],
+  ["cloud", word("cloud|kubernetes|docker|vmware|esxi|vcenter|servicenow|aws|azure"), /클라우드|컨테이너/],
+  ["network", word("vpn|router|firewall|gateway|f5|fortinet|ivanti|cisco|palo alto|nac|ztna|ssl"), /방화벽|라우터|스위치|네트워크/],
+  ["crypto", word("tls|crypto|cryptographic|keycloak|oauth|sso"), /암호|인증서|양자/],
+  ["web", word("chrome|firefox|safari|movable type|wordpress|php|sql|xss|cross-site|cms"), /웹|브라우저/],
+  ["privacy", word("privacy"), /개인정보|유출/],
+]
+
+export function advisoryTopic(text) {
   const s = String(text ?? "")
-  if (/ai|llm|에이전트|agent|인공지능|chatgpt|copilot/i.test(s)) return "ai"
-  if (/랜섬웨어|ransomware|악성코드|트로이목마|백도어|malware/i.test(s)) return "malware"
-  if (/클라우드|cloud|kubernetes|docker|vmware|esxi|servicenow|aws|azure|컨테이너/i.test(s)) return "cloud"
-  if (/vpn|방화벽|라우터|스위치|네트워크|f5|fortinet|ivanti|cisco|palo alto|nac|ztna|ssl/i.test(s)) return "network"
-  if (/암호|인증서|tls|양자|crypto|keycloak|oauth|sso/i.test(s)) return "crypto"
-  if (/웹|브라우저|chrome|firefox|safari|movable type|wordpress|php|sql|xss/i.test(s)) return "web"
-  if (/개인정보|유출|privacy/i.test(s)) return "privacy"
-  return guessTopic(s) === "other" ? "vuln" : guessTopic(s)
+  const hit = TOPIC_RULES.find(([, en, ko]) => en.test(s) || ko.test(s))
+  if (hit) return hit[0]
+  const guess = guessTopic(s)
+  return guess === "other" ? "vuln" : guess
 }
 
 function summarizeKevAction(row) {
@@ -93,7 +101,7 @@ export function parseCisaKev(data, nowMs = Date.now()) {
     const vendor = cleanText(row.vendorProject || "", 60) || null
     const product = cleanText(row.product || "", 80) || null
     const vulnName = cleanText(row.vulnerabilityName || "", 160)
-    const title = cleanText(`${vendor ?? ""} ${product ?? ""} — ${vulnName}`.replace(/^\s*—\s*/, ""), 200)
+    const title = vulnName || cleanText(`${vendor ?? ""} ${product ?? ""}`, 200)
     const dueDate = /^\d{4}-\d{2}-\d{2}$/.test(String(row.dueDate || "")) ? String(row.dueDate) : null
     const ransomware = String(row.knownRansomwareCampaignUse || "").toLowerCase() === "known"
     items.push({
@@ -103,7 +111,7 @@ export function parseCisaKev(data, nowMs = Date.now()) {
       publisher: "CISA KEV",
       region: "global",
       kind: "kev",
-      topic: advisoryTopic(`${vendor ?? ""} ${product ?? ""} ${vulnName} ${row.shortDescription ?? ""}`),
+      topic: advisoryTopic(`${vendor ?? ""} ${product ?? ""} ${vulnName}`),
       cve,
       vendor,
       product,

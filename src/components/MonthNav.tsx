@@ -1,8 +1,8 @@
 import NumberFlow from "@number-flow/react"
 import { ChevronLeft, ChevronRight } from "lucide-react"
-import { heat, MONTH_STEPS } from "@/lib/calendar"
 import type { Case } from "@/types"
 import { cn } from "@/lib/utils"
+import { SeverityBar } from "./SeverityBar"
 import { Button } from "./ui/button"
 
 /** 지금 보는 달과 건수, 그 아래 열두 달 */
@@ -11,6 +11,8 @@ export function MonthNav({ month, first, last, byMonth, onStep, onMonth, onToday
   onStep: (n: number) => void; onMonth: (m: string) => void; onToday: () => void
 }) {
   const year = month.slice(0, 4)
+  const months = Array.from({ length: 12 }, (_, i) => `${year}-${String(i + 1).padStart(2, "0")}`)
+  const max = Math.max(...months.map((m) => byMonth.get(m)?.length ?? 0))
   return (
     <div className="flex flex-col gap-3 xl:gap-4">
       <div className="flex items-center gap-1">
@@ -23,8 +25,9 @@ export function MonthNav({ month, first, last, byMonth, onStep, onMonth, onToday
         <Button variant="paper" size="icon" aria-label="다음 달" title="다음 달" disabled={month >= last} onClick={() => onStep(1)}><ChevronRight className="size-6" /></Button>
       </div>
       <div role="group" aria-label={`${year}년`} className="grid grid-cols-12 gap-[3px] sm:gap-1.5">
-        {Array.from({ length: 12 }, (_, i) => `${year}-${String(i + 1).padStart(2, "0")}`).map((m) => {
-          const n = byMonth.get(m)?.length ?? 0
+        {months.map((m) => {
+          const items = byMonth.get(m) ?? []
+          const n = items.length
           const off = m < first || m > last
           return (
             <button
@@ -35,14 +38,15 @@ export function MonthNav({ month, first, last, byMonth, onStep, onMonth, onToday
               aria-label={`${Number(m.slice(5))}월, ${n}건`}
               onClick={() => onMonth(m)}
               className={cn(
-                "flex h-11 min-w-0 flex-col items-center justify-center rounded-md leading-none sm:rounded-lg gap-0.5 2xl:flex-row 2xl:gap-1.5",
-                heat(n, MONTH_STEPS),
-                m === month && "outline-[3px] -outline-offset-[3px] outline-ink outline-solid",
+                "flex min-w-0 flex-col items-center rounded-lg px-1 pt-1.5 pb-1.5 leading-none transition-colors sm:px-2",
+                m === month ? "bg-paper" : "text-soft hover:bg-paper/60 hover:text-ink",
                 off && "opacity-40",
               )}
             >
-              <span className="text-xs font-medium sm:text-sm">{Number(m.slice(5))}<span className="max-sm:hidden">월</span></span>
-              {n > 0 && <span className="text-[15px] font-extrabold">{n}</span>}
+              <span className="flex h-[60px] w-full max-w-12 flex-col items-center justify-end gap-1">
+                {n > 0 && <><span className="text-[13px] font-extrabold sm:text-[15px]">{n}</span><SeverityBar vertical items={items} max={max} /></>}
+              </span>
+              <span className={cn("mt-1.5 text-xs sm:text-sm", m === month ? "font-extrabold" : "font-medium")}>{Number(m.slice(5))}<span className="max-sm:hidden">월</span></span>
             </button>
           )
         })}
