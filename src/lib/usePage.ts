@@ -1,9 +1,10 @@
-import { BriefcaseBusiness, CalendarDays, FolderGit2, MessageSquareQuote, ScrollText, type LucideIcon } from "lucide-react"
+import { BriefcaseBusiness, CalendarDays, FolderGit2, MessageSquareQuote, ScrollText, ShieldAlert, type LucideIcon } from "lucide-react"
 import { useCallback, useEffect, useState } from "react"
 
-export type Page = "incidents" | "projects" | "papers" | "opinions" | "jobs"
+export type Page = "incidents" | "advisories" | "projects" | "papers" | "opinions" | "jobs"
 export const PAGES: { id: Page; label: string; icon: LucideIcon }[] = [
   { id: "incidents", label: "사고", icon: CalendarDays },
+  { id: "advisories", label: "대응", icon: ShieldAlert },
   { id: "projects", label: "프로젝트", icon: FolderGit2 },
   { id: "papers", label: "논문", icon: ScrollText },
   { id: "opinions", label: "의견", icon: MessageSquareQuote },

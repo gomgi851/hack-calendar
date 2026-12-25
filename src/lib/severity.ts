@@ -48,7 +48,26 @@ export const bySeverity = (a: Case, b: Case) =>
 export function toCases(incidents: Incident[], file: AssessmentFile | null): Case[] {
   const cases = incidents.map((i): Case => {
     const a = file?.items[i.id]
-    return { ...i, severity: a?.severity ?? severity(i), reasons: (a?.reasons ?? []).flatMap((r) => file?.criteria[r] ?? []), similar: [] }
+    const playbooks = (a?.playbooks ?? []).flatMap((id) => {
+      const p = file?.playbooks?.[id]
+      return p ? [{ id, ...p }] : []
+    })
+    const advisories = (a?.advisories ?? []).flatMap((id) => {
+      const adv = file?.advisories?.[id]
+      return adv ? [{ id, ...adv }] : []
+    })
+    const similarWhy = Object.fromEntries((a?.similarMeta ?? []).map((m) => [m.id, m.why]))
+    return {
+      ...i,
+      severity: a?.severity ?? severity(i),
+      reasons: (a?.reasons ?? []).flatMap((r) => file?.criteria[r] ?? []),
+      vector: a?.vector ?? null,
+      facts: a?.facts ?? [],
+      playbooks,
+      advisories,
+      similar: [],
+      similarWhy,
+    }
   })
   const byId = new Map(cases.map((c) => [c.id, c]))
   for (const c of cases) c.similar = (file?.items[c.id]?.similar ?? []).flatMap((id) => byId.get(id) ?? [])

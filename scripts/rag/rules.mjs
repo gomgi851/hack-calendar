@@ -282,5 +282,67 @@ export function assessByRule(item, allCriteria, facts = null) {
     category,
     attack,
     reasons: pickReasons(reasons, validSet),
+    vector: detectVector({ ...item, category, attack, status }, text, info),
+    facts: extractEvidence({ ...item, affected, status, attack }, info),
   }
+}
+
+const SENSITIVE_LABELS = {
+  rrn: "주민등록번호",
+  passport: "여권번호",
+  medical: "의료·진료정보",
+  finance: "계좌·카드·금융정보",
+  auth: "비밀번호·인증서",
+}
+
+const VECTOR_RULES = [
+  { id: "credential-stuffing", label: "크리덴셜 스터핑·계정 탈취", playbook: "credential-stuffing", re: /크리덴셜\s*스터핑|무작위\s*대입|계정\s*도용|비밀번호\s*탈취|무단\s*로그인|세션\s*탈취/i },
+  { id: "supply-chain-vendor", label: "공급망·협력사·외주 경유", playbook: "supply-chain-vendor", re: /협력사|외주|위탁사|공급망|유지보수|더존비즈온|위장\s*취업|솔루션\s*경유|그룹웨어|erp\s*해킹/i },
+  { id: "web-sqli-webshell", label: "웹 취약점·웹쉘/SQLi 침입", playbook: "web-sqli-webshell", re: /sql\s*인젝션|sqli|웹쉘|웹\s*취약점|홈페이지\s*변조|관리자\s*페이지|파일\s*업로드|xss|api\s*취약점/i },
+  { id: "network-vpn-edge", label: "VPN·네트워크 장비 침투", playbook: "network-vpn-edge", re: /vpn|방화벽|네트워크\s*장비|제로데이|원격\s*코드\s*실행|rce|ivanti|fortinet|vmware|f5|ssl\s*취약점/i },
+  { id: "cloud-db-misconfig", label: "클라우드·DB 권한/설정 침해", playbook: "cloud-db-misconfig", re: /클라우드|aws|azure|gcp|s3|버킷|iam|액세스\s*키|데이터베이스\s*노출|db\s*노출|설정\s*오류/i },
+]
+
+export function detectVector(item, text, info) {
+  const s = String(text ?? "")
+  for (const r of VECTOR_RULES) {
+    if (r.re.test(s)) return { id: r.id, label: r.label, playbook: r.playbook }
+  }
+  if (item.attack === "ransomware") {
+    if (info.serviceOutage) return { id: "ransomware-outage", label: "랜섬웨어·시스템 마비", playbook: "ransomware-outage" }
+    if (item.status === "claimed") return { id: "ransomware-extortion", label: "랜섬웨어·다크웹 유출 주장", playbook: "ransomware-extortion" }
+    return { id: "ransomware-outage", label: "랜섬웨어 침해", playbook: "ransomware-outage" }
+  }
+  if (item.attack === "theft") return { id: "crypto-theft", label: "가상자산·부정결제 탈취", playbook: "crypto-theft" }
+  if (item.attack === "ddos") return { id: "ddos-mitigation", label: "디도스(DDoS) 트래픽 공격", playbook: "ddos-mitigation" }
+  if (info.leakedSensitive.length > 0) return { id: "sensitive-pii-leak", label: "민감정보 포함 유출", playbook: "sensitive-pii-leak" }
+  if (STRICT_CATEGORIES.has(item.category)) return { id: "finance-gov-strict", label: "금융·공공기관 침해", playbook: "finance-gov-strict" }
+  return { id: "general-intrusion", label: item.attack === "leak" ? "외부 침입·정보 유출" : "서버·내부망 침입", playbook: "general-intrusion" }
+}
+
+function formatCountKo(affected) {
+  if (!affected) return null
+  const { count, unit } = affected
+  if (unit === "원" && count >= 1e8) return `${(count / 1e8).toFixed(count % 1e8 === 0 ? 0 : 1)}억 원`
+  if (count >= 1e4) return `${(count / 1e4).toFixed(count % 1e4 === 0 ? 0 : 1)}만 ${unit}`
+  return `${count.toLocaleString("ko-KR")}${unit}`
+}
+
+export function extractEvidence(item, info) {
+  const out = []
+  if (item.affected) out.push(`확인 규모: ${formatCountKo(item.affected)}`)
+  if (info.leakedSensitive.length > 0) {
+    out.push(`민감정보 유출: ${info.leakedSensitive.map(k => SENSITIVE_LABELS[k] ?? k).join(", ")}`)
+  }
+  if (info.encryptedSensitive.length > 0) {
+    const note = info.keySafe ? " (복호화 키 안전)" : ""
+    out.push(`암호화 유출: ${info.encryptedSensitive.map(k => SENSITIVE_LABELS[k] ?? k).join(", ")}${note}`)
+  }
+  if (info.serviceOutage) out.push("서비스·업무 중단 또는 긴급 차단 확인")
+  if (info.negatedSensitive.length > 0 && info.leakedSensitive.length === 0) {
+    out.push(`미포함 확인: ${info.negatedSensitive.map(k => SENSITIVE_LABELS[k] ?? k).join(", ")}`)
+  }
+  if (item.status === "claimed") out.push("공격자 주장 단계(기관 공식 미확인)")
+  else if (item.status === "investigating") out.push("피해 범위·경위 조사 중")
+  return out.slice(0, 4)
 }

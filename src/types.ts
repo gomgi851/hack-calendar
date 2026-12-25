@@ -57,19 +57,49 @@ export interface Assessment {
   severity: "major" | "caution" | "minor"
   /** criteria 의 키 */
   reasons: string[]
+  /** 탐지된 위협 패턴·공격 경로 */
+  vector?: string | null
+  /** 본문에서 추출한 핵심 판단 사실 */
+  facts?: string[]
+  /** playbooks 의 키 */
+  playbooks?: string[]
+  /** advisories 의 키 (관련 2026 최신 대응 공지) */
+  advisories?: string[]
   /** 비슷한 사건 id */
   similar: string[]
+  /** 비슷한 사건별 유사 근거 */
+  similarMeta?: { id: string; why: string }[]
+}
+export interface PlaybookInfo {
+  title: string
+  report: string
+  steps: string[]
+}
+export interface RelatedAdvisory {
+  title: string
+  publisher: string
+  url: string
+  publishedAt: string
+  action: string
+  cve: string | null
 }
 export interface AssessmentFile {
   items: Record<string, Assessment>
   criteria: Record<string, { label: string; text: string }>
+  playbooks?: Record<string, PlaybookInfo>
+  advisories?: Record<string, RelatedAdvisory>
 }
 
 /** 화면에서 쓰는 사건: 분류 결과를 합친 것 */
 export interface Case extends Incident {
   severity: Assessment["severity"]
   reasons: { label: string; text: string }[]
+  vector: string | null
+  facts: string[]
+  playbooks: (PlaybookInfo & { id: string })[]
+  advisories: (RelatedAdvisory & { id: string })[]
   similar: Case[]
+  similarWhy: Record<string, string>
 }
 
 /** public/data/news.json : { updatedAt: ISO 문자열, items: NewsItem[] } 자동 수집된 기사 제목 */
@@ -127,8 +157,41 @@ export interface Paper {
   venue: string | null
   citations: number | null
   /** 주목받는 까닭. 점수를 만든 근거만 */
-  signals: ("top-venue" | "award" | "cited" | "discussed")[]
+  signals: ("recent" | "top-venue" | "award" | "cited" | "discussed")[]
   publishedAt: string
+}
+
+/** public/data/trends/advisories.json : 최신 보안공지·대응 가이드·CISA KEV */
+export interface Advisory {
+  id: string
+  url: string
+  title: string
+  publisher: string
+  region: "kr" | "global"
+  kind: "notice" | "guide" | "vuln" | "kev"
+  topic: Topic
+  cve: string | null
+  vendor: string | null
+  product: string | null
+  action: string
+  dueDate: string | null
+  ransomware: boolean
+  publishedAt: string
+}
+
+/** 실시간 국내 보안 채용 공고 (점핏·링커리어·랠릿) */
+export interface JobPosting {
+  id: string
+  title: string
+  company: string
+  url: string
+  source: string
+  career: string
+  experience: "newcomer" | "experienced" | "any"
+  location: string | null
+  deadline: string | null
+  skills: string[]
+  topic: Topic
 }
 
 /** public/data/trends/opinions.json : TrendFile<Opinion>, publishedAt 내림차순 */
@@ -158,6 +221,8 @@ export interface JobsFile {
     /** period 는 "2025" 나 "2026-03" */
     points: { period: string; value: number }[]
   }[]
+  /** 실시간 국내 보안 채용 공고 */
+  postings?: JobPosting[]
   /** 채용·인력 변화를 다룬 기사와 보고서 */
   items: Opinion[]
 }

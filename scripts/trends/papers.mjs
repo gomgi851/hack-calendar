@@ -11,11 +11,12 @@ import {
 } from "./summarize.mjs"
 
 const DEFAULT_OUT = new URL("../../public/data/trends/papers.json", import.meta.url)
-const TARGET_TOTAL = 60
-const PER_VENUE_LIMIT = 13
+const TARGET_TOTAL = 65
+const PER_VENUE_LIMIT = 10
+const RECENT_ARXIV_LIMIT = 18
 const ARXIV_INTERVAL_MS = 3100
 const DAY_MS = 86400000
-const SIGNAL_ORDER = ["top-venue", "award", "cited", "discussed"]
+const SIGNAL_ORDER = ["recent", "top-venue", "award", "cited", "discussed"]
 
 export const BIG4_VENUES = [
   { id: "S4210233669", label: "IEEE S&P" },
@@ -228,6 +229,22 @@ async function fetchOpenAlexByArxivIds(ids, fetchFn) {
   return out
 }
 
+async function fetchRecentArxivDefense(nowMs, fetchFn) {
+  const cutoff = kstDate(nowMs - 30 * DAY_MS)
+  const today = kstDate(nowMs)
+  const q = "cat:cs.CR AND (ti:vulnerability OR ti:defense OR ti:ransomware OR ti:malware OR ti:agent OR ti:llm OR ti:exploit OR ti:patch OR ti:detection OR ti:injection OR ti:supply OR ti:zero-day)"
+  const url = `https://export.arxiv.org/api/query?search_query=${encodeURIComponent(q)}&sortBy=submittedDate&sortOrder=descending&max_results=35`
+  const response = await fetchFn(url, {
+    headers: { "User-Agent": "hack-calendar" },
+    signal: AbortSignal.timeout(15000),
+  })
+  if (!response.ok) throw Error(`arXiv 최신 HTTP ${response.status}`)
+  const xml = await response.text()
+  return parseArxivXml(xml)
+    .filter(a => a.publishedAt >= cutoff && a.publishedAt <= today)
+    .slice(0, RECENT_ARXIV_LIMIT)
+}
+
 export async function collectPapers(options = {}) {
   const outFile = options.outFile ?? DEFAULT_OUT
   const pendingFile = options.pendingFile
@@ -303,10 +320,43 @@ export async function collectPapers(options = {}) {
     console.warn("HN+arXiv 수집 실패:", error.message)
   }
 
+  // 3) 최근 30일(2026년 12월 등) 최신 arXiv cs.CR 보안·AI보안·취약점 대응 논문
+  try {
+    await sleep(ARXIV_INTERVAL_MS)
+    const recentItems = await fetchRecentArxivDefense(nowMs, fetchFn)
+    successes++
+    let added = 0
+    for (const a of recentItems) {
+      const existing = byId.get(a.id)
+      if (existing) {
+        existing.signals = normalizeSignals([...existing.signals, "recent"])
+        continue
+      }
+      byId.set(a.id, {
+        id: a.id,
+        url: `https://arxiv.org/abs/${a.id}`,
+        title: a.title,
+        raw: a.abstract || a.title,
+        summary: "",
+        topic: "other",
+        authors: a.authors,
+        venue: "arXiv cs.CR",
+        citations: null,
+        signals: normalizeSignals(["recent"]),
+        publishedAt: a.publishedAt,
+      })
+      added++
+    }
+    console.log(`arXiv 최근 30일 cs.CR: +${added}`)
+  } catch (error) {
+    console.warn("arXiv 최신 수집 실패:", error.message)
+  }
+
   if (!successes) throw Error("모든 논문 수집 실패, 기존 파일 유지")
 
-  // Rank candidates by signal strength & citations, then keep TARGET_TOTAL
+  // Rank candidates by recency + signal strength & citations, then keep TARGET_TOTAL
   const scorePaper = p =>
+    (p.signals.includes("recent") ? 220 : 0) +
     p.signals.length * 100 +
     (p.signals.includes("discussed") ? 80 : 0) +
     (p.signals.includes("top-venue") ? 50 : 0) +

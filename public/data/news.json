@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:55:53+09:00",
+  "updatedAt": "2026-12-25T19:08:59+09:00",
   "items": [
     {
       "id": "9c1a21fc2ead70473a49",
@@ -10,11 +10,27 @@
       "category": null
     },
     {
+      "id": "a29a41c86499279d5a95",
+      "title": "사이버 고속도로 뚫린 한국…\"해커들에게 좋은 먹잇감\"",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524191",
+      "publishedAt": "2026-12-25T18:11:26+09:00",
+      "category": null
+    },
+    {
       "id": "7f2528617d9c1a29db76",
       "title": "43억 뜯어낸 랜섬웨어 조직원…국제 공조로 7년 만에 송환",
       "publisher": "한국경제",
       "url": "https://www.hankyung.com/article/2026122524181",
       "publishedAt": "2026-12-25T18:10:00+09:00",
+      "category": null
+    },
+    {
+      "id": "d7973134efc8b1e2403c",
+      "title": "상미당홀딩스 자회사 섹타나인, 알릴수록 불어나는 개인정보 유출",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029736",
+      "publishedAt": "2026-12-25T17:59:51+09:00",
       "category": null
     },
     {
@@ -40,6 +56,14 @@
       "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029735",
       "publishedAt": "2026-12-25T17:10:30+09:00",
       "category": "education"
+    },
+    {
+      "id": "dbe7c4a32d5f5d94a150",
+      "title": "케이에스넷, 카드번호·유효기간 3,066건 유출···한 달 만에 발견",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029734",
+      "publishedAt": "2026-12-25T16:58:17+09:00",
+      "category": null
     },
     {
       "id": "10add479e928743758d8",
@@ -74,14 +98,6 @@
       "category": "government"
     },
     {
-      "id": "817e82d2e9b6473eb849",
-      "title": "여행자 세관신고 웹 해킹…\"86만명 정보 노출 추정\"",
-      "publisher": "이데일리",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01597366645682128",
-      "publishedAt": "2026-12-25T14:39:09+09:00",
-      "category": null
-    },
-    {
       "id": "fa59518e25511e3dd806",
       "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
       "publisher": "데일리시큐",
@@ -114,6 +130,14 @@
       "category": null
     },
     {
+      "id": "288aff4c86e399a329fc",
+      "title": "여행자 세관신고 웹 뚫려… 86만명 정보 유출 추정",
+      "publisher": "대전일보",
+      "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2323095",
+      "publishedAt": "2026-12-25T06:05:00+09:00",
+      "category": null
+    },
+    {
       "id": "fa152704b68897bd097b",
       "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
       "publisher": "데일리시큐",
@@ -138,6 +162,14 @@
       "category": null
     },
     {
+      "id": "cde37eeeb2c4baf47805",
+      "title": "[단독] 웅진, 이름·휴대전화·이메일 유출 가능성…24일에 28일 공지",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029728",
+      "publishedAt": "2026-12-24T23:59:08+09:00",
+      "category": null
+    },
+    {
       "id": "ddbdf19f274d16562104",
       "title": "웅진그룹, 계열사 이어 지주사까지 뚫려···임직원 성명·사번 유출",
       "publisher": "내외경제TV",
@@ -154,14 +186,6 @@
       "category": "education"
     },
     {
-      "id": "3def678efd5beba73971",
-      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
-      "publisher": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224170700002",
-      "publishedAt": "2026-12-24T20:15:55+09:00",
-      "category": "medical"
-    },
-    {
       "id": "7e7ec10f5eb87c3b1b86",
       "title": "[Leaders] [단독] 삼성전자, 개인정보 1600건 유출… 개보위 조사 착수",
       "publisher": "IT조선",
@@ -170,12 +194,28 @@
       "category": "other"
     },
     {
+      "id": "480d2cf002d4593db620",
+      "title": "티맥스티베로, 사내 업무 시스템 운영 중단···협력사 정보 유출 가능성",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029720",
+      "publishedAt": "2026-12-24T17:57:49+09:00",
+      "category": null
+    },
+    {
       "id": "2b87dd4797920ae2f29c",
       "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
       "publisher": "보안뉴스",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148240",
       "publishedAt": "2026-12-24T17:37:32+09:00",
       "category": "commerce"
+    },
+    {
+      "id": "dde13a877623be16f282",
+      "title": "예지솔루션, 보안 침해사고···개인정보 유출 미확인",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029714",
+      "publishedAt": "2026-12-24T17:33:43+09:00",
+      "category": null
     },
     {
       "id": "01f104087a9085b56941",
@@ -216,6 +256,14 @@
       "url": "https://www.boannews.com/news/articleView.html?idxno=148230",
       "publishedAt": "2026-12-24T13:23:35+09:00",
       "category": "education"
+    },
+    {
+      "id": "d0c7d14d1879bf6ce8c5",
+      "title": "서울대병원 결제 위탁업체 해킹…일부 환자 개인정보 유출",
+      "publisher": "대전일보",
+      "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2323052",
+      "publishedAt": "2026-12-24T12:33:00+09:00",
+      "category": "medical"
     },
     {
       "id": "d2f6fc8ab3a29e2cbf1c",
@@ -298,6 +346,14 @@
       "category": null
     },
     {
+      "id": "2d46d896da0d174374cd",
+      "title": "2단계 인증·패스키 다 켰는데...PS 계정 1분 만에 털렸다",
+      "publisher": "게임와이",
+      "url": "https://www.gamey.kr/news/articleView.html?idxno=3020526",
+      "publishedAt": "2026-12-23T16:56:12+09:00",
+      "category": null
+    },
+    {
       "id": "d14da05b690b67925e72",
       "title": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출",
       "publisher": "보안뉴스",
@@ -336,6 +392,14 @@
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
       "publishedAt": "2026-12-23T01:34:11+09:00",
       "category": "education"
+    },
+    {
+      "id": "90a7274a9825eda4bc4c",
+      "title": "중소기업 사이버 침해사고, 예방부터 피해 보상까지 지원한다",
+      "publisher": "KISA(보도자료)",
+      "url": "http://www.kisa.or.kr/402/form?postSeq=2668",
+      "publishedAt": "2026-12-17T09:00:00+09:00",
+      "category": null
     }
   ]
 }

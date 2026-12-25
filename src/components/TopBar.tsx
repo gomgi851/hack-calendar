@@ -11,7 +11,14 @@ const VIEWS = [
   { id: "list", label: "목록", icon: List },
 ] as const
 
-const HINT: Record<Page, string> = { incidents: "기관 검색", projects: "프로젝트 검색", papers: "논문 검색", opinions: "의견 검색", jobs: "채용 검색" }
+const HINT: Record<Page, string> = {
+  incidents: "기관 검색",
+  advisories: "취약점·CVE·제품 검색",
+  projects: "프로젝트 검색",
+  papers: "논문 검색",
+  opinions: "의견 검색",
+  jobs: "채용·기업·기술 검색",
+}
 
 export function TopBar({ page, onPage, q, onSearch, onHome, children }: {
   page: Page; onPage: (p: Page) => void; q: string; onSearch: (q: string) => void; onHome: () => void

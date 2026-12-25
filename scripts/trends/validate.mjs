@@ -1,7 +1,7 @@
 import { httpUrl, realDate, kst } from "../lib/news.mjs"
 import { TOPICS, readJson } from "./summarize.mjs"
 
-const names = ["projects", "papers", "opinions", "jobs"]
+const names = ["advisories", "projects", "papers", "opinions", "jobs"]
 const text = (s, max = 256) => typeof s === "string" && s.trim() && s.length <= max && !/[\p{Cc}\p{Cf}]|<[^>]+>/u.test(s)
 const count = n => Number.isSafeInteger(n) && n >= 0
 const region = s => ["kr", "global"].includes(s)
@@ -31,6 +31,18 @@ export function validate(name, data, now = Date.now()) {
     check(!urls.has(canonical.href), "url 중복")
     urls.add(canonical.href)
     check(TOPICS.includes(x.topic), "topic")
+    if (name === "advisories") {
+      check(text(x.title, 256) && text(x.publisher) && region(x.region), "title/publisher/region")
+      check(["notice", "guide", "vuln", "kev"].includes(x.kind), "kind")
+      check(text(x.action, 300), "action")
+      check(x.cve === null || /^CVE-\d{4}-\d{4,7}$/.test(x.cve), "cve")
+      check(x.dueDate === null || realDate(x.dueDate), "dueDate")
+      check(typeof x.ransomware === "boolean", "ransomware")
+      const ms = Date.parse(x.publishedAt + "T00:00:00+09:00")
+      check(realDate(x.publishedAt) && x.publishedAt <= today && ms <= previous, "publishedAt 날짜·정렬")
+      previous = ms
+      continue
+    }
     if (!articles) check(text(x.summary, name === "projects" ? 60 : 80) && /[가-힣]/.test(x.summary), "summary")
     if (name === "projects") {
       check(/^[^/\s]+\/[^/\s]+$/.test(x.id), "owner/repo")
@@ -51,7 +63,7 @@ export function validate(name, data, now = Date.now()) {
       check(x.venue === null || text(x.venue), "venue")
       check(x.citations === null || count(x.citations), "citations")
       check(Array.isArray(x.signals) && new Set(x.signals).size === x.signals.length &&
-        x.signals.every(s => ["top-venue", "award", "cited", "discussed"].includes(s)), "signals")
+        x.signals.every(s => ["recent", "top-venue", "award", "cited", "discussed"].includes(s)), "signals")
     } else {
       check(region(x.region) && text(x.publisher), "region/publisher")
       check(x.author === null || text(x.author), "author")
@@ -59,6 +71,21 @@ export function validate(name, data, now = Date.now()) {
     }
   }
   if (name !== "jobs") return
+  if (Array.isArray(data.postings)) {
+    const pIds = new Set()
+    for (const [i, p] of data.postings.entries()) {
+      at = "jobs.postings[" + i + "]"
+      check(text(p?.id) && !pIds.has(p.id), "id")
+      pIds.add(p.id)
+      check(text(p.title, 200) && text(p.company, 100) && text(p.source, 40) && text(p.career, 40), "fields")
+      check(["newcomer", "experienced", "any"].includes(p.experience), "experience")
+      check(link(p.url), "url")
+      check(TOPICS.includes(p.topic), "topic")
+      check(p.location === null || text(p.location, 60), "location")
+      check(p.deadline === null || realDate(p.deadline), "deadline")
+      check(Array.isArray(p.skills) && p.skills.every(s => text(s, 40)), "skills")
+    }
+  }
   at = "jobs.series"
   check(Array.isArray(data.series) && data.series.length >= 4 && data.series.length <= 8, "개수")
   for (const s of data.series) {

@@ -13,12 +13,12 @@ import {
 const DEFAULT_OUT = new URL("../../public/data/trends/projects.json", import.meta.url)
 const DEFAULT_HISTORY = new URL("./history/stars.json", import.meta.url)
 const TARGET_TOTAL = 50
-const MIN_NEW_RATIO = 0.5
+const MIN_NEW_RATIO = 0.75
 const MAX_HISTORY_DAYS = 35
 const DAY_MS = 86400000
 
 const EXCLUDE_NAME_RE = /(?:^|[-_/])(awesome|cheatsheet|cheat-sheet|checklist|resources|roadmap|course|courses|tutorial|tutorials|bootcamp|syllabus|textbook|writeup|writeups|ctf-writeup|interview|study-guide|handbook|notes|book|books|papers|list|curated|collection|links|bookmarks|prompts|poc|jailbreak|mimikatz|eladmin)(?:$|[-_/])/i
-const EXCLUDE_TEXT_RE = /\b(awesome list|curated list|collection of|study guide|lecture notes|exam prep|certification prep|interview questions|ctf writeup|workshop material|course material|bootcamp|textbook|roadmap|reading list|cheatsheet|cheat sheet|includes thousands of resources|learn [\w ]+ by building|reference only|stealer|infostealer|keylogger|ransomware builder|crypter|fud|botnet|ddos tool|stresser|booter|phishing kit|credential harvester|victim data|leaked data|data breach dump|combo list|crack(?:ed)?|keygen|pirat(?:e|ed)|home security|cctv|nvr|camera|edr bypass|shellcode|webshell|proof-of-concept.*exploit|poc exploit|uncensored ai models|security updates only|security built in|agent harness|spring security)\b/i
+const EXCLUDE_TEXT_RE = /\b(awesome list|curated list|collection of|study guide|lecture notes|exam prep|certification prep|interview questions|ctf writeup|workshop material|course material|bootcamp|textbook|roadmap|reading list|cheatsheet|cheat sheet|includes thousands of resources|learn [\w ]+ by building|reference only|stealer|infostealer|keylogger|ransomware builder|crypter|fud|botnet|ddos tool|stresser|booter|phishing kit|credential harvester|victim data|leaked data|data breach dump|combo list|crack(?:ed)?|keygen|pirat(?:e|ed)|home security|home assistant|cctv|nvr|camera|edr bypass|shellcode|webshell|proof-of-concept.*exploit|poc exploit|uncensored ai models|security updates only|security built in|agent harness|spring security)\b/i
 const SECURITY_RE = /\b(security|cybersecurity|infosec|appsec|devsecops|secops|pentest|pentesting|penetration test|vulnerability|vulnerabilities|cve|fuzz|fuzzer|fuzzing|malware|ransomware|reverse engineer|forensic|dfir|yara|siem|edr|ids|ips|waf|sbom|supply[- ]chain|llm security|ai security|prompt injection|red[- ]team|blue[- ]team|threat|detection|audit|scanner|scanning|static analysis|sast|dast|secret|secrets|sandbox|hardening|post-quantum|cryptograph|zero-trust|osint|attack surface|bug bounty|security agent)\b/i
 
 export function isExcludedRepo(repo) {
@@ -54,16 +54,19 @@ export function dateDaysAgo(days, nowMs = Date.now()) {
 }
 
 export function buildQueries(nowMs = Date.now()) {
+  const freshSince = dateDaysAgo(30, nowMs)
   const newSince = dateDaysAgo(90, nowMs)
   const activeSince = dateDaysAgo(30, nowMs)
+  const yearSince = dateDaysAgo(365, nowMs)
   return [
+    { bucket: "new", q: `(security OR cybersecurity OR appsec OR devsecops OR vulnerability) created:>=${freshSince} stars:>=15` },
+    { bucket: "new", q: `("llm security" OR "ai security" OR "prompt injection" OR "mcp security" OR "agent security") created:>=${freshSince} stars:>=10` },
+    { bucket: "new", q: `(pentesting OR fuzzing OR "malware analysis" OR dfir OR yara OR "supply chain security") created:>=${freshSince} stars:>=10` },
     { bucket: "new", q: `(security OR cybersecurity OR appsec OR devsecops) created:>=${newSince} stars:>=50` },
     { bucket: "new", q: `("llm security" OR "ai security" OR "prompt injection" OR "mcp security") created:>=${newSince} stars:>=20` },
     { bucket: "new", q: `(pentesting OR vulnerability OR fuzzing OR "supply chain security") created:>=${newSince} stars:>=20` },
-    { bucket: "new", q: `("malware analysis" OR "reverse engineering" OR forensics OR dfir OR yara) created:>=${newSince} stars:>=15` },
-    { bucket: "active", q: `(security OR cybersecurity OR vulnerability OR pentesting) pushed:>=${activeSince} created:<${newSince} stars:>=1000` },
-    { bucket: "active", q: `("llm security" OR "ai security" OR "prompt injection" OR "supply chain security") pushed:>=${activeSince} created:<${newSince} stars:>=200` },
-    { bucket: "active", q: `("reverse engineering" OR "malware analysis" OR forensics OR dfir) pushed:>=${activeSince} created:<${newSince} stars:>=500` },
+    { bucket: "active", q: `(security OR cybersecurity OR vulnerability OR pentesting) pushed:>=${activeSince} created:${yearSince}..${newSince} stars:>=300` },
+    { bucket: "active", q: `("llm security" OR "ai security" OR "prompt injection" OR "supply chain security") pushed:>=${activeSince} created:${yearSince}..${newSince} stars:>=150` },
   ]
 }
 
@@ -104,6 +107,9 @@ export function sortProjects(items) {
     const aw = a.starsWeek ?? -Infinity
     const bw = b.starsWeek ?? -Infinity
     if (bw !== aw) return bw - aw
+    const ac = a.createdAt ?? ""
+    const bc = b.createdAt ?? ""
+    if (bc !== ac) return bc.localeCompare(ac)
     if (b.stars !== a.stars) return b.stars - a.stars
     return a.id < b.id ? -1 : a.id > b.id ? 1 : 0
   })
@@ -128,8 +134,8 @@ export function selectProjects(newRepos, activeRepos, nowMs = Date.now(), target
   const filteredActive = dedupe(activeRepos)
     .toSorted((a, b) => b.stargazers_count - a.stargazers_count)
 
-  // Ensure new projects make up more than half (>50%) of the result
-  const desiredNew = Math.min(filteredNew.length, Math.max(Math.floor(targetTotal * MIN_NEW_RATIO) + 1, 30))
+  // Ensure new projects make up at least 75% of the result (2026 최신 도구 중심)
+  const desiredNew = Math.min(filteredNew.length, Math.max(Math.floor(targetTotal * MIN_NEW_RATIO) + 1, 38))
   const chosenNew = filteredNew.slice(0, desiredNew)
   const maxActive = Math.min(filteredActive.length, targetTotal - chosenNew.length, chosenNew.length - 1)
   const chosenActive = filteredActive.slice(0, Math.max(0, maxActive))

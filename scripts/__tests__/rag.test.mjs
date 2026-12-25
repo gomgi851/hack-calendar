@@ -148,6 +148,26 @@ describe("RAG 규칙 및 안전장치", () => {
     )
     expect(ransomBlock.severity).toBe("major")
     expect(ransomBlock.reasons).toContain("general-ransom-down")
+    expect(ransomBlock.vector?.id).toBe("ransomware-outage")
+    expect(ransomBlock.facts).toContain("서비스·업무 중단 또는 긴급 차단 확인")
+  })
+
+  it("공격 벡터와 구체적 판단 사실을 추출한다", () => {
+    const res = assessByRule(
+      {
+        org: "테스트커머스",
+        category: "commerce",
+        attack: "leak",
+        status: "confirmed",
+        affected: { count: 150000, unit: "명" },
+        title: "크리덴셜 스터핑으로 회원 15만 명 개인정보 유출",
+        summary: "비밀번호와 이메일이 유출됐다.",
+      },
+      criteria,
+    )
+    expect(res.vector).toMatchObject({ id: "credential-stuffing", playbook: "credential-stuffing" })
+    expect(res.facts.some(f => f.includes("15만 명"))).toBe(true)
+    expect(res.facts.some(f => f.includes("비밀번호"))).toBe(true)
   })
 })
 
