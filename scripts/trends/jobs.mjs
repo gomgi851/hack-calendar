@@ -231,121 +231,199 @@ function formatLinkareerCareer(title, jobTypes = []) {
 
 export async function fetchJumpit(fetchFn = fetch) {
   const postings = []
-  for (let page = 1; page <= 4; page++) {
-    const url = `https://jumpit-api.saramin.co.kr/api/positions?jobCategory=10&sort=reg_dt&highlight=false&page=${page}`
-    const res = await fetchFn(url, { headers: { "User-Agent": BROWSER_UA, Accept: "application/json" }, signal: AbortSignal.timeout(12000) })
-    if (!res.ok) throw Error(`점핏 HTTP ${res.status}`)
-    const data = await res.json()
-    const rows = data?.result?.positions ?? []
-    if (!rows.length) break
-    for (const p of rows) {
-      const title = cleanText(p.title || "", 160)
-      const company = cleanText(p.companyName || "", 80)
-      if (!title || !company || PHYSICAL_EXCLUDE_RE.test(title)) continue
-      const skills = (Array.isArray(p.techStacks) ? p.techStacks : []).map(s => cleanText(String(s), 40)).filter(Boolean).slice(0, 6)
-      const { career, experience } = formatJumpitCareer(p)
-      const deadline = p.alwaysOpen ? null : /^\d{4}-\d{2}-\d{2}/.test(String(p.closedAt || "")) ? String(p.closedAt).slice(0, 10) : null
-      postings.push({
-        id: `jumpit-${p.id}`,
-        title,
-        company,
-        url: `https://jumpit.saramin.co.kr/position/${p.id}`,
-        source: "점핏",
-        career,
-        experience,
-        location: cleanText(Array.isArray(p.locations) ? p.locations[0] || "" : "", 40) || null,
-        deadline,
-        skills,
-        topic: postingTopic(title, skills),
-      })
+  const seenIds = new Set()
+  const queries = [
+    { param: "jobCategory=10", maxPages: 6, strict: false },
+    { param: `keyword=${encodeURIComponent("정보보안")}`, maxPages: 8, strict: true },
+    { param: `keyword=${encodeURIComponent("정보보호")}`, maxPages: 8, strict: true },
+    { param: `keyword=${encodeURIComponent("security")}`, maxPages: 6, strict: true },
+    { param: `keyword=${encodeURIComponent("관제")}`, maxPages: 3, strict: true },
+    { param: `keyword=${encodeURIComponent("취약점")}`, maxPages: 3, strict: true },
+  ]
+  for (const { param, maxPages, strict } of queries) {
+    for (let page = 1; page <= maxPages; page++) {
+      const url = `https://jumpit-api.saramin.co.kr/api/positions?${param}&sort=reg_dt&highlight=false&page=${page}`
+      const res = await fetchFn(url, { headers: { "User-Agent": BROWSER_UA, Accept: "application/json" }, signal: AbortSignal.timeout(12000) })
+      if (!res.ok) throw Error(`점핏 HTTP ${res.status}`)
+      const data = await res.json()
+      const rows = data?.result?.positions ?? []
+      if (!rows.length) break
+      for (const p of rows) {
+        if (seenIds.has(p.id)) continue
+        const title = cleanText(p.title || "", 160)
+        const company = cleanText(p.companyName || "", 80)
+        if (!title || !company || !isSecurityPosting(title, strict)) continue
+        seenIds.add(p.id)
+        const skills = (Array.isArray(p.techStacks) ? p.techStacks : []).map(s => cleanText(String(s), 40)).filter(Boolean).slice(0, 6)
+        const { career, experience } = formatJumpitCareer(p)
+        const deadline = p.alwaysOpen ? null : /^\d{4}-\d{2}-\d{2}/.test(String(p.closedAt || "")) ? String(p.closedAt).slice(0, 10) : null
+        postings.push({
+          id: `jumpit-${p.id}`,
+          title,
+          company,
+          url: `https://jumpit.saramin.co.kr/position/${p.id}`,
+          source: "점핏",
+          career,
+          experience,
+          location: cleanText(Array.isArray(p.locations) ? p.locations[0] || "" : "", 40) || null,
+          deadline,
+          skills,
+          topic: postingTopic(title, skills),
+        })
+      }
+      if (rows.length < 16) break
     }
-    if (postings.length >= (data?.result?.totalCount ?? 0)) break
   }
   return postings
 }
 
 export async function fetchLinkareer(fetchFn = fetch) {
-  const query = `query {
-    activities(filterBy: { status: OPEN, activityTypeID: 5, q: "보안" }, pagination: { page: 1, pageSize: 60 }) {
-      totalCount
-      nodes { id title organizationName recruitCloseAt jobTypes }
-    }
-  }`
-  const res = await fetchFn("https://api.linkareer.com/graphql", {
-    method: "POST",
-    headers: {
-      "User-Agent": BROWSER_UA,
-      "Content-Type": "application/json",
-      Origin: "https://linkareer.com",
-      Referer: "https://linkareer.com/",
-    },
-    body: JSON.stringify({ query }),
-    signal: AbortSignal.timeout(12000),
-  })
-  if (!res.ok) throw Error(`링커리어 HTTP ${res.status}`)
-  const data = await res.json()
-  const nodes = data?.data?.activities?.nodes ?? []
   const postings = []
-  for (const n of nodes) {
-    const rawTitle = cleanText(n.title || "", 160)
-    const company = cleanText(n.organizationName || "", 80)
-    const title = company && rawTitle.startsWith(`[${company}]`) ? rawTitle.slice(company.length + 2).trim() : rawTitle
-    if (!title || !company || !isSecurityPosting(rawTitle, true)) continue
-    const { career, experience } = formatLinkareerCareer(rawTitle, n.jobTypes)
-    const closeMs = Number(n.recruitCloseAt)
-    const deadline = Number.isFinite(closeMs) && closeMs > 0 && closeMs < 3e12 ? kstDate(closeMs) : null
-    postings.push({
-      id: `linkareer-${n.id}`,
-      title,
-      company,
-      url: `https://linkareer.com/activity/${n.id}`,
-      source: "링커리어",
-      career,
-      experience,
-      location: null,
-      deadline,
-      skills: [],
-      topic: postingTopic(title),
+  const seenIds = new Set()
+  for (const kw of ["보안", "정보보호", "security"]) {
+    const query = `query {
+      activities(filterBy: { status: OPEN, activityTypeID: 5, q: ${JSON.stringify(kw)} }, pagination: { page: 1, pageSize: 80 }) {
+        totalCount
+        nodes { id title organizationName recruitCloseAt jobTypes }
+      }
+    }`
+    const res = await fetchFn("https://api.linkareer.com/graphql", {
+      method: "POST",
+      headers: {
+        "User-Agent": BROWSER_UA,
+        "Content-Type": "application/json",
+        Origin: "https://linkareer.com",
+        Referer: "https://linkareer.com/",
+      },
+      body: JSON.stringify({ query }),
+      signal: AbortSignal.timeout(12000),
     })
+    if (!res.ok) throw Error(`링커리어 HTTP ${res.status}`)
+    const data = await res.json()
+    const nodes = data?.data?.activities?.nodes ?? []
+    for (const n of nodes) {
+      if (seenIds.has(n.id)) continue
+      const rawTitle = cleanText(n.title || "", 160)
+      const company = cleanText(n.organizationName || "", 80)
+      const title = company && rawTitle.startsWith(`[${company}]`) ? rawTitle.slice(company.length + 2).trim() : rawTitle
+      if (!title || !company || !isSecurityPosting(rawTitle, true)) continue
+      seenIds.add(n.id)
+      const { career, experience } = formatLinkareerCareer(rawTitle, n.jobTypes)
+      const closeMs = Number(n.recruitCloseAt)
+      const deadline = Number.isFinite(closeMs) && closeMs > 0 && closeMs < 3e12 ? kstDate(closeMs) : null
+      postings.push({
+        id: `linkareer-${n.id}`,
+        title,
+        company,
+        url: `https://linkareer.com/activity/${n.id}`,
+        source: "링커리어",
+        career,
+        experience,
+        location: null,
+        deadline,
+        skills: [],
+        topic: postingTopic(title),
+      })
+    }
   }
   return postings
 }
 
 export async function fetchRallit(fetchFn = fetch) {
   const postings = []
-  for (let page = 1; page <= 2; page++) {
-    const url = `https://www.rallit.com/?keyword=${encodeURIComponent("보안")}&pageNumber=${page}`
-    const res = await fetchFn(url, { headers: { "User-Agent": BROWSER_UA }, signal: AbortSignal.timeout(12000) })
-    if (!res.ok) throw Error(`랠릿 HTTP ${res.status}`)
-    const html = await res.text()
-    const m = html.match(/<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/)
-    if (!m) break
-    const nextData = JSON.parse(m[1])
-    const queries = nextData?.props?.pageProps?.dehydratedState?.queries ?? []
-    const rows = queries.map(q => q?.state?.data?.data?.items).find(arr => Array.isArray(arr) && arr.length) ?? []
-    if (!rows.length) break
-    for (const r of rows) {
-      const title = cleanText(r.title || "", 160)
-      const company = cleanText(r.companyName || "", 80)
-      if (!title || !company || !isSecurityPosting(title, true)) continue
-      const link = httpUrl(r.url) ?? `https://www.rallit.com/positions/${r.id}`
-      const { career, experience } = formatRallitCareer(r.jobLevels)
-      const ended = String(r.endedAt || "")
-      const deadline = /^\d{4}-\d{2}-\d{2}/.test(ended) && !ended.startsWith("9999") ? ended.slice(0, 10) : null
-      const skills = (Array.isArray(r.jobSkillKeywords) ? r.jobSkillKeywords : []).map(s => cleanText(String(s), 40)).filter(Boolean).slice(0, 6)
-      postings.push({
-        id: `rallit-${r.id}`,
-        title,
-        company,
-        url: link,
-        source: "랠릿",
-        career,
-        experience,
-        location: REGION_MAP[r.addressRegion] ?? null,
-        deadline,
-        skills,
-        topic: postingTopic(title, skills),
+  const seenIds = new Set()
+  for (const [kw, maxPages] of [["보안", 4], ["정보보호", 2], ["정보보안", 2], ["security", 3]]) {
+    for (let page = 1; page <= maxPages; page++) {
+      const url = `https://www.rallit.com/?keyword=${encodeURIComponent(kw)}&pageNumber=${page}`
+      const res = await fetchFn(url, { headers: { "User-Agent": BROWSER_UA }, signal: AbortSignal.timeout(12000) })
+      if (!res.ok) throw Error(`랠릿 HTTP ${res.status}`)
+      const html = await res.text()
+      const m = html.match(/<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/)
+      if (!m) break
+      const nextData = JSON.parse(m[1])
+      const queries = nextData?.props?.pageProps?.dehydratedState?.queries ?? []
+      const rows = queries.map(q => q?.state?.data?.data?.items).find(arr => Array.isArray(arr) && arr.length) ?? []
+      if (!rows.length) break
+      for (const r of rows) {
+        if (seenIds.has(r.id)) continue
+        const title = cleanText(r.title || "", 160)
+        const company = cleanText(r.companyName || "", 80)
+        if (!title || !company || !isSecurityPosting(title, true)) continue
+        seenIds.add(r.id)
+        const link = httpUrl(r.url) ?? `https://www.rallit.com/positions/${r.id}`
+        const { career, experience } = formatRallitCareer(r.jobLevels)
+        const ended = String(r.endedAt || "")
+        const deadline = /^\d{4}-\d{2}-\d{2}/.test(ended) && !ended.startsWith("9999") ? ended.slice(0, 10) : null
+        const skills = (Array.isArray(r.jobSkillKeywords) ? r.jobSkillKeywords : []).map(s => cleanText(String(s), 40)).filter(Boolean).slice(0, 6)
+        postings.push({
+          id: `rallit-${r.id}`,
+          title,
+          company,
+          url: link,
+          source: "랠릿",
+          career,
+          experience,
+          location: REGION_MAP[r.addressRegion] ?? null,
+          deadline,
+          skills,
+          topic: postingTopic(title, skills),
+        })
+      }
+      if (rows.length < 40) break
+    }
+  }
+  return postings
+}
+
+export async function fetchSaramin(fetchFn = fetch, apiKey = process.env.SARAMIN_ACCESS_KEY) {
+  if (!apiKey) return []
+  const postings = []
+  const seenIds = new Set()
+  for (const kw of ["정보보안", "정보보호", "보안관제", "모의해킹"]) {
+    for (let start = 0; start < 3; start++) {
+      const params = new URLSearchParams({
+        "access-key": apiKey,
+        keywords: kw,
+        count: "110",
+        start: String(start),
+        sort: "pd",
       })
+      const res = await fetchFn(`https://oapi.saramin.co.kr/job-search?${params}`, {
+        headers: { Accept: "application/json", "User-Agent": "hack-calendar" },
+        signal: AbortSignal.timeout(12000),
+      })
+      if (!res.ok) throw Error(`사람인 HTTP ${res.status}`)
+      const data = await res.json()
+      const jobs = data?.jobs?.job ?? []
+      if (!jobs.length) break
+      for (const j of jobs) {
+        if (seenIds.has(j.id)) continue
+        const title = cleanText(j?.position?.title || "", 160)
+        const company = cleanText(j?.company?.detail?.name || "", 80)
+        const url = httpUrl(j?.url)
+        if (!title || !company || !url || !isSecurityPosting(title, true)) continue
+        seenIds.add(j.id)
+        const expCode = Number(j?.position?.["experience-level"]?.code)
+        const career = cleanText(j?.position?.["experience-level"]?.name || "경력 무관", 40)
+        const experience = expCode === 1 ? "newcomer" : expCode === 2 ? "experienced" : "any"
+        const expTs = Number(j?.["expiration-timestamp"])
+        const deadline = Number.isFinite(expTs) && expTs > 0 && expTs < 3e9 ? kstDate(expTs * 1000) : null
+        const loc = cleanText((j?.position?.location?.name || "").split(",")[0].replaceAll("&gt;", " "), 40) || null
+        postings.push({
+          id: `saramin-${j.id}`,
+          title,
+          company,
+          url,
+          source: "사람인",
+          career,
+          experience,
+          location: loc,
+          deadline,
+          skills: [],
+          topic: postingTopic(title),
+        })
+      }
+      if (jobs.length < 110) break
     }
   }
   return postings
@@ -383,11 +461,12 @@ export async function collectJobs(options = {}) {
   // 2) 관련 기사·보고서 + 월별 추이 저장
   await collect("jobs", sources, liveSeries)
 
-  // 3) 실시간 진행 중인 국내 보안 공고 (점핏 · 링커리어 · 랠릿)
+  // 3) 실시간 진행 중인 국내 보안 공고 (점핏 · 링커리어 · 랠릿 + 키 있을 시 사람인 Open API)
   const providers = [
     ["점핏", fetchJumpit],
     ["링커리어", fetchLinkareer],
     ["랠릿", fetchRallit],
+    ...(process.env.SARAMIN_ACCESS_KEY ? [["사람인", fetchSaramin]] : []),
   ]
   const results = await Promise.allSettled(providers.map(([, fn]) => fn(fetchFn)))
   const raw = []
@@ -406,7 +485,7 @@ export async function collectJobs(options = {}) {
   })
 
   const current = await readJson(OUT_FILE, { updatedAt: kstIso(nowMs), series: liveSeries, items: [] })
-  const postings = ok > 0 ? dedupePostings(raw).slice(0, 180) : (current.postings ?? [])
+  const postings = ok > 0 ? dedupePostings(raw).slice(0, 1000) : (current.postings ?? [])
 
   if (ok > 0 && postings.length > 0) {
     const hist = await readJson(HISTORY_FILE, {})
