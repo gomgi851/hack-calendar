@@ -6,13 +6,18 @@ import { SeverityBar } from "./SeverityBar"
 import { SeverityBadge } from "./ui/badge"
 import { HoverCard, HoverCardContent, HoverCardTrigger } from "./ui/hover-card"
 
+/** 배경은 건수: 1, 4, 8, 14건부터 한 단계씩 진해진다 */
+const tint = (n: number) => (n >= 14 ? "bg-day-4" : n >= 8 ? "bg-day-3" : n >= 4 ? "bg-day-2" : "bg-day-1")
+
 export function MonthView({ month, date, today, byDay, onDate }: {
   month: string; date: string; today: string; byDay: Map<string, Case[]>; onDate: (d: string) => void
 }) {
   const cells = getCalendarCells(month)
   const grid = useRef<HTMLDivElement>(null)
   const moved = useRef(false)
-  const max = Math.max(...cells.map((c) => (c.inMonth && byDay.get(c.date)?.length) || 0))
+  const majors = (d: string) => (byDay.get(d) ?? []).filter((i) => i.severity === "major")
+  // 한두 건뿐인 달에 막대가 칸을 가득 채우지 않게 한다
+  const max = Math.max(4, ...cells.map((c) => (c.inMonth ? majors(c.date).length : 0)))
   const tabDay = date.startsWith(month) ? date : `${month}-01`
 
   useEffect(() => {
@@ -46,7 +51,7 @@ export function MonthView({ month, date, today, byDay, onDate }: {
           if (!c.inMonth) return <span key={c.date} />
           const items = byDay.get(c.date) ?? []
           const n = items.length
-          const major = items.filter((i) => i.severity === "major").length
+          const major = majors(c.date)
           const future = c.date > today
           const cell = (
             <button
@@ -57,11 +62,11 @@ export function MonthView({ month, date, today, byDay, onDate }: {
               disabled={future}
               aria-current={c.date === today ? "date" : undefined}
               aria-pressed={c.date === date}
-              aria-label={`${dayLabel(c.date)}, 사고 ${n}건${major ? `, 중대 ${major}건` : ""}`}
+              aria-label={`${dayLabel(c.date)}, 사고 ${n}건${major.length ? `, 중대 ${major.length}건` : ""}`}
               onClick={() => onDate(c.date)}
               className={cn(
-                "flex min-w-0 flex-col rounded-lg p-1.5 text-left transition-colors sm:px-2.5 sm:py-2",
-                n ? "bg-paper hover:bg-shade" : "bg-paper/45 text-soft",
+                "flex min-w-0 flex-col rounded-lg p-1.5 text-left transition-[filter] sm:px-2.5 sm:py-2",
+                n ? cn(tint(n), "hover:brightness-[.97] dark:hover:brightness-125") : "bg-paper/45 text-soft",
                 c.date === date && "outline-[3px] -outline-offset-[3px] outline-ink outline-solid",
               )}
             >
@@ -77,7 +82,7 @@ export function MonthView({ month, date, today, byDay, onDate }: {
                   {items.map((i) => <span key={i.id} className={cn("w-full truncate", i.severity === "major" ? "font-extrabold" : "font-medium")}>{i.org}</span>)}
                 </span>
               )}
-              {n > 0 && <SeverityBar items={items} max={max} className="mt-auto h-1 shrink-0 sm:mt-1.5 sm:h-[5px]" />}
+              {major.length > 0 && <SeverityBar items={major} max={max} className="mt-auto h-1 shrink-0 sm:mt-1.5 sm:h-[5px]" />}
             </button>
           )
           if (!n) return cell

@@ -17,6 +17,10 @@
   --color-heat-2: var(--heat-2);
   --color-heat-3: var(--heat-3);
   --color-mute: var(--mute);
+  --color-day-1: var(--day-1);
+  --color-day-2: var(--day-2);
+  --color-day-3: var(--day-3);
+  --color-day-4: var(--day-4);
 }
 
 /* 색은 빨강 하나만 쓴다: 진할수록 많거나 심각하다 */
@@ -33,6 +37,10 @@
   --heat-2: #ffc4bc;
   --heat-3: #fb8d83;
   --mute: #c9c4cf;
+  --day-1: #fff6f4;
+  --day-2: #ffe7e3;
+  --day-3: #ffd3cc;
+  --day-4: #ffb9b0;
 }
 .dark {
   color-scheme: dark;
@@ -47,6 +55,10 @@
   --heat-2: #5b2227;
   --heat-3: #8d272d;
   --mute: #57515e;
+  --day-1: #251e22;
+  --day-2: #352125;
+  --day-3: #4a252a;
+  --day-4: #652a30;
 }
 
 @layer base {
