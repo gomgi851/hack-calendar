@@ -40,8 +40,8 @@ export function Filters(p: Props) {
         </div>
         <div role="group" aria-label="공격 유형" className="hidden flex-col gap-0.5 xl:flex">{attacks}</div>
         <Popover.Root>
-          <Popover.Trigger className={cn("flex h-11 shrink-0 items-center gap-1 rounded-lg bg-paper px-3 text-[15px] font-semibold xl:hidden", p.attacks.length > 0 && "bg-ink text-paper")}>
-            공격 유형<ChevronDown className="size-4" aria-hidden />
+          <Popover.Trigger aria-label="공격 유형" className={cn("flex h-11 shrink-0 items-center gap-1 rounded-lg bg-paper px-3 text-[15px] font-semibold whitespace-nowrap max-[400px]:px-2 xl:hidden", p.attacks.length > 0 && "bg-ink text-paper")}>
+            <span><span className="max-[400px]:hidden">공격 </span>유형</span><ChevronDown className="size-4" aria-hidden />
           </Popover.Trigger>
           <Popover.Portal>
             <Popover.Content align="end" sideOffset={6} collisionPadding={12} className="z-50 flex w-52 flex-col gap-0.5 rounded-xl border bg-paper p-1.5 text-ink shadow-xl">{attacks}</Popover.Content>
@@ -63,14 +63,14 @@ export function FilterItem({ icon: Icon, label, count, on, onClick, tag, row }: 
       onClick={onClick}
       className={cn(
         "flex min-w-0 items-center rounded-lg bg-paper px-2.5 font-semibold whitespace-nowrap transition-colors xl:h-10 xl:flex-row xl:justify-start xl:gap-2.5 xl:bg-transparent xl:text-[15px]",
-        row ? "h-11 shrink-0 gap-2 text-[15px] max-sm:gap-1 max-sm:px-2" : "h-11 shrink-0 gap-1.5 text-[15px] md:h-[52px] md:flex-col md:justify-center md:gap-1 md:text-[13px]",
+        row ? cn("h-11 shrink-0 gap-2 text-[15px] max-sm:gap-1 max-sm:px-2", tag && "max-[400px]:px-1.5 max-[340px]:text-[13px]") : "h-11 shrink-0 gap-1.5 text-[15px] md:h-[52px] md:flex-col md:justify-center md:gap-1 md:text-[13px]",
         on ? "bg-ink text-paper xl:bg-ink" : "hover:bg-shade xl:hover:bg-paper",
         !count && !on && "opacity-40",
       )}
     >
       {tag ? <span className={cn("grid size-6 shrink-0 place-items-center rounded-md max-sm:hidden", tag)}><Icon className="size-4" aria-hidden /></span>
         : <Icon className={cn("size-5 shrink-0", !row && "max-xl:hidden")} aria-hidden />}
-      {tag && <span className={cn("rounded-md px-1.5 py-0.5 text-sm sm:hidden", tag)}>{label}</span>}
+      {tag && <span className={cn("rounded-md px-1.5 py-0.5 text-sm max-[400px]:px-1 max-[340px]:text-xs sm:hidden", tag)}>{label}</span>}
       <span className={cn("truncate", !row && "md:max-xl:order-last", tag && "max-sm:hidden")}>{label}</span>
       <span className={cn("font-bold xl:ml-auto xl:text-[15px]", row ? "ml-auto" : "leading-none md:text-lg")}>{count}</span>
     </button>

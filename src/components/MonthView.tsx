@@ -63,15 +63,15 @@ export function MonthView({ month, date, today, byDay, onDate }: {
               aria-label={`${dayLabel(c.date)}, 사고 ${n}건${major.length ? `, 중대 ${major.length}건` : ""}`}
               onClick={() => onDate(c.date)}
               className={cn(
-                "relative flex min-w-0 flex-col rounded-lg p-1.5 text-left transition-[filter] sm:px-2.5 sm:py-2 short:sm:py-1.5",
+                "relative flex min-w-0 flex-col rounded-lg p-1.5 text-left max-[430px]:p-1 transition-[filter] sm:px-2.5 sm:py-2 short:sm:py-1.5",
                 n ? cn(tint(n), "hover:brightness-[.97] dark:hover:brightness-125") : "bg-paper/45 text-soft",
                 c.date === date && "outline-[3px] -outline-offset-[3px] outline-ink outline-solid",
               )}
             >
               <span className="flex w-full items-start justify-between gap-1 max-sm:flex-col">
-                <span className={cn("text-[13px] leading-5 font-semibold sm:text-sm", c.date === today && "rounded bg-ink px-1.5 text-paper")}>{c.day}</span>
+                <span className={cn("text-[13px] leading-5 font-semibold sm:text-sm", c.date === today && "rounded bg-ink px-1 text-paper sm:px-1.5")}>{c.day}</span>
                 {n > 0 && (
-                  <span className="text-[22px] leading-none font-black tracking-tight max-sm:self-end sm:text-[clamp(24px,3.2cqw,31px)]">{n}<span className="ml-px text-xs font-bold">건</span></span>
+                  <span className="text-[22px] leading-none font-black tracking-tight whitespace-nowrap max-sm:self-end sm:text-[clamp(24px,3.2cqw,31px)]">{n}<span className="ml-px text-xs font-bold max-[430px]:hidden">건</span></span>
                 )}
               </span>
               {n > 0 && (
@@ -82,7 +82,7 @@ export function MonthView({ month, date, today, byDay, onDate }: {
               )}
               {major.length > 0 && (
                 <span aria-hidden className="flex shrink-0 items-center gap-0.5 text-xs leading-none font-bold text-alert-ink max-sm:absolute max-sm:top-2 max-sm:right-1 sm:mt-0.5 sm:gap-1 sm:text-[13px]">
-                  <OctagonAlert className="size-3 sm:size-3.5" /><span className="max-sm:hidden">중대</span><span className="max-[380px]:hidden">{major.length}</span>
+                  <OctagonAlert className="size-3 sm:size-3.5" /><span className="max-sm:hidden">중대</span><span className="max-[430px]:hidden">{major.length}</span>
                 </span>
               )}
             </button>
