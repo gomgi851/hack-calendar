@@ -1,1 +1,197 @@
-{"updatedAt":"2026-12-25T00:00:00+09:00","items":[]}
+{
+  "updatedAt": "2026-12-25T17:42:05+09:00",
+  "items": [
+    {
+      "id": "20b30ce4989f7c503875",
+      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+      "publishedAt": "2026-12-25T17:26:33+09:00",
+      "category": "other"
+    },
+    {
+      "id": "010dbd201783fd03aab2",
+      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148243",
+      "publishedAt": "2026-12-25T15:27:49+09:00",
+      "category": "government"
+    },
+    {
+      "id": "40185a09f5556db8253d",
+      "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148242",
+      "publishedAt": "2026-12-25T15:01:53+09:00",
+      "category": "education"
+    },
+    {
+      "id": "fa59518e25511e3dd806",
+      "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+      "publishedAt": "2026-12-25T14:24:37+09:00",
+      "category": "education"
+    },
+    {
+      "id": "56e5c75fc77daa76ea95",
+      "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148241",
+      "publishedAt": "2026-12-25T11:46:55+09:00",
+      "category": "medical"
+    },
+    {
+      "id": "30ff74450bdc9676bb45",
+      "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
+      "publishedAt": "2026-12-25T03:05:41+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "d1438417e969a0e40990",
+      "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210493",
+      "publishedAt": "2026-12-25T02:53:53+09:00",
+      "category": "other"
+    },
+    {
+      "id": "69dadb03f9ca3d2a640e",
+      "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
+      "publishedAt": "2026-12-25T02:44:22+09:00",
+      "category": "education"
+    },
+    {
+      "id": "b2fa3930e062fec2880b",
+      "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
+      "publishedAt": "2026-12-25T00:13:04+09:00",
+      "category": "medical"
+    },
+    {
+      "id": "2b87dd4797920ae2f29c",
+      "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148240",
+      "publishedAt": "2026-12-24T17:37:32+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "bd865776f4e6c1f37b50",
+      "title": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
+      "publishedAt": "2026-12-24T16:14:18+09:00",
+      "category": "medical"
+    },
+    {
+      "id": "2da88eb28cb426dd4101",
+      "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210474",
+      "publishedAt": "2026-12-24T13:36:01+09:00",
+      "category": "medical"
+    },
+    {
+      "id": "8b7f30a1108ea2fe424f",
+      "title": "AI 학습 ‘콴다’ 11만5000여명 개인정보 추가 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148230",
+      "publishedAt": "2026-12-24T13:23:35+09:00",
+      "category": "education"
+    },
+    {
+      "id": "626ebadd68d630c34772",
+      "title": "은행연합회 해킹…대출모집인 5만9천여 명 개인정보 유출, 주민등록번호까지",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210473",
+      "publishedAt": "2026-12-24T13:18:50+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "a6dd348bcd1bb308827d",
+      "title": "은행연합회도 뚫려... 대출모집인 5만9000명 개인정보 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148227",
+      "publishedAt": "2026-12-24T11:30:36+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "bab9bcf40128038241c9",
+      "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148226",
+      "publishedAt": "2026-12-24T11:21:46+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "477afdb64e3a1909228b",
+      "title": "홈플러스, 8700명 임직원 개인정보 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148221",
+      "publishedAt": "2026-12-24T10:16:13+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "a4ff8f1170a3f6b820d5",
+      "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+      "publishedAt": "2026-12-23T20:20:08+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "e8a14c3156b4c8536aab",
+      "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+      "publishedAt": "2026-12-23T19:56:26+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "d14da05b690b67925e72",
+      "title": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148203",
+      "publishedAt": "2026-12-23T16:27:49+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "5e9adaf1e999cdbccb99",
+      "title": "스마트카라, A/S 관리시스템 해킹으로 고객정보 유출…기존 시스템 폐쇄 결정",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210454",
+      "publishedAt": "2026-12-23T11:35:35+09:00",
+      "category": "other"
+    },
+    {
+      "id": "afea3167c98a91c8c32e",
+      "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210453",
+      "publishedAt": "2026-12-23T11:30:41+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "e65188f51df65185f248",
+      "title": "[단독] 랜섬웨어 조직 ‘건라’, 국내 채용 전문기업 해킹 주장…50GB 데이터 유출 의혹",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210452",
+      "publishedAt": "2026-12-23T11:22:18+09:00",
+      "category": null
+    },
+    {
+      "id": "750f473fd3a332e57fb9",
+      "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
+      "publishedAt": "2026-12-23T01:34:11+09:00",
+      "category": "education"
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 import { useEffect, useRef } from "react"
 import type { Incident } from "@/types"
 import { dayLabel, getCalendarCells, shiftDay, WEEKDAYS } from "@/lib/calendar"
-import { category, fill, iconColor, STATUS } from "@/lib/meta"
+import { category, STATUS } from "@/lib/meta"
+import { severity, severityOf, stampIcon, stampStyle } from "@/lib/severity"
 import { cn } from "@/lib/utils"
 
 interface Props {
@@ -91,8 +92,8 @@ export function MonthView({ month, date, today, activeId, byDay, onDate, onIncid
                     {items.slice(0, items.length > 4 ? 3 : 4).map((it) => {
                       const Icon = category(it.category).icon
                       return (
-                        <span key={it.id} className="grid size-[19px] place-items-center rounded-[5px] text-white" style={{ background: fill(it.category) }}>
-                          <Icon className="size-[13px]" />
+                        <span key={it.id} className="grid size-[19px] place-items-center rounded-[5px] border-[1.5px]" style={stampStyle(it)}>
+                          <Icon className="size-[13px]" style={stampIcon(it)} />
                         </span>
                       )
                     })}
@@ -117,20 +118,18 @@ export function MonthView({ month, date, today, activeId, byDay, onDate, onIncid
 
 function Stamp({ incident: i, active, onClick }: { incident: Incident; active: boolean; onClick: () => void }) {
   const Icon = category(i.category).icon
-  const claimed = i.status === "claimed"
   return (
     <button
       type="button"
       onClick={onClick}
-      title={`${i.org} ${i.title}${i.status === "confirmed" ? "" : ` (${STATUS[i.status]})`}`}
-      style={claimed ? { color: iconColor(i.category), borderColor: iconColor(i.category) } : { background: fill(i.category), borderColor: fill(i.category) }}
+      title={`${severityOf(severity(i)).label}: ${i.org} ${i.title}${i.status === "confirmed" ? "" : ` (${STATUS[i.status]})`}`}
+      style={stampStyle(i)}
       className={cn(
         "flex h-[25px] w-full min-w-0 items-center gap-1 rounded-[5px] border-[1.5px] px-1 text-left text-[13px] leading-none font-semibold hover:brightness-110",
-        claimed ? "border-dashed bg-paper" : "text-white",
         active && "ring-2 ring-ink ring-offset-1 ring-offset-paper",
       )}
     >
-      <Icon className="size-3.5 shrink-0" aria-hidden />
+      <Icon className="size-3.5 shrink-0" style={stampIcon(i)} aria-hidden />
       <span className="truncate py-1">{i.org}</span>
     </button>
   )

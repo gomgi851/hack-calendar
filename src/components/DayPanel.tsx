@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react"
 import type { Incident, NewsItem } from "@/types"
 import { affectedLabel, dayLabel } from "@/lib/calendar"
 import { attack, category, fill, STATUS } from "@/lib/meta"
+import { severity, severityOf } from "@/lib/severity"
 import { cn } from "@/lib/utils"
 import { Button } from "./ui/button"
 
@@ -72,6 +73,7 @@ function Jump({ label, incident: i, onClick }: { label: string; incident: Incide
 function Card({ incident: i }: { incident: Incident }) {
   const c = category(i.category)
   const a = attack(i.attack)
+  const level = severityOf(severity(i))
   return (
     <article id={`i-${i.id}`} className="border-b px-4 py-4">
       <div className="flex items-start gap-3">
@@ -84,8 +86,9 @@ function Card({ incident: i }: { incident: Incident }) {
       </div>
       {i.affected && <p className="mt-3 text-[34px] leading-none font-extrabold tracking-tight">{affectedLabel(i.affected)}</p>}
       <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[15px] font-semibold">
+        <span className={cn("flex items-center gap-1.5", level.id === "major" && "text-sun")}><level.icon className="size-[18px]" aria-hidden />{level.label}</span>
         <span className="flex items-center gap-1.5"><a.icon className="size-[18px]" aria-hidden />{a.label}</span>
-        <span className={cn("flex items-center gap-1.5", i.status !== "confirmed" && "text-sun")}>
+        <span className={cn("flex items-center gap-1.5", i.status !== "confirmed" && "text-soft")}>
           {i.status === "confirmed" ? <Check className="size-[18px]" aria-hidden /> : <ShieldQuestion className="size-[18px]" aria-hidden />}{STATUS[i.status]}
         </span>
         {i.occurredAt && i.occurredAt !== i.date && <span className="text-soft">침해 {i.occurredAt.replaceAll("-", ".")}</span>}

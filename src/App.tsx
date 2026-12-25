@@ -9,6 +9,7 @@ import { MonthView } from "@/components/MonthView"
 import { YearView } from "@/components/YearView"
 import { Button } from "@/components/ui/button"
 import { dayLabel, groupBy, matches, monthRange, newsDate, shiftMonth, todayKST } from "@/lib/calendar"
+import { bySeverity, severity } from "@/lib/severity"
 import { useAppState } from "@/lib/useAppState"
 import type { Incident, NewsFile, NewsItem } from "@/types"
 
@@ -29,7 +30,7 @@ export default function App() {
       load<Incident[]>("incidents"),
       load<NewsFile>("news").then((n) => n.items, () => []), // 뉴스가 없어도 달력은 뜬다
     ]).then(
-      ([incidents, news]) => live && setData({ incidents: incidents.sort((a, b) => b.date.localeCompare(a.date)), news }),
+      ([incidents, news]) => live && setData({ incidents: incidents.sort((a, b) => b.date.localeCompare(a.date) || bySeverity(a, b)), news }),
       () => live && setFailed(true),
     )
     return () => { live = false }
@@ -65,19 +66,23 @@ function Calendar({ incidents, news }: { incidents: Incident[]; news: NewsItem[]
   const [sheet, setSheet] = useState(() => !!s.id)
 
   const q = s.q.trim()
-  const { shown, catCount, attackCount, total } = useMemo(() => {
+  const { shown, catCount, attackCount, levelCount, total } = useMemo(() => {
     const found = q ? incidents.filter((i) => matches(i, q)) : incidents
-    const byCat = found.filter((i) => !s.cats.length || s.cats.includes(i.category))
-    const byAttack = found.filter((i) => !s.attacks.length || s.attacks.includes(i.attack))
+    const cat = (i: Incident) => !s.cats.length || s.cats.includes(i.category)
+    const atk = (i: Incident) => !s.attacks.length || s.attacks.includes(i.attack)
+    const lev = (i: Incident) => !s.levels.length || s.levels.includes(severity(i))
+    const exceptCat = found.filter((i) => atk(i) && lev(i))
     const count = <K,>(list: Incident[], f: (i: Incident) => K) =>
       list.reduce((m, i) => m.set(f(i), (m.get(f(i)) ?? 0) + 1), new Map<K, number>())
     return {
-      shown: byCat.filter((i) => byAttack.includes(i)),
-      catCount: count(byAttack, (i) => i.category),
-      attackCount: count(byCat, (i) => i.attack),
-      total: byAttack.length,
+      shown: exceptCat.filter(cat),
+      // 각 버튼의 숫자는 다른 필터만 적용한 결과
+      catCount: count(exceptCat, (i) => i.category),
+      attackCount: count(found.filter((i) => cat(i) && lev(i)), (i) => i.attack),
+      levelCount: count(found.filter((i) => cat(i) && atk(i)), severity),
+      total: exceptCat.length,
     }
-  }, [incidents, q, s.cats, s.attacks])
+  }, [incidents, q, s.cats, s.attacks, s.levels])
 
   const byDay = useMemo(() => groupBy(shown, (i) => i.date), [shown])
   const byMonth = useMemo(() => groupBy(shown, (i) => i.date.slice(0, 7)), [shown])
@@ -133,14 +138,14 @@ function Calendar({ incidents, news }: { incidents: Incident[]; news: NewsItem[]
         onSearch={(v) => set({ q: v })}
       />
       <Filters
-        cats={s.cats} attacks={s.attacks} catCount={catCount} attackCount={attackCount} total={total}
-        onCats={(cats) => set({ cats })} onAttacks={(attacks) => set({ attacks })}
+        cats={s.cats} attacks={s.attacks} catCount={catCount} attackCount={attackCount} levels={s.levels} levelCount={levelCount} total={total}
+        onCats={(cats) => set({ cats })} onAttacks={(attacks) => set({ attacks })} onLevels={(levels) => set({ levels })}
       />
       <div className="grid min-h-0 flex-1 gap-2.5 lg:grid-cols-[minmax(0,1fr)_minmax(320px,25vw)]">
         <main className={yearly ? "min-h-0 lg:overflow-y-auto lg:rounded-xl" : "min-h-0"}>
           {view === "month" && <MonthView month={s.month} date={s.date} today={today} activeId={s.id} byDay={byDay} onDate={pickDate} onIncident={pick} />}
           {view === "year" && <YearView year={year} date={s.date} today={today} byDay={byDay} onDate={pickDate} onMonth={goMonth} />}
-          {view === "list" && <ListView incidents={shown} activeId={s.id} onIncident={pick} onReset={() => set({ q: "", cats: [], attacks: [] })} />}
+          {view === "list" && <ListView incidents={shown} activeId={s.id} onIncident={pick} onReset={() => set({ q: "", cats: [], attacks: [], levels: [] })} />}
         </main>
         {isWide && <aside aria-label="선택한 날" className="min-h-0 overflow-hidden rounded-xl bg-paper">{panel}</aside>}
       </div>

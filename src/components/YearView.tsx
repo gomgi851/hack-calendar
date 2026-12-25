@@ -1,6 +1,6 @@
 import type { Incident } from "@/types"
 import { dayLabel, getCalendarCells } from "@/lib/calendar"
-import { fill } from "@/lib/meta"
+import { stampStyle } from "@/lib/severity"
 import { cn } from "@/lib/utils"
 
 interface Props {
@@ -39,8 +39,8 @@ export function YearView({ year, date, today, byDay, onDate, onMonth }: Props) {
                     onClick={() => onDate(c.date)}
                     title={items.map((i) => i.org).join(", ")}
                     aria-label={`${dayLabel(c.date)}, ${items.map((i) => i.org).join(", ")}`}
-                    style={{ background: stripes(items) }}
-                    className={cn(base, "font-bold text-white hover:brightness-110", c.date === date && "ring-2 ring-ink ring-offset-1 ring-offset-paper")}
+                    style={stampStyle(items[0])}
+                    className={cn(base, "border-[1.5px] font-bold hover:brightness-110", c.date === date && "ring-2 ring-ink ring-offset-1 ring-offset-paper")}
                   >
                     {c.day}
                   </button>
@@ -52,12 +52,4 @@ export function YearView({ year, date, today, byDay, onDate, onMonth }: Props) {
       })}
     </div>
   )
-}
-
-/** 같은 날 여러 분야면 칸을 분야 색으로 나눈다 */
-function stripes(items: Incident[]) {
-  const cats = [...new Set(items.map((i) => i.category))]
-  if (cats.length === 1) return fill(cats[0])
-  const w = 100 / cats.length
-  return `linear-gradient(90deg, ${cats.map((c, n) => `${fill(c)} ${n * w}% ${(n + 1) * w}%`).join(", ")})`
 }
