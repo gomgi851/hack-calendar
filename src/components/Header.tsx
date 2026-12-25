@@ -12,6 +12,7 @@ const VIEWS = [
 
 interface Props {
   title: string
+  count: number
   unit: string
   canPrev: boolean
   canNext: boolean
@@ -42,8 +43,9 @@ export function Header(p: Props) {
         <Button size="icon" aria-label={`이전 ${p.unit}`} title={`이전 ${p.unit}`} disabled={!p.canPrev} onClick={() => p.onStep(-1)}>
           <ChevronLeft className="size-7" />
         </Button>
-        <h1 aria-live="polite" className="min-w-[7.6em] text-center text-[22px] leading-none font-extrabold tracking-tight sm:text-[28px]">
+        <h1 aria-live="polite" className="min-w-[9.6em] text-center text-[22px] leading-none font-extrabold tracking-tight sm:text-[28px]">
           {p.title}
+          <span className="ml-2 text-base font-bold text-soft sm:text-lg">{p.count}건</span>
         </h1>
         <Button size="icon" aria-label={`다음 ${p.unit}`} title={`다음 ${p.unit}`} disabled={!p.canNext} onClick={() => p.onStep(1)}>
           <ChevronRight className="size-7" />

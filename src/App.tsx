@@ -121,6 +121,7 @@ function Calendar({ incidents, news }: { incidents: Incident[]; news: NewsItem[]
     <div className="mx-auto flex min-h-dvh max-w-[1720px] flex-col gap-2.5 p-2.5 sm:p-4 lg:h-dvh lg:min-h-[680px]">
       <Header
         title={yearly ? `${year}년` : `${year}년 ${Number(s.month.slice(5))}월`}
+        count={yearly ? shown.filter((i) => i.date.startsWith(year)).length : (byMonth.get(s.month)?.length ?? 0)}
         unit={yearly ? "해" : "달"}
         canPrev={yearly ? year > firstMonth.slice(0, 4) : s.month > firstMonth}
         canNext={yearly ? year < thisMonth.slice(0, 4) : s.month < thisMonth}

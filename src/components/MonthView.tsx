@@ -55,7 +55,7 @@ export function MonthView({ month, date, today, activeId, byDay, onDate, onIncid
             <div
               key={c.date}
               className={cn(
-                "relative flex min-h-[62px] min-w-0 flex-col gap-1 border-line p-1 lg:min-h-[92px] lg:p-1.5",
+                "relative flex min-h-[76px] min-w-0 flex-col gap-1 border-line p-1 lg:min-h-[92px] lg:p-1.5",
                 i % 7 !== 6 && "border-r",
                 i < cells.length - 7 && "border-b",
                 selected && "bg-shade",
@@ -86,6 +86,7 @@ export function MonthView({ month, date, today, activeId, byDay, onDate, onIncid
               </span>
               {items.length > 0 && (
                 <>
+                  <span aria-hidden className="pointer-events-none absolute top-2 right-2.5 hidden text-sm leading-6 font-bold text-soft lg:block">{items.length}건</span>
                   <span aria-hidden className="pointer-events-none relative flex flex-wrap justify-center gap-0.5 lg:hidden">
                     {items.slice(0, items.length > 4 ? 3 : 4).map((it) => {
                       const Icon = category(it.category).icon
@@ -97,6 +98,7 @@ export function MonthView({ month, date, today, activeId, byDay, onDate, onIncid
                     })}
                     {items.length > 4 && <span className="grid h-[19px] place-items-center text-xs font-bold text-soft">+{items.length - 3}</span>}
                   </span>
+                  <span aria-hidden className="pointer-events-none relative text-center text-xs leading-none font-bold text-soft lg:hidden">{items.length}건</span>
                   <span className="relative hidden flex-col gap-[3px] lg:flex">
                     {items.slice(0, room).map((it) => <Stamp key={it.id} incident={it} active={it.id === activeId} onClick={() => onIncident(it)} />)}
                     {items.length > room && (

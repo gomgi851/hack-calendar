@@ -1,4 +1,4 @@
-import { Check, ChevronLeft, ChevronRight, ExternalLink, Newspaper, Phone, Share2, ShieldQuestion } from "lucide-react"
+import { Check, ChevronLeft, ChevronRight, ExternalLink, Newspaper, Share2, ShieldQuestion } from "lucide-react"
 import { useEffect, useRef, useState } from "react"
 import type { Incident, NewsItem } from "@/types"
 import { affectedLabel, dayLabel } from "@/lib/calendar"
@@ -27,7 +27,7 @@ export function DayPanel({ date, incidents, news, activeId, prev, next, onIncide
   return (
     <div className="flex h-full min-h-0 flex-col">
       <div className="flex items-center gap-1 border-b py-2 pr-2 pl-4">
-        <h2 className="mr-auto text-xl font-extrabold tracking-tight">{dayLabel(date)}</h2>
+        <h2 className="mr-auto text-xl font-extrabold tracking-tight">{dayLabel(date)}{incidents.length > 0 && <span className="ml-2 text-base font-bold text-soft">{incidents.length}건</span>}</h2>
         <Button size="icon" disabled={!prev} onClick={() => prev && onIncident(prev)} aria-label="이전 사고" title="이전 사고"><ChevronLeft className="size-6" /></Button>
         <Button size="icon" disabled={!next} onClick={() => next && onIncident(next)} aria-label="다음 사고" title="다음 사고"><ChevronRight className="size-6" /></Button>
       </div>
@@ -54,10 +54,6 @@ export function DayPanel({ date, incidents, news, activeId, prev, next, onIncide
             </ul>
           </section>
         )}
-      </div>
-      <div className="grid grid-cols-2 gap-2 border-t p-3">
-        <Button variant="line" asChild><a href="https://kidc.eprivacy.go.kr/" target="_blank" rel="noreferrer"><ShieldQuestion className="size-5" />내 정보 유출 확인</a></Button>
-        <Button variant="line" asChild><a href="tel:118"><Phone className="size-5" />118 신고</a></Button>
       </div>
     </div>
   )
