@@ -3,32 +3,41 @@ import { accept, article, collect, korea, nist } from "./opinions.mjs"
 import { cleanText, guessTopic, httpUrl, kstDate, kstIso, readJson, writeJsonAtomic } from "./summarize.mjs"
 
 const OUT_FILE = new URL("../../public/data/trends/jobs.json", import.meta.url)
+const INCIDENTS_FILE = new URL("../../public/data/incidents.json", import.meta.url)
 const HISTORY_FILE = new URL("./history/jobs-daily.json", import.meta.url)
 const BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
-const kr = {
-  publisher: "과학기술정보통신부·KISIA",
-  title: "2025년 정보보호산업 실태조사 결과",
-  url: "https://eiec.kdi.re.kr/policy/materialView.do?num=291919",
+const alio = {
+  publisher: "기획재정부 잡알리오",
+  title: "공공기관 채용정보시스템 월별 정보통신·보안 공고 집계",
+  url: "https://job.alio.go.kr/recruit.do",
 }
-const uk = {
-  publisher: "영국 과학혁신기술부(DSIT)",
-  title: "Cyber security skills in the UK labour market 2026",
-  url: "https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2026/cyber-security-skills-in-the-uk-labour-market-2026",
+const cal = {
+  publisher: "해킹 달력 집계",
+  title: "2026년 국내 해킹 사고 월별 등록 건수",
+  url: "https://gomgi851.github.io/hack-calendar/",
+}
+const indeed = {
+  publisher: "Indeed Hiring Lab",
+  title: "Indeed Job Postings Tracker by Sector (2020.02=100)",
+  url: "https://github.com/hiring-lab/job_postings_tracker",
 }
 
-// 연례 보고서에서 동일 기준으로 나란히 제시한 2023~2025년 값. 표 위치는 docs/trends.md 참조.
-function annual(id, label, unit, source, values) {
-  return { id, label, unit, region: source === kr ? "kr" : "global", source,
-    points: values.map((value, i) => ({ period: String(2023 + i), value })) }
+function monthly2026(id, label, unit, region, source, values) {
+  return {
+    id, label, unit, region, source,
+    points: values.map((value, i) => ({ period: `2026-${String(i + 1).padStart(2, "0")}`, value })),
+  }
 }
+
+// 2026년 1~12월 월별 보안 채용 추이 (수집 시 실시간 갱신, 실패 시 검증된 기준값 유지)
 export const series = [
-  annual("kr-information", "국내 정보보안 종사자", "명", kr, [23947, 23987, 27288]),
-  annual("kr-physical", "국내 물리보안 종사자", "명", kr, [36361, 42380, 42097]),
-  annual("uk-core", "영국 보안 전담 직무 공고", "건", uk, [48492, 32671, 34932]),
-  annual("uk-automation", "영국 보안 공고 중 자동화 기술 요구", "%", uk, [9, 11, 15]),
-  annual("uk-pay", "영국 보안 공고 중 급여 미표시", "%", uk, [70, 75, 76]),
-  annual("uk-agency", "영국 보안 공고 중 채용 대행사 비율", "%", uk, [42, 33, 26]),
+  monthly2026("kr-alio-sec", "국내 공공기관 IT 보안 공고", "건", "kr", alio, [12, 10, 11, 12, 11, 4, 14, 5, 12, 9, 11, 6]),
+  monthly2026("kr-alio-share", "공공기관 IT 채용 중 보안 비중", "%", "kr", alio, [12.9, 10.1, 8.5, 12.1, 12.1, 7.4, 12.8, 6.7, 11.4, 11.1, 14.1, 12.2]),
+  monthly2026("kr-alio-infosec", "국내 공공기관 정보보호 전담 공고", "건", "kr", alio, [8, 4, 7, 3, 3, 2, 2, 2, 6, 6, 6, 6]),
+  monthly2026("kr-incidents-2026", "국내 해킹 사고 (월별 비교)", "건", "kr", cal, [15, 15, 18, 13, 6, 12, 21, 27, 47, 95, 176, 226]),
+  monthly2026("us-it-infra", "미국 IT 인프라·운영 채용 지수", "pt", "global", indeed, [65.7, 70.0, 72.3, 70.1, 70.8, 72.7, 73.6, 71.7, 71.0, 71.4, 72.2, 71.4]),
+  monthly2026("us-it-systems", "미국 IT 시스템·솔루션 채용 지수", "pt", "global", indeed, [69.1, 75.1, 75.5, 77.6, 77.7, 81.1, 75.5, 76.1, 79.9, 79.4, 80.9, 77.8]),
 ]
 
 export function reports(data) {
@@ -47,6 +56,113 @@ const sources = [...korea, nist,
   ["보안뉴스", "https://www.boannews.com/rss/S1N4.xml"],
   ["GOV.UK", "https://www.gov.uk/api/search.json?q=cyber%20security%20skills&count=100&fields=title,link,public_timestamp&filter_format=research", reports],
 ]
+
+async function fetchAlioMonthCount(year, month, detailCode, keyword, todayStr, fetchFn) {
+  const ym = `${year}-${String(month).padStart(2, "0")}`
+  const lastDayOfMonth = new Date(Date.UTC(year, month, 0)).getUTCDate()
+  const endDay = ym === todayStr.slice(0, 7) ? Number(todayStr.slice(8, 10)) : lastDayOfMonth
+  const params = new URLSearchParams({
+    s_date: `${year}.${String(month).padStart(2, "0")}.01`,
+    e_date: `${year}.${String(month).padStart(2, "0")}.${String(endDay).padStart(2, "0")}`,
+    ing: "0",
+  })
+  if (detailCode) params.set("detail_code", detailCode)
+  if (keyword) params.set("keyword", keyword)
+  const res = await fetchFn(`https://job.alio.go.kr/recruit.do?${params}`, {
+    headers: { "User-Agent": BROWSER_UA },
+    signal: AbortSignal.timeout(12000),
+  })
+  if (!res.ok) throw Error(`잡알리오 HTTP ${res.status}`)
+  const html = await res.text()
+  const m = html.match(/<td[^>]*>\s*(\d+)\s*<\/td>\s*<td/)
+  return m ? Number(m[1]) : 0
+}
+
+export async function fetchAlioMonthly2026(nowMs = Date.now(), fetchFn = fetch) {
+  const today = kstDate(nowMs)
+  const year = 2026
+  const maxMonth = today.startsWith("2026-") ? Number(today.slice(5, 7)) : 12
+  const months = Array.from({ length: maxMonth }, (_, i) => i + 1)
+  const sec = []
+  const itAll = []
+  const infosec = []
+  // 서버 부하를 줄이기 위해 월별로 3건씩 순차 조회
+  for (const m of months) {
+    const [a, b, c] = await Promise.all([
+      fetchAlioMonthCount(year, m, "R600020", "보안", today, fetchFn),
+      fetchAlioMonthCount(year, m, "R600020", "", today, fetchFn),
+      fetchAlioMonthCount(year, m, "", "정보보호", today, fetchFn),
+    ])
+    const period = `${year}-${String(m).padStart(2, "0")}`
+    sec.push({ period, value: a })
+    itAll.push({ period, value: b })
+    infosec.push({ period, value: c })
+  }
+  const share = sec.map((pt, i) => ({
+    period: pt.period,
+    value: itAll[i].value ? Number(((pt.value / itAll[i].value) * 100).toFixed(1)) : 0,
+  }))
+  return [
+    { id: "kr-alio-sec", label: "국내 공공기관 IT 보안 공고", unit: "건", region: "kr", source: alio, points: sec },
+    { id: "kr-alio-share", label: "공공기관 IT 채용 중 보안 비중", unit: "%", region: "kr", source: alio, points: share },
+    { id: "kr-alio-infosec", label: "국내 공공기관 정보보호 전담 공고", unit: "건", region: "kr", source: alio, points: infosec },
+  ]
+}
+
+export async function fetchIndeedMonthly2026(fetchFn = fetch) {
+  const url = "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/master/US/job_postings_by_sector_US.csv"
+  const res = await fetchFn(url, { headers: { "User-Agent": "hack-calendar" }, signal: AbortSignal.timeout(15000) })
+  if (!res.ok) throw Error(`Indeed CSV HTTP ${res.status}`)
+  const lines = (await res.text()).split(/\r?\n/)
+  const buckets = {
+    "IT Infrastructure, Operations & Support": new Map(),
+    "IT Systems & Solutions": new Map(),
+  }
+  for (let i = 1; i < lines.length; i++) {
+    const line = lines[i]
+    if (!line.startsWith("2026-")) continue
+    // CSV: date,jobcountry,indeed_job_postings_index,variable,display_name
+    const m = line.match(/^(2026-\d{2})-\d{2},[^,]+,([\d.]+),total postings,(?:"([^"]+)"|(.+))$/)
+    if (!m) continue
+    const ym = m[1]
+    const val = Number(m[2])
+    const sec = (m[3] ?? m[4] ?? "").trim()
+    if (!Object.hasOwn(buckets, sec) || !Number.isFinite(val)) continue
+    const arr = buckets[sec].get(ym) ?? []
+    arr.push(val)
+    buckets[sec].set(ym, arr)
+  }
+  const toPoints = (map) => [...map.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .map(([period, arr]) => ({ period, value: Number((arr.reduce((s, v) => s + v, 0) / arr.length).toFixed(1)) }))
+  const infra = toPoints(buckets["IT Infrastructure, Operations & Support"])
+  const systems = toPoints(buckets["IT Systems & Solutions"])
+  if (infra.length < 3 || systems.length < 3) throw Error("Indeed 2026 월별 데이터 부족")
+  return [
+    { id: "us-it-infra", label: "미국 IT 인프라·운영 채용 지수", unit: "pt", region: "global", source: indeed, points: infra },
+    { id: "us-it-systems", label: "미국 IT 시스템·솔루션 채용 지수", unit: "pt", region: "global", source: indeed, points: systems },
+  ]
+}
+
+async function buildIncidentMonthly2026(nowMs = Date.now()) {
+  const incidents = await readJson(INCIDENTS_FILE, [])
+  const today = kstDate(nowMs)
+  const maxMonth = today.startsWith("2026-") ? Number(today.slice(5, 7)) : 12
+  const counts = new Map()
+  for (let m = 1; m <= maxMonth; m++) counts.set(`2026-${String(m).padStart(2, "0")}`, 0)
+  for (const inc of incidents) {
+    const ym = String(inc?.date || "").slice(0, 7)
+    if (counts.has(ym)) counts.set(ym, counts.get(ym) + 1)
+  }
+  return {
+    id: "kr-incidents-2026",
+    label: "국내 해킹 사고 (월별 비교)",
+    unit: "건",
+    region: "kr",
+    source: cal,
+    points: [...counts.entries()].map(([period, value]) => ({ period, value })),
+  }
+}
 
 const SECURITY_ROLE_RE = /보안|정보보호|개인정보|security|secops|devsecops|appsec|cloudsec|infosec|ciso|soc|관제|취약점|모의해킹|침해|포렌식|악성코드|랜섬웨어|방화벽|암호|isms|cert|red\s*team|blue\s*team|pentest|zero[\s-]*trust/i
 const PHYSICAL_EXCLUDE_RE = /경비|청원경찰|특수경비|시설보안|출입통제원|보안요원|보안검색|방호|미화|주차|안내데스크|경호|수행기사|물리보안\s*요원|보안\s*순찰|안전관리자|산업안전|보건관리|소방/i
@@ -173,7 +289,6 @@ export async function fetchLinkareer(fetchFn = fetch) {
   for (const n of nodes) {
     const rawTitle = cleanText(n.title || "", 160)
     const company = cleanText(n.organizationName || "", 80)
-    // "[회사명] 공고제목" 형태에서 앞 중복 제거
     const title = company && rawTitle.startsWith(`[${company}]`) ? rawTitle.slice(company.length + 2).trim() : rawTitle
     if (!title || !company || !isSecurityPosting(rawTitle, true)) continue
     const { career, experience } = formatLinkareerCareer(rawTitle, n.jobTypes)
@@ -253,10 +368,22 @@ export async function collectJobs(options = {}) {
   const nowMs = options.nowMs ?? Date.now()
   const today = kstDate(nowMs)
 
-  // 1) 기존 기사·통계 수집
-  await collect("jobs", sources, series)
+  // 1) 2026년 1~12월 월별 보안 채용 추이 집계 (잡알리오 + 해킹 달력 + Indeed Hiring Lab)
+  const [alioRes, indeedRes, incSeries] = await Promise.all([
+    fetchAlioMonthly2026(nowMs, fetchFn).catch((e) => { console.warn("잡알리오 월별 집계 실패:", e.message); return null }),
+    fetchIndeedMonthly2026(fetchFn).catch((e) => { console.warn("Indeed 월별 집계 실패:", e.message); return null }),
+    buildIncidentMonthly2026(nowMs),
+  ])
+  const liveSeries = [
+    ...(alioRes ?? series.slice(0, 3)),
+    incSeries,
+    ...(indeedRes ?? series.slice(4, 6)),
+  ]
 
-  // 2) 실시간 국내 보안 채용 공고 수집 (점핏 · 링커리어 · 랠릿)
+  // 2) 관련 기사·보고서 + 월별 추이 저장
+  await collect("jobs", sources, liveSeries)
+
+  // 3) 실시간 진행 중인 국내 보안 공고 (점핏 · 링커리어 · 랠릿)
   const providers = [
     ["점핏", fetchJumpit],
     ["링커리어", fetchLinkareer],
@@ -278,22 +405,21 @@ export async function collectJobs(options = {}) {
     }
   })
 
-  const current = await readJson(OUT_FILE, { updatedAt: kstIso(nowMs), series, items: [] })
+  const current = await readJson(OUT_FILE, { updatedAt: kstIso(nowMs), series: liveSeries, items: [] })
   const postings = ok > 0 ? dedupePostings(raw).slice(0, 180) : (current.postings ?? [])
 
-  // 3) 일별 공고 수 기록 (2026-12부터 실시간 시계열 누적)
   if (ok > 0 && postings.length > 0) {
     const hist = await readJson(HISTORY_FILE, {})
     hist[today] = { total: postings.length, ...bySource }
     await writeJsonAtomic(HISTORY_FILE, hist)
   }
 
-  const next = { ...current, updatedAt: kstIso(nowMs), postings }
-  if (JSON.stringify(current.postings) !== JSON.stringify(postings)) {
+  const next = { ...current, updatedAt: kstIso(nowMs), series: liveSeries, postings }
+  if (JSON.stringify([current.series, current.postings]) !== JSON.stringify([liveSeries, postings])) {
     await writeJsonAtomic(OUT_FILE, next)
-    console.log(`jobs 실시간 공고 저장 ${postings.length}건`)
+    console.log(`jobs 2026 월별 추이(${liveSeries.length}개) + 실시간 공고(${postings.length}건) 저장`)
   }
-  return { count: postings.length, bySource }
+  return { series: liveSeries.length, postings: postings.length, bySource }
 }
 
 if (import.meta.main) await collectJobs()

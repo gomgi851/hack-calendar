@@ -63,6 +63,6 @@ it("계약 위반과 정렬·기간 중복을 잡는다", () => {
   expect(() => check([make(2), make(1)])).toThrow()
   const data = { updatedAt, items: [], series: structuredClone(series) }
   validate("jobs", data, now)
-  data.series[0].points[1].period = "2023"
+  data.series[0].points[1].period = "2026-01"
   expect(() => validate("jobs", data, now)).toThrow(/period/)
 })

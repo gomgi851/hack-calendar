@@ -1,5 +1,5 @@
 import {
-  AlertTriangle, BarChart3, BookOpen, BriefcaseBusiness, Building2, ExternalLink, Flame, Globe2, GraduationCap,
+  AlertTriangle, BookOpen, BriefcaseBusiness, Building2, ExternalLink, Flame, Globe2, GraduationCap,
   LayoutGrid, MapPin, MessagesSquare, Quote, ShieldAlert, Sparkles, Sprout, Star, Trophy, UserCheck, UserPlus,
   type LucideIcon,
 } from "lucide-react"
@@ -306,19 +306,14 @@ const JOB_FILTERS = [
 function Jobs({ q }: { q: string }) {
   const { data, failed, retry } = useFile<JobsFile>("jobs")
   const picked = useParam("t", TOPICS.map((t) => t.id))
-  const [filter, setFilter] = useParam("f", [...JOB_FILTERS.map((f) => f.id), "stats"] as const)
+  const [filter, setFilter] = useParam("f", ["kr", "global", ...JOB_FILTERS.map((f) => f.id)] as const)
   const postings = data?.postings ?? []
   const found = postings.filter((p) => has(q, p.title, p.company, p.source, p.career, p.location, p.skills))
-  const showStats = filter === "stats"
-  const active = JOB_FILTERS.find((f) => f.id === filter)
-  const items = active ? found.filter(active.match) : found
-  const charts = (data?.series ?? []).filter((s) => has(q, s.label, s.source.publisher))
-  const articles = (data?.items ?? []).filter((o) => has(q, o.title, o.titleKo, o.author, o.publisher))
-
-  // 실시간 공고에서 자주 요구되는 상위 기술스택
-  const skillCounts = new Map<string, number>()
-  for (const p of found) for (const s of p.skills) skillCounts.set(s, (skillCounts.get(s) ?? 0) + 1)
-  const topSkills = [...skillCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
+  const activeJob = JOB_FILTERS.find((f) => f.id === filter)
+  const regionFilter = filter === "kr" || filter === "global" ? filter : null
+  const charts = (data?.series ?? []).filter((s) => (!regionFilter || s.region === regionFilter) && has(q, s.label, s.source.publisher))
+  const articles = (data?.items ?? []).filter((o) => (!regionFilter || o.region === regionFilter) && has(q, o.title, o.titleKo, o.author, o.publisher))
+  const items = activeJob ? found.filter(activeJob.match) : found
 
   return (
     <Layout
@@ -328,59 +323,57 @@ function Jobs({ q }: { q: string }) {
       failed={failed}
       ready={!!data}
       retry={retry}
-      extraLabel="채용처·경력"
+      extraLabel="2026 월별 추이 · 공고"
       extras={[
+        { id: "kr", label: "국내 추이", icon: MapPin, count: (data?.series ?? []).filter((s) => s.region === "kr").length, on: filter === "kr", toggle: () => setFilter(filter === "kr" ? null : "kr") },
+        { id: "global", label: "해외 추이", icon: Globe2, count: (data?.series ?? []).filter((s) => s.region === "global").length, on: filter === "global", toggle: () => setFilter(filter === "global" ? null : "global") },
         ...JOB_FILTERS.map((f) => ({
           id: f.id, label: f.label, icon: f.icon, count: count(found, f.match),
           on: filter === f.id, toggle: () => setFilter(filter === f.id ? null : f.id),
         })),
-        { id: "stats", label: "연례 통계", icon: BarChart3, count: charts.length + articles.length, on: showStats, toggle: () => setFilter(showStats ? null : "stats") },
       ]}
       before={
-        !showStats && topSkills.length > 0 && (
-          <div className="flex flex-wrap items-center gap-2">
-            {topSkills.map(([skill, n]) => (
-              <span key={skill} className="inline-flex h-8 items-center gap-1.5 rounded-lg bg-paper px-3 text-sm font-bold">
-                <span>{skill}</span>
-                <span className="text-soft">{n}</span>
-              </span>
-            ))}
-          </div>
+        !activeJob && !picked[0] && charts.length > 0 && (
+          <section className="flex flex-col gap-3">
+            <h2 className="text-2xl font-black tracking-tight"><span className="mr-1.5 text-base font-bold text-soft">2026</span>월별 보안 채용 추이</h2>
+            <div className="grid gap-4 md:grid-cols-2 2xl:grid-cols-3">
+              {charts.map((s) => <Chart key={s.id} series={s} />)}
+            </div>
+          </section>
         )
       }
-      render={(list) => showStats ? (
-        <div className="flex flex-col gap-8">
-          {charts.length > 0 && <div className="grid gap-4 md:grid-cols-2 2xl:grid-cols-3">{charts.map((s) => <Chart key={s.id} series={s} />)}</div>}
-          {articles.length > 0 && <Articles list={articles} />}
-        </div>
-      ) : (
-        <ul className={LIST}>
-          {list.map((p) => (
-            <li key={p.id}>
-              <a href={p.url} target="_blank" rel="noreferrer" className={cn(ROW, "lg:grid-cols-[minmax(0,1fr)_auto]")}>
-                <span className="min-w-0">
-                  <span className="block text-[17px] leading-snug font-extrabold">
-                    <span className="mr-2 text-[15px] font-bold text-soft">{p.company}</span>
-                    {p.title}
-                    <Out />
-                  </span>
-                  {p.skills.length > 0 && (
-                    <span className="mt-1.5 flex flex-wrap gap-1.5">
-                      {p.skills.map((s) => <span key={s} className="rounded-md bg-shade px-2 py-0.5 text-xs font-semibold text-soft">{s}</span>)}
+      render={(list) => (
+        <section className="flex flex-col gap-3">
+          <h2 className="text-2xl font-black tracking-tight">진행 중인 국내 보안 공고<span className="ml-2 text-base font-bold text-soft">{list.length}건</span></h2>
+          <ul className={LIST}>
+            {list.map((p) => (
+              <li key={p.id}>
+                <a href={p.url} target="_blank" rel="noreferrer" className={cn(ROW, "lg:grid-cols-[minmax(0,1fr)_auto]")}>
+                  <span className="min-w-0">
+                    <span className="block text-[17px] leading-snug font-extrabold">
+                      <span className="mr-2 text-[15px] font-bold text-soft">{p.company}</span>
+                      {p.title}
+                      <Out />
                     </span>
-                  )}
-                </span>
-                <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-semibold lg:justify-end">
-                  <span>{p.career}</span>
-                  {p.location && <span className="text-soft">{p.location}</span>}
-                  <span className="text-soft">{p.deadline ? `~${shortDate(p.deadline)}` : "상시"}</span>
-                  <span className="inline-flex h-6 items-center rounded-md bg-shade px-2 text-xs font-bold">{p.source}</span>
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
+                    {p.skills.length > 0 && (
+                      <span className="mt-1.5 flex flex-wrap gap-1.5">
+                        {p.skills.map((s) => <span key={s} className="rounded-md bg-shade px-2 py-0.5 text-xs font-semibold text-soft">{s}</span>)}
+                      </span>
+                    )}
+                  </span>
+                  <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-semibold lg:justify-end">
+                    <span>{p.career}</span>
+                    {p.location && <span className="text-soft">{p.location}</span>}
+                    <span className="text-soft">{p.deadline ? `~${shortDate(p.deadline)}` : "상시"}</span>
+                    <span className="inline-flex h-6 items-center rounded-md bg-shade px-2 text-xs font-bold">{p.source}</span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
+      after={!activeJob && !picked[0] && articles.length > 0 && <Articles list={articles} />}
     />
   )
 }
