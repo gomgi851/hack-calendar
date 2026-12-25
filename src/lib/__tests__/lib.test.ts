@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest"
 import type { Incident } from "../../types"
-import { affectedLabel, getCalendarCells, monthRange, newsDate, shiftDay } from "../calendar"
+import { affectedLabel, findIncident, getCalendarCells, monthRange, newsDate, shiftDay } from "../calendar"
+import type { Case } from "@/types"
 import { toICS } from "../ics"
 
 const incident: Incident = {
@@ -38,5 +39,17 @@ describe("구독 파일", () => {
   it("종료일은 다음 날이고 쉼표를 이스케이프한다", () => {
     expect(ics).toContain("DTEND;VALUE=DATE:20260101")
     expect(ics.replaceAll("\r\n ", "")).toContain("SUMMARY:가나다은행 고객 정보\\, 유출")
+  })
+})
+
+describe("findIncident", () => {
+  const c = (org: string, date: string) => ({ id: `${date}-${org}`, org, date }) as Case
+  const n = (title: string) => ({ id: "", title, publisher: "", url: "", category: null, publishedAt: "2026-12-25T09:00:00+09:00" })
+  const cases = [c("연세대", "2026-12-24"), c("웅진씽크빅", "2026-12-04"), c("웅진", "2026-12-24"), c("연세대", "2026-10-22"), c("CU", "2026-12-11"), c("KT", "2025-09-11")]
+  it("같은 기관이면 가장 가까운 사고를 고른다", () => expect(findIncident(n("연세대, 또 해킹"), cases)?.date).toBe("2026-12-24"))
+  it("긴 기관명을 먼저 고른다", () => expect(findIncident(n("웅진씽크빅 유출"), cases)?.org).toBe("웅진씽크빅"))
+  it("영문 이름은 낱말로만 찾고 오래된 사고는 잇지 않는다", () => {
+    expect(findIncident(n("SECURITY 점검"), cases)).toBeUndefined()
+    expect(findIncident(n("KT 해킹"), cases)).toBeUndefined()
   })
 })

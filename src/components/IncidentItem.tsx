@@ -1,7 +1,7 @@
 import { Check, ChevronDown, ExternalLink, Share2 } from "lucide-react"
 import { useState } from "react"
 import type { Case } from "@/types"
-import { affectedLabel } from "@/lib/calendar"
+import { affectedLabel, shortDay } from "@/lib/calendar"
 import { attack, category, STATUS } from "@/lib/meta"
 import { severityOf, TAG } from "@/lib/severity"
 import { cn } from "@/lib/utils"
@@ -13,7 +13,7 @@ export function IncidentItem({ incident: i, open, onToggle, onIncident }: {
   return (
     <article id={`i-${i.id}`} className="border-b last:border-b-0">
       <h3>
-        <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full items-start gap-3 px-4 py-3 text-left -outline-offset-3 hover:bg-shade">
+        <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full items-start gap-3 px-5 py-4 text-left -outline-offset-3 hover:bg-shade">
           <span className={cn("mt-0.5 flex w-10 shrink-0 flex-col items-center gap-0.5 rounded-md py-1 text-xs font-bold", TAG[level.id])}><level.icon className="size-[18px]" aria-hidden />{level.label}</span>
           <span className="min-w-0 flex-1">
             <span className="flex items-baseline justify-between gap-2">
@@ -26,14 +26,14 @@ export function IncidentItem({ incident: i, open, onToggle, onIncident }: {
         </button>
       </h3>
       {open && (
-        <div className="px-4 pb-4">
+        <div className="px-5 pb-5">
           <p className="leading-relaxed">{i.summary}</p>
           <dl className="mt-3 grid grid-cols-[4.75rem_minmax(0,1fr)_2.75rem_minmax(0,1fr)] gap-y-2 border-t pt-3 text-[15px] leading-6">
             {i.reasons.length > 0 && <Fact label="판단" wide>{i.reasons.map((r) => <span key={r.label} title={r.text} className="block">{r.label}</span>)}</Fact>}
             <Fact label="분야">{category(i.category).label}</Fact>
             <Fact label="공격">{attack(i.attack).label}</Fact>
             <Fact label="상태">{STATUS[i.status]}</Fact>
-            <Fact label="침해">{i.occurredAt ? `${Number(i.occurredAt.slice(5, 7))}월 ${Number(i.occurredAt.slice(8))}일` : "미상"}</Fact>
+            <Fact label="침해">{i.occurredAt ? shortDay(i.occurredAt) : "미상"}</Fact>
             <Fact label="출처" wide>
               {i.sources.map((s) => (
                 <a key={s.url} href={s.url} target="_blank" rel="noreferrer" title={s.title} className={cn(LINK, "mr-4")}>{s.publisher}<ExternalLink className="size-3.5" aria-hidden /></a>

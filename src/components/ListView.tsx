@@ -14,16 +14,16 @@ export function ListView({ incidents, openId, onOpen, onIncident, onReset }: {
       </div>
     )
   return (
-    <div className="flex flex-col gap-5">
+    <div className="flex flex-col gap-8">
       {[...groupBy(incidents, (i) => i.date.slice(0, 7))].map(([m, inMonth]) => (
         <section key={m}>
           <h2 className="mb-2 text-2xl font-black tracking-tight">
             <span className="mr-1.5 text-base font-bold text-soft">{m.slice(0, 4)}</span>{Number(m.slice(5))}월<span className="ml-2 text-alert">{inMonth.length}건</span>
           </h2>
-          <div className="flex flex-col gap-[3px]">
+          <div className="flex flex-col gap-2">
             {[...groupBy(inMonth, (i) => i.date)].map(([d, items]) => (
-              <div key={d} className="rounded-md bg-paper lg:flex">
-                <p className="shrink-0 px-4 pt-3 text-[15px] font-bold text-soft lg:w-44">{dayLabel(d)}</p>
+              <div key={d} className="rounded-xl bg-paper lg:flex">
+                <p className="shrink-0 px-5 pt-4 text-[15px] font-bold text-soft lg:w-44">{dayLabel(d)}</p>
                 <div className="min-w-0 flex-1">
                   {items.map((i) => <IncidentItem key={i.id} incident={i} onIncident={onIncident} open={i.id === openId} onToggle={() => onOpen(i, i.id !== openId)} />)}
                 </div>

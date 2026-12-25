@@ -6,7 +6,7 @@ import { MonthNav } from "@/components/MonthNav"
 import { MonthView } from "@/components/MonthView"
 import { TopBar } from "@/components/TopBar"
 import { Button } from "@/components/ui/button"
-import { groupBy, matches, newsDate, shiftMonth, todayKST } from "@/lib/calendar"
+import { findIncident, groupBy, matches, newsDate, shiftMonth, todayKST } from "@/lib/calendar"
 import { toCases } from "@/lib/severity"
 import { useAppState } from "@/lib/useAppState"
 import { cn } from "@/lib/utils"
@@ -30,7 +30,15 @@ export default function App() {
       load<NewsFile>("news").then((n) => n.items, () => []), // 뉴스가 없어도 달력은 뜬다
       load<AssessmentFile>("assessments").catch(() => null),
     ]).then(
-      ([incidents, news, assessments]) => live && setData({ incidents: toCases(incidents, assessments), news: news.map((n) => ({ ...n, severity: assessments?.items[n.id]?.severity })) }),
+      ([incidents, news, assessments]) => {
+        if (!live) return
+        const cases = toCases(incidents, assessments)
+        const linked = news.map((n): NewsItem => ({ ...n, severity: assessments?.items[n.id]?.severity, incident: findIncident(n, cases) }))
+        // 등록된 사고를 다룬 기사는 그 사고의 출처에도 보인다
+        for (const { incident, title, publisher, url, publishedAt } of linked)
+          if (incident && !incident.sources.some((s) => s.url === url)) incident.sources = [...incident.sources, { title, publisher, url, publishedAt: publishedAt.slice(0, 10) }]
+        setData({ incidents: cases, news: linked })
+      },
       () => live && setFailed(true),
     )
     return () => { live = false }
@@ -77,8 +85,11 @@ function Calendar({ incidents, news }: { incidents: Case[]; news: NewsItem[] }) 
   const firstMonth = incidents.at(-1)?.date.slice(0, 7) ?? thisMonth
 
   const view = q ? "list" : s.view
-  const dayNews = (newsByDay.get(s.date) ?? []).filter((n) =>
-    !s.attacks.length && (!s.cats.length || (n.category && s.cats.includes(n.category))) && (!s.levels.length || (n.severity && s.levels.includes(n.severity))))
+  const allDayNews = newsByDay.get(s.date) ?? []
+  // 다른 날 등록된 사고의 후속 보도. 그날 사고의 기사는 사고 안의 출처로 충분하다
+  const followed = shown.filter((i) => i.date !== s.date && allDayNews.some((n) => n.incident === i))
+  const dayNews = allDayNews.filter((n) =>
+    !n.incident && !s.attacks.length && (!s.cats.length || (n.category && s.cats.includes(n.category))) && (!s.levels.length || (n.severity && s.levels.includes(n.severity))))
 
   const pickDate = (date: string) => {
     const month = date.slice(0, 7)
@@ -101,10 +112,10 @@ function Calendar({ incidents, news }: { incidents: Case[]; news: NewsItem[] }) 
   const goToday = () => set({ date: today, month: thisMonth, id: null, q: "", view: "month" })
 
   return (
-    <div className="mx-auto flex min-h-dvh max-w-[1360px] flex-col gap-3 p-2.5 sm:p-4 lg:h-dvh lg:min-h-[640px]">
+    <div className="mx-auto flex min-h-dvh max-w-[1760px] flex-col gap-4 p-3 sm:p-5 lg:h-dvh xl:gap-6 xl:p-6 2xl:px-10 lg:min-h-[640px]">
       <TopBar view={view} onView={(v) => set({ view: v, q: "" })} q={s.q} onSearch={(v) => set({ q: v })} onHome={goToday} />
       {/* 좁을 때: 달, 필터, 달력, 그날 사고 순서. xl 부터 필터가 왼쪽 줄로 간다 */}
-      <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] content-start gap-3 lg:content-stretch lg:grid-cols-[minmax(0,1fr)_320px] lg:grid-rows-[auto_auto_minmax(0,1fr)] xl:grid-cols-[164px_minmax(0,680px)_minmax(0,1fr)] xl:grid-rows-[auto_minmax(0,1fr)] xl:gap-x-4">
+      <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] content-start gap-4 lg:content-stretch lg:gap-x-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:grid-rows-[auto_auto_minmax(0,1fr)] xl:grid-cols-[164px_minmax(0,960px)_minmax(340px,1fr)] xl:grid-rows-[auto_minmax(0,1fr)] xl:gap-x-6 xl:gap-y-5 2xl:gap-x-12">
         {view === "month" && (
           <div className="xl:col-start-2 xl:row-start-1">
             <MonthNav month={s.month} first={firstMonth} last={thisMonth} byMonth={byMonth} onStep={(n) => goMonth(shiftMonth(s.month, n))} onMonth={goMonth} onToday={goToday} />
@@ -125,6 +136,7 @@ function Calendar({ incidents, news }: { incidents: Case[]; news: NewsItem[] }) 
               <DayPanel
                 date={s.date}
                 incidents={byDay.get(s.date) ?? []}
+                followed={followed}
                 news={dayNews}
                 openId={s.id}
                 prev={shown.find((i) => i.date < s.date)?.date}

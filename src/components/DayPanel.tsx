@@ -1,14 +1,14 @@
 import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react"
 import { useEffect, useRef } from "react"
 import type { Case, NewsItem } from "@/types"
-import { dayLabel } from "@/lib/calendar"
-import { severityOf, TAG } from "@/lib/severity"
-import { cn } from "@/lib/utils"
+import { dayLabel, shortDay } from "@/lib/calendar"
 import { IncidentItem } from "./IncidentItem"
+import { SeverityBadge } from "./ui/badge"
 import { Button } from "./ui/button"
+import { ScrollArea } from "./ui/scroll-area"
 
-export function DayPanel({ date, incidents, news, openId, prev, next, onOpen, onIncident, onDate }: {
-  date: string; incidents: Case[]; news: NewsItem[]; openId: string | null
+export function DayPanel({ date, incidents, followed, news, openId, prev, next, onOpen, onIncident, onDate }: {
+  date: string; incidents: Case[]; followed: Case[]; news: NewsItem[]; openId: string | null
   /** 사고가 있는 앞뒤 날짜 */
   prev?: string; next?: string
   onOpen: (id: string | null) => void; onIncident: (i: Case) => void; onDate: (d: string) => void
@@ -22,22 +22,38 @@ export function DayPanel({ date, incidents, news, openId, prev, next, onOpen, on
   }, [date])
   return (
     <div className="flex min-h-0 flex-1 flex-col">
-      <div className="flex items-center border-b py-1.5 pr-1.5 pl-4">
+      <div className="flex items-center border-b py-2 pr-2 pl-5">
         <h2 className="mr-auto text-lg font-extrabold tracking-tight">{dayLabel(date)}<span className="ml-2 text-alert">{incidents.length}건</span></h2>
         <Button size="icon" disabled={!prev} onClick={() => prev && onDate(prev)} aria-label="이전 사고 날짜" title="이전 사고 날짜"><ChevronLeft className="size-6" /></Button>
         <Button size="icon" disabled={!next} onClick={() => next && onDate(next)} aria-label="다음 사고 날짜" title="다음 사고 날짜"><ChevronRight className="size-6" /></Button>
       </div>
-      <div ref={scroller} className="min-h-0 flex-1 lg:overflow-y-auto lg:overscroll-contain">
+      <ScrollArea viewportRef={scroller} className="flex-1">
         {incidents.map((i) => <IncidentItem key={i.id} incident={i} onIncident={onIncident} open={i.id === openId} onToggle={() => onOpen(i.id === openId ? null : i.id)} />)}
-        {!incidents.length && <p className="px-4 py-6 font-semibold text-soft">등록된 사고 없음</p>}
+        {!incidents.length && <p className="px-5 py-8 font-semibold text-soft">등록된 사고 없음</p>}
+        {followed.length > 0 && (
+          <section className="border-t-[6px] border-desk px-5 py-5">
+            <h3 className="mb-1.5 font-extrabold">후속 보도</h3>
+            <ul className="-mx-2">
+              {followed.map((i) => (
+                <li key={i.id}>
+                  <button type="button" onClick={() => onIncident(i)} className="flex w-full items-start gap-3 rounded-lg px-2 py-2.5 text-left text-[15px] leading-snug hover:bg-shade">
+                    <SeverityBadge level={i.severity} />
+                    <span className="flex-1"><b className="mr-1.5 font-extrabold">{i.org}</b>{i.title}</span>
+                    <span className="flex shrink-0 items-center text-sm font-semibold">{shortDay(i.date)}<ChevronRight className="size-4 text-soft" aria-hidden /></span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
         {news.length > 0 && (
-          <section className="border-t-[6px] border-desk px-4 py-3">
-            <h3 className="font-extrabold">이날 뉴스</h3>
+          <section className="border-t-[6px] border-desk px-5 py-5">
+            <h3 className="mb-1.5 font-extrabold">이날 뉴스</h3>
             <ul className="-mx-2">
               {news.map((n) => (
                 <li key={n.id}>
-                  <a href={n.url} target="_blank" rel="noreferrer" className="flex items-start gap-2 rounded-lg px-2 py-2 text-[15px] leading-snug hover:bg-shade">
-                    <span className={cn("w-9 shrink-0 rounded-md py-0.5 text-center text-xs font-bold", n.severity && TAG[n.severity])}>{n.severity && severityOf(n.severity).label}</span>
+                  <a href={n.url} target="_blank" rel="noreferrer" className="flex items-start gap-3 rounded-lg px-2 py-2.5 text-[15px] leading-snug hover:bg-shade">
+                    {news.some((x) => x.severity) && <SeverityBadge level={n.severity} />}
                     <span className="flex-1">{n.title}<span className="ml-1.5 text-sm text-soft">{n.publisher}</span></span>
                     <ExternalLink className="mt-0.5 size-4 shrink-0 text-soft" aria-hidden />
                   </a>
@@ -46,7 +62,7 @@ export function DayPanel({ date, incidents, news, openId, prev, next, onOpen, on
             </ul>
           </section>
         )}
-      </div>
+      </ScrollArea>
     </div>
   )
 }

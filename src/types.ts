@@ -83,6 +83,8 @@ export interface NewsItem {
   category: CategoryId | null
   /** assessments.json에서 합친다 */
   severity?: Severity
+  /** 이 기사가 다루는 등록된 사고 */
+  incident?: Case
 }
 
 export interface NewsFile {
