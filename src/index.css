@@ -14,6 +14,7 @@
   --color-line: var(--line);
   --color-red: var(--red);
   --color-alert: var(--alert);
+  --color-alert-ink: var(--alert-ink);
   --color-heat-2: var(--heat-2);
   --color-heat-3: var(--heat-3);
   --color-mute: var(--mute);
@@ -34,6 +35,7 @@
   --line: #dcd9e0;
   --red: #d0202b;
   --alert: #c21924;
+  --alert-ink: #a5121d;
   --heat-2: #ffc4bc;
   --heat-3: #fb8d83;
   --mute: #aba5b3;
@@ -52,6 +54,7 @@
   --line: #38343d;
   --red: #d92f36;
   --alert: #ff8a83;
+  --alert-ink: #ff9d97;
   --heat-2: #5b2227;
   --heat-3: #a65654;
   --mute: #77707f;
