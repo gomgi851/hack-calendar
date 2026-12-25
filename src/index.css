@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: "Wanted Sans Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --color-desk: var(--desk);
+  --color-paper: var(--paper);
+  --color-shade: var(--shade);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-sun: var(--sun);
+  --color-sat: var(--sat);
+}
+
+:root {
+  color-scheme: light;
+  --desk: #e4e9f1;
+  --paper: #ffffff;
+  --shade: #f1f4f9;
+  --ink: #17224d;
+  --soft: #58637f;
+  --line: #d3dae6;
+  --sun: #cf2339;
+  --sat: #1f5fbf;
+  /* 분류 면 색은 두 테마 공통(흰 글자), 아이콘 색은 테마별 */
+  --finance: #17704f;      --finance-i: #17704f;
+  --government: #3d4db0;   --government-i: #3d4db0;
+  --telecom: #8238a8;      --telecom-i: #8238a8;
+  --medical: #08758c;      --medical-i: #08758c;
+  --education: #985700;    --education-i: #985700;
+  --commerce: #b92d68;     --commerce-i: #b92d68;
+  --other: #566176;        --other-i: #566176;
+}
+.dark {
+  color-scheme: dark;
+  --desk: #0c1124;
+  --paper: #161d38;
+  --shade: #202949;
+  --ink: #edf1fb;
+  --soft: #a5b0cf;
+  --line: #2d3759;
+  --sun: #ff8290;
+  --sat: #86b5ff;
+  --finance-i: #5fcf9f;
+  --government-i: #9eabff;
+  --telecom-i: #d59bf2;
+  --medical-i: #5fcbe2;
+  --education-i: #efb458;
+  --commerce-i: #ff8fba;
+  --other-i: #b1bbcf;
+}
+
+@layer base {
+  * { border-color: var(--line); }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--desk);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  button, a, input { -webkit-tap-highlight-color: transparent; }
+  button:not(:disabled) { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--sat); outline-offset: 1px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
