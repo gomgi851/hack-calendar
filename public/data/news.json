@@ -1,13 +1,53 @@
 {
-  "updatedAt": "2026-12-25T19:08:59+09:00",
+  "updatedAt": "2026-12-26T02:15:47+09:00",
   "items": [
+    {
+      "id": "8faa234da2a70eaa4378",
+      "title": "또 곳곳 해킹 피해…연세대·관세청도 뚫렸다",
+      "publisher": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909938&plink=RSSLINK&cooper=RSSREADER",
+      "publishedAt": "2026-12-25T23:34:41+09:00",
+      "category": "education"
+    },
+    {
+      "id": "d0f9b07ec81a0f2a013c",
+      "title": "TV 인증 수백만 번 입력에 뚫린 왓챠, 선물 메시지·계정정보 유출",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029740",
+      "publishedAt": "2026-12-25T23:34:16+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "20786aa105bc87a298a3",
+      "title": "부산도시철도, 앱 불법 접근···생년월일·CI·비밀번호 유출 의심",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029739",
+      "publishedAt": "2026-12-25T23:19:21+09:00",
+      "category": null
+    },
+    {
+      "id": "107590a99a7a7e0c3cbf",
+      "title": "삼성소리샘복지관, 전산 랜섬웨어 의심···개인정보 유출 조사 中",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029738",
+      "publishedAt": "2026-12-25T23:08:54+09:00",
+      "category": null
+    },
     {
       "id": "9c1a21fc2ead70473a49",
       "title": "세관신고 웹 뚫렸다…86만 명 개인정보 유출 추정 [자막뉴스]",
       "publisher": "SBS",
       "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909808&plink=RSSLINK&cooper=RSSREADER",
-      "publishedAt": "2026-12-25T18:13:34+09:00",
+      "publishedAt": "2026-12-25T21:15:51+09:00",
       "category": null
+    },
+    {
+      "id": "05560330e5864a6acf02",
+      "title": "NHN 이어 네이버클라우드도 침해사고…공공용 관리자 정보 유출",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122525627",
+      "publishedAt": "2026-12-25T20:00:15+09:00",
+      "category": "other"
     },
     {
       "id": "a29a41c86499279d5a95",
@@ -64,6 +104,14 @@
       "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029734",
       "publishedAt": "2026-12-25T16:58:17+09:00",
       "category": null
+    },
+    {
+      "id": "29b84f8f3e97b0345d21",
+      "title": "[단독] 연세대 졸업생도 시국선언⋯ 발표 직전 사이버공격",
+      "publisher": "국민일보",
+      "url": "https://www.kmib.co.kr/article/20261225500255",
+      "publishedAt": "2026-12-25T16:55:05+09:00",
+      "category": "education"
     },
     {
       "id": "10add479e928743758d8",

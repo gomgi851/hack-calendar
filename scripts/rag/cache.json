@@ -32524,6 +32524,89 @@
         "by": "gemini-decision-2"
       }
     },
+    "20786aa105bc87a298a3": {
+      "hash": "13bcb325a137c154",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-sensitive"
+        ],
+        "vector": "민감정보 포함 유출",
+        "facts": [
+          "민감정보 유출: 비밀번호·인증서"
+        ],
+        "playbooks": [
+          "sensitive-pii-leak",
+          "general-intrusion"
+        ],
+        "advisories": [
+          "kisa-ad0d96b7ca44"
+        ],
+        "similar": [
+          "2026-12-24-busanmetro",
+          "2026-10-08-case-146295-3",
+          "2026-08-26-mecross"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-24-busanmetro",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-10-08-case-146295-3",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-08-26-mecross",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "107590a99a7a7e0c3cbf": {
+      "hash": "2af461a2abee8be7",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "ransomware",
+        "reasons": [
+          "general-ransomware"
+        ],
+        "vector": "랜섬웨어 침해",
+        "facts": [],
+        "playbooks": [
+          "ransomware-outage",
+          "ransomware-extortion"
+        ],
+        "advisories": [
+          "kisa-30582b1c5b25",
+          "kisa-01f20aee3495"
+        ],
+        "similar": [
+          "2026-12-04-hwasun",
+          "2026-11-22-ds209659",
+          "2026-11-10-bn147152"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-04-hwasun",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-11-22-ds209659",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-10-bn147152",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "9c1a21fc2ead70473a49": {
       "hash": "9fa3ba5b42f02068",
       "assessment": {
