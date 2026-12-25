@@ -14,8 +14,8 @@ export function MonthNav({ month, first, last, byMonth, onStep, onMonth, onToday
     <div className="flex flex-col gap-2">
       <div className="flex items-center gap-1">
         <h2 aria-live="polite" className="mr-auto flex items-baseline gap-x-3 leading-none tracking-tight whitespace-nowrap">
-          <span className="text-[34px] font-black sm:text-[44px]"><span className="mr-2 text-lg font-bold text-soft sm:text-xl">{year}</span>{Number(month.slice(5))}월</span>
-          <span className="text-[34px] font-black text-alert sm:text-[44px]">{byMonth.get(month)?.length ?? 0}<span className="ml-0.5 text-lg font-bold sm:text-xl">건</span></span>
+          <span className="text-[34px] font-black sm:text-4xl"><span className="mr-2 text-lg font-bold text-soft sm:text-xl">{year}</span>{Number(month.slice(5))}월</span>
+          <span className="text-[34px] font-black text-alert sm:text-4xl">{byMonth.get(month)?.length ?? 0}<span className="ml-0.5 text-lg font-bold sm:text-xl">건</span></span>
         </h2>
         <Button variant="paper" size="icon" aria-label="이전 달" title="이전 달" disabled={month <= first} onClick={() => onStep(-1)}><ChevronLeft className="size-6" /></Button>
         <Button variant="paper" onClick={onToday}>오늘</Button>
@@ -34,7 +34,7 @@ export function MonthNav({ month, first, last, byMonth, onStep, onMonth, onToday
               aria-label={`${Number(m.slice(5))}월, ${n}건`}
               onClick={() => onMonth(m)}
               className={cn(
-                "flex h-11 min-w-0 flex-col items-center justify-center rounded-md leading-none sm:flex-row sm:gap-1.5 lg:flex-col lg:gap-0.5 2xl:flex-row 2xl:gap-1.5",
+                "flex h-11 min-w-0 flex-col items-center justify-center rounded-md leading-none gap-0.5",
                 heat(n, MONTH_STEPS),
                 m === month && "outline-[3px] -outline-offset-[3px] outline-ink outline-solid",
                 off && "opacity-40",

@@ -21,7 +21,7 @@ export function DayPanel({ date, incidents, news, openId, prev, next, onOpen, on
     box?.scrollTo(0, el ? el.offsetTop - box.offsetTop : 0)
   }, [date])
   return (
-    <div className="flex h-full min-h-0 flex-col">
+    <div className="flex min-h-0 flex-1 flex-col">
       <div className="flex items-center border-b py-1.5 pr-1.5 pl-4">
         <h2 className="mr-auto text-lg font-extrabold tracking-tight">{dayLabel(date)}<span className="ml-2 text-alert">{incidents.length}건</span></h2>
         <Button size="icon" disabled={!prev} onClick={() => prev && onDate(prev)} aria-label="이전 사고 날짜" title="이전 사고 날짜"><ChevronLeft className="size-6" /></Button>
