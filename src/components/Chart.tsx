@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils"
 
 const W = 400
 const H = 150
-const format = (v: number) => (v >= 10000 ? new Intl.NumberFormat("ko-KR", { notation: "compact", maximumFractionDigits: 1 }).format(v) : v.toLocaleString("ko-KR", { maximumFractionDigits: 1 }))
+export const format = (v: number) => (v >= 10000 ? new Intl.NumberFormat("ko-KR", { notation: "compact", maximumFractionDigits: 1 }).format(v) : v.toLocaleString("ko-KR", { maximumFractionDigits: 1 }))
 const label = (period: string) => (period.includes("-") ? `${period.slice(0, 4)}년 ${Number(period.slice(5))}월` : `${period}년`)
 
 /** 값이 12개(1년 월별)까지는 막대, 그보다 많으면 선. 가리킨 시점의 값이 위 숫자에 뜬다 */
@@ -72,7 +72,7 @@ export function Chart({ series: s }: { series: JobsFile["series"][number] }) {
         <path d={`M0 ${H}H${W}`} className="stroke-line" strokeWidth="1" vectorEffect="non-scaling-stroke" />
       </svg>
       <div className={cn("mt-1.5 flex text-xs font-medium text-soft", !bars && "justify-between")} aria-hidden>
-        {bars ? s.points.map((p) => <span key={p.period} className="flex-1 text-center">{p.period.length > 4 ? `${Number(p.period.slice(5))}월` : p.period}</span>)
+        {bars ? s.points.map((p) => <span key={p.period} className="flex-1 text-center">{p.period.length > 4 ? <>{Number(p.period.slice(5))}<span className="max-sm:hidden">월</span></> : p.period}</span>)
           : <><span>{label(s.points[0].period)}</span><span>{label(s.points[n - 1].period)}</span></>}
       </div>
     </figure>

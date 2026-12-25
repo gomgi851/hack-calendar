@@ -3,9 +3,9 @@ import {
   LayoutGrid, MapPin, MessagesSquare, Quote, ShieldAlert, Sparkles, Sprout, Star, Trophy, UserCheck, UserPlus,
   type LucideIcon,
 } from "lucide-react"
-import { createContext, useContext, useEffect, useState } from "react"
+import { createContext, useContext, useEffect, useRef, useState } from "react"
 import { createPortal } from "react-dom"
-import { Chart } from "@/components/Chart"
+import { Chart, format } from "@/components/Chart"
 import { FilterItem } from "@/components/Filters"
 import { FilterSheet } from "@/components/FilterSheet"
 import { Segments } from "@/components/ui/segments"
@@ -14,6 +14,7 @@ import { Button } from "@/components/ui/button"
 import { dayLabel, groupBy, shiftDay, shortDay, todayKST } from "@/lib/calendar"
 import { load } from "@/lib/data"
 import { TOPICS, topic } from "@/lib/topics"
+import { usePhone } from "@/lib/usePhone"
 import { cn } from "@/lib/utils"
 import type { Advisory, JobPosting, JobsFile, Opinion, Paper, Project, Topic, TrendFile } from "@/types"
 import type { Page } from "@/lib/usePage"
@@ -80,12 +81,12 @@ function Layout<T extends { topic: Topic }>({ all = [], items, picked, extras, e
   return (
     <div className="grid flex-1 grid-cols-[minmax(0,1fr)] content-start gap-4 xl:grid-cols-[164px_minmax(0,1fr)] xl:gap-x-6 2xl:gap-x-12">
       {slot && groups.length > 0 && createPortal(<FilterSheet groups={groups} total={shown.length} onReset={() => { setTopic(null); extras.find((e) => e.on)?.toggle() }} />, slot)}
-      <div className="flex flex-col gap-2 max-sm:hidden xl:sticky xl:top-6 xl:gap-6 xl:self-start">
+      <div className="flex flex-col gap-2 max-sm:hidden xl:sticky xl:top-6 xl:gap-4 xl:self-start">
         {topics.length > 2 && <div role="group" aria-label="주제" className="-mx-3 flex gap-1 overflow-x-auto px-3 [scrollbar-width:none] sm:mx-0 sm:px-0 md:grid md:grid-cols-10 xl:flex xl:flex-col xl:gap-0.5">
           <FilterItem icon={LayoutGrid} label="전체" count={items.length} on={!now} onClick={() => setTopic(null)} />
           {topics.map((t) => <FilterItem key={t.id} icon={t.icon} label={t.label} count={count(items, (i) => i.topic === t.id)} on={now === t.id} onClick={() => setTopic(now === t.id ? null : t.id)} />)}
         </div>}
-        <div role="group" aria-label={extraLabel} className="-mx-3 flex gap-1 overflow-x-auto px-3 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0 xl:flex-col xl:flex-nowrap xl:gap-0.5">
+        <div role="group" aria-label={extraLabel} className="-mx-3 flex gap-1 overflow-x-auto px-3 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0 xl:flex-col xl:flex-nowrap xl:gap-0.5 xl:not-first:border-t xl:not-first:pt-4">
           {extras.map((e) => <FilterItem key={e.id} row icon={e.icon} label={e.label} count={e.count} on={e.on} onClick={e.toggle} />)}
         </div>
       </div>
@@ -333,7 +334,30 @@ const JOB_FILTERS = [
 const JOB_TABS = [{ id: "trend", label: "추이" }, { id: "posts", label: "공고" }, { id: "news", label: "기사" }] as const
 type JobTab = (typeof JOB_TABS)[number]["id"]
 
+/** 휴대폰: 그래프는 하나만 크게, 나머지는 이름과 최근 값만. 누르면 위 그래프가 바뀐다 */
+function ChartPicker({ charts }: { charts: JobsFile["series"] }) {
+  const [id, setId] = useState<string | null>(null)
+  const top = useRef<HTMLDivElement>(null)
+  const now = charts.find((s) => s.id === id) ?? charts[0]
+  return (
+    <div ref={top} className="scroll-mt-5">
+      <Chart key={now.id} series={now} />
+      <ul className="mt-3 divide-y">
+        {charts.filter((s) => s !== now).map((s) => (
+          <li key={s.id}>
+            <button type="button" onClick={() => { setId(s.id); top.current?.scrollIntoView({ block: "start" }) }} className="flex min-h-14 w-full items-center gap-4 py-3 text-left">
+              <span className="min-w-0 flex-1 text-[15px] leading-snug font-semibold text-balance">{s.label}</span>
+              <span className="shrink-0 text-lg font-extrabold tracking-tight">{format(s.points.at(-1)!.value)}<span className="ml-0.5 text-sm">{s.unit}</span></span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
 function Jobs({ q }: { q: string }) {
+  const phone = usePhone()
   const { data, failed, retry } = useFile<JobsFile>("jobs")
   const picked = useParam("t", TOPICS.map((t) => t.id))
   const [filter, setFilter] = useParam("f", ["kr", "global", ...JOB_FILTERS.map((f) => f.id)] as const)
@@ -356,8 +380,9 @@ function Jobs({ q }: { q: string }) {
         {...common} topics={false} items={inRegion(series).map((s) => ({ ...s, topic: "other" as const }))} extraLabel="지역" extras={regions(series)}
         render={(charts) => (
           <div className="flex flex-col gap-4">
+            {phone && <ChartPicker charts={charts} />}
             {data?.occupation && region !== "global" && !q && <Occupation of={data.occupation} />}
-            <div className="grid gap-4 md:grid-cols-2 2xl:grid-cols-3">{charts.map((s) => <Chart key={s.id} series={s} />)}</div>
+            {!phone && <div className="grid gap-4 md:grid-cols-2 2xl:grid-cols-3">{charts.map((s) => <Chart key={s.id} series={s} />)}</div>}
           </div>
         )}
       />

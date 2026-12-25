@@ -1,9 +1,10 @@
-import { BellRing, Check, ChevronDown, ChevronRight, ExternalLink, Share2, ShieldCheck, type LucideIcon } from "lucide-react"
+import { BellRing, Check, ChevronDown, ChevronRight, ExternalLink, ListTree, Share2, ShieldCheck, type LucideIcon } from "lucide-react"
 import { useState } from "react"
 import type { Case } from "@/types"
 import { affectedLabel, shortDay } from "@/lib/calendar"
 import { attack, category, STATUS } from "@/lib/meta"
 import { severityOf } from "@/lib/severity"
+import { usePhone } from "@/lib/usePhone"
 import { cn } from "@/lib/utils"
 import { SeverityBadge } from "./ui/badge"
 
@@ -14,58 +15,19 @@ export function IncidentItem({ incident: i, wide, open, onToggle, onIncident }: 
   open: boolean; onToggle: () => void; onIncident: (i: Case) => void
 }) {
   const level = severityOf(i.severity)
+  const phone = usePhone()
   const playbook = i.playbooks[0]
   // 같은 기관이 여러 번 나오면 이름만으로는 구별되지 않는다
   const similar = i.similar.filter((s, n, all) => all.findIndex((x) => x.org === s.org) === n)
-  return (
-    <article id={`i-${i.id}`}>
-      <h3>
-        <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full items-start gap-3 px-5 py-4 text-left -outline-offset-3 hover:bg-shade max-sm:rounded-lg max-sm:px-0">
-          <span className="min-w-0 flex-1">
-            <span className="flex items-start gap-2">
-              <SeverityBadge level={i.severity} />
-              <span className="min-w-0 flex-1 text-lg leading-[22px] font-extrabold tracking-tight">{i.org}</span>
-              {/* 휴대폰에서는 뺀다. 규모는 바로 아래 제목에 있다 */}
-              {i.affected && <span className={cn("shrink-0 text-lg leading-[22px] font-extrabold tracking-tight max-sm:hidden", wide && "lg:hidden")}>{affectedLabel(i.affected)}</span>}
-            </span>
-            <span className="mt-1.5 block text-[15px] leading-snug text-pretty">{i.title}</span>
-          </span>
-          {wide && (
-            <span className="hidden shrink-0 items-center text-[15px] leading-[22px] font-medium lg:flex">
-              {[category(i.category), attack(i.attack)].map((m) => <span key={m.label} className="flex w-32 items-center gap-2"><m.icon className="size-4 text-soft" aria-hidden />{m.label}</span>)}
-              <span className="w-28 text-right text-lg leading-[22px] font-extrabold tracking-tight">{i.affected && affectedLabel(i.affected)}</span>
-            </span>
-          )}
-          <ChevronDown className={cn("mt-px size-5 shrink-0 text-soft transition-transform", open && "rotate-180")} aria-hidden />
-        </button>
-      </h3>
-      {open && (
-        <div className="px-5 pb-5 max-sm:px-0 max-sm:pb-8">
-          <p className="leading-relaxed text-pretty">{i.summary}</p>
-          <div className="mt-4 flex flex-wrap items-center gap-1.5 max-sm:hidden">
-            {[category(i.category), attack(i.attack)].map((m) => <span key={m.label} className={CHIP}><m.icon className="size-4 text-soft" aria-hidden />{m.label}</span>)}
-            <span className={CHIP}>{STATUS[i.status]}</span>
-            {i.occurredAt && i.occurredAt !== i.date && <span className={CHIP}>{occurred(i)} 침해</span>}
-          </div>
-
-          {i.reasons.length > 0 && (
+  const reasons = i.reasons.length > 0 && (
             <Block title={`${level.label} 판단`}>
               <ul className="flex flex-wrap gap-x-4 gap-y-1.5">
                 {i.reasons.map((r) => <li key={r.label} title={r.text} className="flex items-center gap-2 font-semibold"><Check className="size-4 shrink-0 text-alert" aria-hidden />{r.label}</li>)}
               </ul>
             </Block>
-          )}
-
-          <Block title="출처">
-            <div className="flex flex-wrap gap-1.5">
-              {i.sources.map((s, n) => (
-                <a key={s.url} href={s.url} target="_blank" rel="noreferrer" title={s.title} aria-label={`${s.publisher}, ${s.title}`} className={cn(CHIP, "h-9 hover:brightness-95 dark:hover:brightness-125", n > 2 && "max-sm:hidden")}>
-                  {s.publisher}<ExternalLink className="size-3.5 text-soft" aria-hidden />
-                </a>
-              ))}
-            </div>
-          </Block>
-
+          )
+  const more = (
+    <>
           {similar.length > 0 && (
             <Block title="비슷한 사고">
               <div className="flex flex-wrap gap-1.5">
@@ -102,8 +64,57 @@ export function IncidentItem({ incident: i, wide, open, onToggle, onIncident }: 
                 </ul>
               </Fold>
             )}
-            <ShareButton incident={i} />
           </div>
+    </>
+  )
+  return (
+    <article id={`i-${i.id}`}>
+      <h3>
+        <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full items-start gap-3 px-5 py-4 text-left -outline-offset-3 hover:bg-shade max-sm:rounded-lg max-sm:px-0">
+          <span className="min-w-0 flex-1">
+            <span className="flex items-start gap-2">
+              <SeverityBadge level={i.severity} />
+              <span className="min-w-0 flex-1 text-lg leading-[22px] font-extrabold tracking-tight">{i.org}</span>
+              {/* 휴대폰에서는 뺀다. 규모는 바로 아래 제목에 있다 */}
+              {i.affected && <span className={cn("shrink-0 text-lg leading-[22px] font-extrabold tracking-tight max-sm:hidden", wide && "lg:hidden")}>{affectedLabel(i.affected)}</span>}
+            </span>
+            <span className="mt-1.5 block text-[15px] leading-snug text-pretty">{i.title}</span>
+          </span>
+          {wide && (
+            <span className="hidden shrink-0 items-center text-[15px] leading-[22px] font-medium lg:flex">
+              {[category(i.category), attack(i.attack)].map((m) => <span key={m.label} className="flex w-32 items-center gap-2"><m.icon className="size-4 text-soft" aria-hidden />{m.label}</span>)}
+              <span className="w-28 text-right text-lg leading-[22px] font-extrabold tracking-tight">{i.affected && affectedLabel(i.affected)}</span>
+            </span>
+          )}
+          <ChevronDown className={cn("mt-px size-5 shrink-0 text-soft transition-transform", open && "rotate-180")} aria-hidden />
+        </button>
+      </h3>
+      {open && (
+        <div className="px-5 pb-5 max-sm:px-0 max-sm:pb-8">
+          <p className="leading-relaxed text-pretty">{i.summary}</p>
+          <div className="mt-4 flex flex-wrap items-center gap-1.5 max-sm:hidden">
+            {[category(i.category), attack(i.attack)].map((m) => <span key={m.label} className={CHIP}><m.icon className="size-4 text-soft" aria-hidden />{m.label}</span>)}
+            <span className={CHIP}>{STATUS[i.status]}</span>
+            {i.occurredAt && i.occurredAt !== i.date && <span className={CHIP}>{occurred(i)} 침해</span>}
+          </div>
+
+          {!phone && reasons}
+          <Block title="출처">
+            <div className="flex flex-wrap gap-1.5">
+              {i.sources.map((s, n) => (
+                <a key={s.url} href={s.url} target="_blank" rel="noreferrer" title={s.title} aria-label={`${s.publisher}, ${s.title}`} className={cn(CHIP, "h-9 hover:brightness-95 dark:hover:brightness-125", n > 2 && "max-sm:hidden")}>
+                  {s.publisher}<ExternalLink className="size-3.5 text-soft" aria-hidden />
+                </a>
+              ))}
+            </div>
+          </Block>
+
+          {phone ? (
+            <div className="mt-5 flex flex-col gap-1.5">
+              <Fold icon={ListTree} title="자세히"><div className="-mt-5">{reasons}{more}</div></Fold>
+              <ShareButton incident={i} />
+            </div>
+          ) : <>{more}<div className="mt-1.5"><ShareButton incident={i} /></div></>}
         </div>
       )}
     </article>
@@ -123,10 +134,10 @@ function Block({ title, children }: { title: string; children: React.ReactNode }
 
 function Fold({ icon: Icon, title, count, className, children }: { className?: string; icon: LucideIcon; title: string; count?: number; children: React.ReactNode }) {
   return (
-    <details className={cn("group", className)}>
+    <details className={className}>
       <summary className={cn(BAR, "cursor-pointer list-none [&::-webkit-details-marker]:hidden")}>
         <Icon className="size-[18px] text-soft" aria-hidden />{title}{count && <span className="text-soft">{count}</span>}
-        <ChevronDown className="ml-auto size-5 text-soft transition-transform group-open:rotate-180" aria-hidden />
+        <ChevronDown className="ml-auto size-5 text-soft transition-transform [details[open]>summary>&]:rotate-180" aria-hidden />
       </summary>
       <div className="px-3 pt-3 pb-2">{children}</div>
     </details>
