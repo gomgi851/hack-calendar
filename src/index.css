@@ -1,5 +1,7 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+/* 노트북처럼 낮은 창: 달력 여섯 줄이 한 화면에 들어오게 줄인다 */
+@custom-variant short (@media (min-width: 64rem) and (max-height: 760px));
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {

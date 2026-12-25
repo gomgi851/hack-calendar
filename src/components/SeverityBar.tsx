@@ -8,7 +8,7 @@ const FILL: Record<Severity, string> = { major: "bg-red", caution: "bg-heat-3", 
 export function SeverityBar({ items, max, vertical, className }: { items: Case[]; max: number; vertical?: boolean; className?: string }) {
   const share = items.length / Math.max(max, 1)
   return (
-    <span aria-hidden className={cn("flex gap-px overflow-hidden", vertical ? "min-h-[3px] w-full flex-col-reverse rounded-t-[4px]" : "min-w-1.5 rounded-full", className)} style={vertical ? { height: `${share * 2.5}rem` } : { width: `${share * 100}%` }}>
+    <span aria-hidden className={cn("flex gap-px overflow-hidden", vertical ? "min-h-[3px] w-full flex-col-reverse rounded-t-[4px]" : "min-w-1.5 rounded-full", className)} style={vertical ? { height: `calc(${share} * var(--bar, 2.5rem))` } : { width: `${share * 100}%` }}>
       {SEVERITIES.map((s) => {
         const n = items.filter((i) => i.severity === s.id).length
         return n > 0 && <span key={s.id} className={cn("min-h-0 min-w-0 basis-0", FILL[s.id])} style={{ flexGrow: n }} />

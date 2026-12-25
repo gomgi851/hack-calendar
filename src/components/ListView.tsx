@@ -22,7 +22,7 @@ export function ListView({ incidents, openId, onOpen, onIncident, onReset }: {
           </h2>
           <div className="flex flex-col gap-2">
             {[...groupBy(inMonth, (i) => i.date)].map(([d, items]) => (
-              <div key={d} className="rounded-xl bg-paper lg:flex">
+              <div key={d} className="rounded-xl bg-paper [contain-intrinsic-size:auto_320px] [content-visibility:auto] lg:flex">
                 <p className="shrink-0 px-5 pt-4 text-[15px] font-bold text-soft lg:w-44">{dayLabel(d)}</p>
                 <div className="min-w-0 flex-1">
                   {items.map((i) => <IncidentItem key={i.id} incident={i} onIncident={onIncident} open={i.id === openId} onToggle={() => onOpen(i, i.id !== openId)} />)}

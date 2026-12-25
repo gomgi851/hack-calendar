@@ -16,9 +16,12 @@ export function MonthView({ month, date, today, byDay, onDate }: {
   const tabDay = date.startsWith(month) ? date : `${month}-01`
 
   useEffect(() => {
-    if (!moved.current) return
+    const cell = grid.current?.querySelector<HTMLElement>(`[data-day="${date}"]`)
+    if (moved.current) cell?.focus()
+    // 넓은 화면은 달력만 따로 굴러간다. 여섯째 줄 날짜가 가려지지 않게 한다
+    const box = cell?.closest("main")
+    if (cell && box) box.scrollTop += Math.max(0, cell.getBoundingClientRect().bottom - box.getBoundingClientRect().bottom)
     moved.current = false
-    grid.current?.querySelector<HTMLElement>(`[data-day="${date}"]`)?.focus()
   }, [date])
 
   const onKeyDown = (e: React.KeyboardEvent) => {
@@ -34,15 +37,16 @@ export function MonthView({ month, date, today, byDay, onDate }: {
 
   return (
     <div className="@container flex flex-col">
-      <div className="grid grid-cols-7 pb-2" aria-hidden>
+      <div className="z-10 grid grid-cols-7 bg-desk pb-2 lg:sticky lg:top-0" aria-hidden>
         {WEEKDAYS.map((w, i) => <span key={w} className={cn("px-2 text-sm font-semibold text-soft max-sm:text-center", i === 0 && "text-alert")}>{w}</span>)}
       </div>
       <div ref={grid} onKeyDown={onKeyDown}
-        className="grid auto-rows-[66px] grid-cols-7 gap-[3px] sm:gap-1.5 sm:auto-rows-[clamp(78px,min(11.2cqw,11dvh),108px)]">
+        className="grid auto-rows-[66px] grid-cols-7 gap-[3px] sm:gap-1.5 sm:auto-rows-[clamp(78px,min(11.2cqw,11dvh),108px)] short:sm:auto-rows-[71px]">
         {cells.map((c) => {
           if (!c.inMonth) return <span key={c.date} />
           const items = byDay.get(c.date) ?? []
           const n = items.length
+          const major = items.filter((i) => i.severity === "major").length
           const future = c.date > today
           const cell = (
             <button
@@ -53,7 +57,7 @@ export function MonthView({ month, date, today, byDay, onDate }: {
               disabled={future}
               aria-current={c.date === today ? "date" : undefined}
               aria-pressed={c.date === date}
-              aria-label={`${dayLabel(c.date)}, 사고 ${n}건`}
+              aria-label={`${dayLabel(c.date)}, 사고 ${n}건${major ? `, 중대 ${major}건` : ""}`}
               onClick={() => onDate(c.date)}
               className={cn(
                 "flex min-w-0 flex-col rounded-lg p-1.5 text-left transition-colors sm:px-2.5 sm:py-2",

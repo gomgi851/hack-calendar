@@ -234,8 +234,8 @@ function Papers({ q }: { q: string }) {
                   <span className="flex flex-wrap items-center gap-2 text-sm font-semibold lg:justify-end">
                     {p.venue && <span className="text-soft">{p.venue}</span>}
                     {!!p.citations && <span className="text-soft">인용 {compact(p.citations)}</span>}
-                    {SIGNALS.filter((s) => (s.id === "recent" || s.id === "award" || s.id === "discussed") && p.signals.includes(s.id)).map((s) => (
-                      <span key={s.id} className={cn("inline-flex h-7 items-center gap-1 rounded-md px-2 text-[13px] font-bold", s.id === "award" || s.id === "recent" ? "bg-heat-2" : "bg-shade")}>
+                    {SIGNALS.filter((s) => (s.id === "award" || s.id === "discussed") && p.signals.includes(s.id)).map((s) => (
+                      <span key={s.id} className={cn("inline-flex h-7 items-center gap-1 rounded-md px-2 text-[13px] font-bold", s.id === "award" ? "bg-heat-2" : "bg-shade")}>
                         <s.icon className="size-3.5" aria-hidden />{s.label}
                       </span>
                     ))}
