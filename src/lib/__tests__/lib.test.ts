@@ -47,6 +47,12 @@ describe("findIncident", () => {
   const n = (title: string) => ({ id: "", title, publisher: "", url: "", category: null, publishedAt: "2026-12-25T09:00:00+09:00" })
   const cases = [c("연세대", "2026-12-24"), c("웅진씽크빅", "2026-12-04"), c("웅진", "2026-12-24"), c("연세대", "2026-10-22"), c("CU", "2026-12-11"), c("KT", "2025-09-11")]
   it("같은 기관이면 가장 가까운 사고를 고른다", () => expect(findIncident(n("연세대, 또 해킹"), cases)?.date).toBe("2026-12-24"))
+  it("표기가 달라도 같은 기관으로 본다", () => {
+    const list = [{ ...cases[0], org: "포스텍", date: "2026-11-19" }, { ...cases[0], org: "아트박스 품", date: "2026-12-15" }]
+    const at = (title: string, day: string) => findIncident({ ...n(title), publishedAt: `${day}T09:00:00+09:00` }, list)?.org
+    expect(at("포항공대 해킹 피해 확대", "2026-11-20")).toBe("포스텍")
+    expect(at("아트박스 온라인몰 ‘품(POOM)’ 해킹", "2026-12-15")).toBe("아트박스 품")
+  })
   it("긴 기관명을 먼저 고른다", () => expect(findIncident(n("웅진씽크빅 유출"), cases)?.org).toBe("웅진씽크빅"))
   it("영문 이름은 낱말로만 찾고 오래된 사고는 잇지 않는다", () => {
     expect(findIncident(n("SECURITY 점검"), cases)).toBeUndefined()

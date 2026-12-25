@@ -1,15 +1,79 @@
 import { readFile, rename, writeFile } from "node:fs/promises"
 import { httpUrl, kst, merge, parseFeed, plain } from "./lib/news.mjs"
+import { orgNames } from "./lib/rules.mjs"
 
+// 각 매체가 공개한 RSS. 제목, 링크, 시각만 쓴다
 const feeds = [
+  // 보안 전문지
   ["보안뉴스", "https://www.boannews.com/rss/S1N2.xml"],
+  ["보안뉴스", "https://www.boannews.com/rss/allArticle.xml"],
   ["데일리시큐", "https://www.dailysecu.com/rss/allArticle.xml"],
+  ["데이터넷", "https://www.datanet.co.kr/rss/allArticle.xml"],
+  // 통신사
+  ["연합뉴스", "https://www.yna.co.kr/rss/news.xml"],
+  ["연합뉴스", "https://www.yna.co.kr/rss/industry.xml"],
+  ["연합뉴스", "https://www.yna.co.kr/rss/society.xml"],
+  ["연합뉴스", "https://www.yna.co.kr/rss/economy.xml"],
+  ["뉴시스", "https://www.newsis.com/RSS/sokbo.xml"],
+  ["뉴시스", "https://www.newsis.com/RSS/society.xml"],
+  ["뉴시스", "https://www.newsis.com/RSS/industry.xml"],
+  ["뉴시스", "https://www.newsis.com/RSS/bank.xml"],
+  ["뉴시스", "https://www.newsis.com/RSS/health.xml"],
+  // IT
+  ["전자신문", "https://rss.etnews.com/Section901.xml"],
+  ["전자신문", "https://rss.etnews.com/04046.xml"],
+  ["지디넷코리아", "https://zdnet.co.kr/feed/"],
+  ["바이라인네트워크", "https://byline.network/feed/"],
+  ["블로터", "https://www.bloter.net/rss/allArticle.xml"],
+  ["아이뉴스24", "https://www.inews24.com/rss/news_inews.xml"],
+  ["아이뉴스24", "https://www.inews24.com/rss/news_it.xml"],
+  ["디일렉", "https://www.thelec.kr/rss/allArticle.xml"],
+  ["디지털투데이", "https://www.digitaltoday.co.kr/rss/allArticle.xml"],
+  ["IT조선", "https://it.chosun.com/rss/allArticle.xml"],
+  ["아이티데일리", "http://www.itdaily.kr/rss/allArticle.xml"],
+  ["테크월드", "https://www.epnc.co.kr/rss/allArticle.xml"],
+  // 유출 공지를 자주 다루는 곳
+  ["내외경제TV", "https://www.nbntv.co.kr/rss/allArticle.xml"],
+  ["뉴스저널리즘", "https://www.ngetnews.com/rss/allArticle.xml"],
+  // 경제
+  ["매일경제", "https://www.mk.co.kr/rss/30000001/"],
+  ["매일경제", "https://www.mk.co.kr/rss/50300009/"],
+  ["한국경제", "https://www.hankyung.com/feed/all-news"],
+  ["한국경제", "https://www.hankyung.com/feed/it"],
+  ["한국경제", "https://www.hankyung.com/feed/society"],
+  ["머니투데이", "https://rss.mt.co.kr/mt_news.xml"],
+  ["파이낸셜뉴스", "https://www.fnnews.com/rss/r20/fn_realnews_all.xml"],
+  ["아시아경제", "https://www.asiae.co.kr/rss/all.htm"],
+  ["서울경제", "https://www.sedaily.com/rss/newsall"],
+  ["이데일리", "http://rss.edaily.co.kr/edaily_news.xml"],
+  // 종합, 방송
+  ["조선일보", "https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"],
+  ["동아일보", "https://rss.donga.com/total.xml"],
+  ["국민일보", "https://www.kmib.co.kr/rss/data/kmibRssAll.xml"],
+  ["세계일보", "https://www.segye.com/Articles/RSSList/segye_recent.xml"],
+  ["서울신문", "https://www.seoul.co.kr/xml/rss/rss_society.xml"],
+  ["SBS", "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER"],
+  ["JTBC", "https://news-ex.jtbc.co.kr/v1/get/rss/newsflesh"],
+  ["시사저널", "https://www.sisajournal.com/rss/allArticle.xml"],
+  // 업종지
+  ["한국대학신문", "https://news.unn.net/rss/allArticle.xml"],
+  ["교수신문", "https://www.kyosu.net/rss/allArticle.xml"],
+  ["청년의사", "https://www.docdocdoc.co.kr/rss/allArticle.xml"],
+  ["토큰포스트", "https://www.tokenpost.kr/rss"],
+  ["블록미디어", "https://www.blockmedia.co.kr/feed"],
 ]
 
-async function request(url, headers) {
+async function request(url, headers = { "User-Agent": "hack-calendar" }) {
   const response = await fetch(url, { headers, redirect: "error", signal: AbortSignal.timeout(12000) })
   if (!response.ok) throw Error("HTTP " + response.status)
   return response
+}
+
+/** 오래된 피드는 EUC-KR로 온다 */
+async function feedText(url) {
+  const bytes = await (await request(url)).arrayBuffer()
+  const text = new TextDecoder().decode(bytes)
+  return /^[^>]*encoding=["'](?:euc-kr|ks_c_5601)/i.test(text) ? new TextDecoder("euc-kr").decode(bytes) : text
 }
 
 // 검색 API 특약 2.2~2.4에 따라 Git, CI 로그, RSS 목록에 검색 결과를 저장하지 않는다.
@@ -37,8 +101,10 @@ export async function collect(file = new URL("../public/data/news.json", import.
     if (error.code === "ENOENT") return { items: [], updatedAt: null }
     throw error
   })
+  const incidents = await readFile(new URL("../public/data/incidents.json", import.meta.url), "utf8").then(JSON.parse)
+  const orgs = orgNames(incidents)
   const results = await Promise.allSettled([
-    ...feeds.map(async ([name, url]) => parseFeed(await (await request(url)).text(), name)),
+    ...feeds.map(async ([name, url]) => parseFeed(await feedText(url), name, orgs)),
     searchNaver(env),
   ])
   const incoming = []

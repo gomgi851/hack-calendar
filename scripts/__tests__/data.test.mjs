@@ -49,6 +49,14 @@ it("RSS를 평문으로 읽고 본문과 잘못된 링크를 거른다", () => {
   expect(() => parseFeed("<html>error</html>", "test")).toThrow()
 })
 
+it("여러 매체의 같은 사건은 묶고 다른 기관은 남긴다", () => {
+  const at = (id, title, hour) => ({ ...article, id, title, url: "https://example.org/" + id, publishedAt: `2026-02-28T${hour}:00:00+09:00` })
+  const same = [at("a", "중원대학교, 학사 DB 침해로 주민번호 유출", "10"), at("b", "[속보] 중원대학교 학사 DB 해킹…개인정보 유출", "12")]
+  expect(merge(same, now).map(v => v.id)).toEqual(["a"])
+  const other = [at("c", "펫닥도 더존비즈온 해킹 영향…개인정보 유출 가능성", "10"), at("d", "창비도 더존비즈온 해킹 영향…개인정보 유출 가능성", "12")]
+  expect(merge(other, now)).toHaveLength(2)
+})
+
 it("URL, 비슷한 제목, 기한, 미래를 확인하고 최신 기사만 남긴다", () => {
   const copy = { ...article, id: "other", url: "https://example.org/b", title: "쿠팡 해킹… 개인정보 유출" }
   const newer = { ...article, title: "다른 제목", publishedAt: "2026-03-01T00:00:00+09:00" }

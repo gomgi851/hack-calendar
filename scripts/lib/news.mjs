@@ -34,8 +34,8 @@ export function realDate(s) {
     Number.isFinite(Date.parse(s)) && new Date(s).toISOString().startsWith(s)
 }
 
-// 두 제공처의 RSS 2.0 필드만 읽는다. 외부 엔티티나 본문은 처리하지 않는다.
-export function parseFeed(xml, publisher) {
+// RSS 2.0 필드만 읽는다. 외부 엔티티나 본문은 처리하지 않는다.
+export function parseFeed(xml, publisher, orgs) {
   if (!/<rss\b/i.test(xml) || !/<\/rss>\s*$/i.test(xml)) throw Error("RSS 형식 오류")
   const rows = [...xml.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)]
   const items = []
@@ -49,7 +49,7 @@ export function parseFeed(xml, publisher) {
     const time = Date.parse(local ? raw.replace(" ", "T") + "+09:00" : raw)
     if (!title || title.length > 512 || !link || !Number.isFinite(time) || (local && !realDate(raw.slice(0, 10)))) continue
     valid++
-    if (!isRelevant(title)) continue
+    if (!isRelevant(title, orgs)) continue
     link.hash = ""
     const url = link.href
     const id = createHash("sha256").update(url).digest("hex").slice(0, 20)
@@ -75,18 +75,43 @@ function similar(a, b) {
     a.match(/\d+/g)?.join() === b.match(/\d+/g)?.join()
 }
 
+// 어느 사고 기사에나 나오는 말은 빼고 견준다. 남는 것은 주로 기관 이름이다
+const common = /더존비즈온|개인정보(?:보호위원회|위)?|고객정보|회원정보|주민등록번호|주민번호|계좌번호|전화번호|비밀번호|랜섬웨어|해킹|해커|유출|침해|사고|공격|조직|피해|여파|영향|가능성|정황|의혹|우려|주장|공지|안내|통지|확인|확산|확대|추가|조사|착수|사과|신고|발생|고객|회원|임직원|직원|거래처|홈페이지|서버|시스템|국내|단독|긴급|속보|포함|최대|외부|접근|공식|까지|으로|[만천억명건곳]|\d/g
+const bigrams = (key) => {
+  const text = key.replace(common, "")
+  return new Set(Array.from({ length: Math.max(0, text.length - 1) }, (_, i) => text.slice(i, i + 2)))
+}
+/** 제목 맨 앞 이름. "[단독] 티오더, 개인정보…" → "티오더" */
+const head = (title) => title.replace(/^(?:\s*\[[^\]]*\])+/, "").trim().split(/[\s,·…'"‘’“”]+/).find(Boolean)?.replace(/(?:에서|에게|으로|은|는|이|가|도|의|서)$/, "") ?? ""
+
+/** 여러 매체가 이틀 안에 쓴 같은 사건인가 */
+function sameIssue(a, b) {
+  if (Math.abs(a.time - b.time) > 2 * 86400000) return false
+  let shared = 0
+  for (const g of a.grams) if (b.grams.has(g)) shared++
+  const dice = (2 * shared) / (a.grams.size + b.grams.size || 1)
+  return dice >= (a.head.length >= 3 && a.head === b.head ? 0.2 : 0.5)
+}
+
+/** 같은 사건은 먼저 나온 기사 하나만 남긴다 */
 export function merge(items, now) {
-  const output = [], titles = [], urls = new Set()
-  for (const item of items.toSorted((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) ||
-    (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))) {
-    const age = now - Date.parse(item.publishedAt)
-    if (!(age >= 0 && age <= 400 * 86400000) || !httpUrl(item.url) || urls.has(item.url)) continue
-    const key = fingerprint(item.title)
-    if (titles.some(other => similar(key, other))) continue
-    titles.push(key)
-    urls.add(item.url)
-    output.push(item)
-    if (output.length === 5000) break
+  const output = [], seen = []
+  // 같은 주소는 제목이 고쳐진 최신본을 쓴다
+  const latest = new Map()
+  for (const item of items) {
+    const old = latest.get(item.url)
+    if (!old || Date.parse(old.publishedAt) < Date.parse(item.publishedAt)) latest.set(item.url, item)
   }
-  return output
+  for (const item of [...latest.values()].toSorted((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt) ||
+    (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))) {
+    const time = Date.parse(item.publishedAt)
+    const age = now - time
+    if (!(age >= 0 && age <= 400 * 86400000) || !httpUrl(item.url)) continue
+    const key = fingerprint(item.title)
+    const entry = { time, key, grams: bigrams(key), head: head(item.title) }
+    if (seen.some((other) => similar(key, other.key) || sameIssue(entry, other))) continue
+    seen.push(entry)
+    output.push(item)
+  }
+  return output.reverse().slice(0, 5000)
 }

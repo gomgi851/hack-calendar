@@ -1,7 +1,7 @@
 name: Collect news
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 */2 * * *' # 두 시간마다. 속보가 많은 피드는 몇 시간이면 밀려난다
   workflow_dispatch:
 
 permissions: {}

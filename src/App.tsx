@@ -53,7 +53,7 @@ function Incidents({ onPage }: { onPage: (p: Page) => void }) {
         const linked = news.map((n): NewsItem => ({ ...n, severity: assessments?.items[n.id]?.severity, incident: findIncident(n, cases) }))
         // 등록된 사고를 다룬 기사는 그 사고의 출처에도 보인다
         for (const { incident, title, publisher, url, publishedAt } of linked)
-          if (incident && !incident.sources.some((s) => s.url === url)) incident.sources = [...incident.sources, { title, publisher, url, publishedAt: publishedAt.slice(0, 10) }]
+          if (incident && incident.sources.length < 8 && !incident.sources.some((s) => s.url === url || s.publisher === publisher)) incident.sources = [...incident.sources, { title, publisher, url, publishedAt: publishedAt.slice(0, 10) }]
         setData({ incidents: cases, news: linked })
       },
       () => live && setFailed(true),

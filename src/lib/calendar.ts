@@ -49,12 +49,31 @@ export const newsDate = (n: NewsItem) =>
  * 기사 제목에 나온 기관으로 등록된 사고를 찾는다. 여러 기관이 겹치면 긴 이름(웅진씽크빅 > 웅진),
  * 같은 기관이면 기사와 가장 가까운 사고를 고른다. 후속 보도는 60일까지 본다.
  */
+const flats = new Map<string, string>()
+/** 뉴스 수백 건 × 사고 수백 건을 견주므로 한 번 만든 것은 다시 쓴다 */
+function flat(text: string) {
+  let value = flats.get(text)
+  if (value === undefined) flats.set(text, value = text.normalize("NFKC").toLowerCase().replace(/[^a-z0-9가-힣]/g, ""))
+  return value
+}
+/** 기사 제목과 기관 이름의 표기가 다른 곳 */
+const ALIAS: Record<string, string[]> = { 포스텍: ["포항공대"], 관세청: ["세관신고"], 한국전력: ["한전"], 본아이에프: ["본그룹"], 롯데온: ["롯데on"], KB국민은행: ["국민은행"], NHN두레이: ["두레이"], 라이브클래스: ["퓨쳐스콜레"] }
+
+function mentions(title: string, org: string) {
+  if (/^[a-z]+$/i.test(org)) return new RegExp(`(?<![a-z])${org}(?![a-z])`, "i").test(title)
+  const text = flat(title)
+  if (org.length > 1 && text.includes(flat(org))) return true
+  if (ALIAS[org]?.some((name) => text.includes(name))) return true
+  const words = org.split(/\s+/)
+  return words.length > 1 && words.every((w) => text.includes(flat(w)))
+}
+
 export function findIncident(n: NewsItem, cases: Case[]) {
   const day = newsDate(n)
   const from = shiftDay(day, -60)
   const until = shiftDay(day, 2)
   return cases
-    .filter((i) => i.date >= from && i.date <= until && (/^[a-z]+$/i.test(i.org) ? new RegExp(`(?<![a-z])${i.org}(?![a-z])`, "i").test(n.title) : n.title.includes(i.org)))
+    .filter((i) => i.date >= from && i.date <= until && mentions(n.title, i.org))
     .sort((a, b) => b.org.length - a.org.length || b.date.localeCompare(a.date))[0] as Case | undefined
 }
 
@@ -81,5 +100,5 @@ export function matches(i: Incident, q: string) {
 /** 건수가 많을수록 진한 칸. 0~4 단계, 경계값은 각 단계의 시작 건수 */
 const HEAT = ["bg-paper", "bg-heat-1", "bg-heat-2", "bg-heat-3", "bg-heat-4 text-white"]
 export const heat = (n: number, steps: number[]) => HEAT[steps.filter((s) => n >= s).length]
-export const DAY_STEPS = [1, 3, 5, 7]
-export const MONTH_STEPS = [1, 5, 20, 50]
+export const DAY_STEPS = [1, 4, 8, 14]
+export const MONTH_STEPS = [1, 15, 50, 120]
