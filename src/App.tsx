@@ -138,23 +138,24 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
   /** 달을 옮기면 그 달의 가장 최근 사고 날짜를 연다 */
   const goMonth = (month: string) => {
     if (month < firstMonth || month > thisMonth) return
-    set({ month, date: byMonth.get(month)?.[0].date ?? (month === thisMonth ? today : `${month}-01`), id: null, view: "month", q: "" })
+    set({ month, date: byMonth.get(month)?.[0].date ?? (month === thisMonth ? today : `${month}-01`), id: null })
   }
   const goIncident = (i: Case) => {
     const visible = shown.some((x) => x.id === i.id)
     set({ id: i.id, date: i.date, month: i.date.slice(0, 7), view: "month", q: "", ...(visible ? {} : { cats: [], attacks: [], levels: [] }) })
   }
-  const goToday = () => set({ date: today, month: thisMonth, id: null, q: "", view: "month" })
+  const goToday = () => set({ date: today, month: thisMonth, id: null })
+  const goHome = () => set({ date: today, month: thisMonth, id: null, q: "", view: "month" })
 
   return (
     <div className={cn(FRAME, "lg:h-dvh lg:min-h-[640px]")}>
-      <TopBar page="incidents" onPage={onPage} q={s.q} onSearch={(v) => set({ q: v })} onHome={goToday}>
+      <TopBar page="incidents" onPage={onPage} q={s.q} onSearch={(v) => set({ q: v })} onHome={goHome}>
         <CalendarTools view={view} onView={(v) => set({ view: v, q: "" })} />
       </TopBar>
       {/* 좁을 때: 달, 필터, 달력, 그날 사고 순서. xl 부터 필터가 왼쪽 줄로 간다 */}
       <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] content-start gap-4 lg:content-stretch lg:gap-x-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:grid-rows-[auto_auto_minmax(0,1fr)] xl:grid-cols-[164px_minmax(0,960px)_minmax(340px,1fr)] xl:grid-rows-[auto_minmax(0,1fr)] xl:gap-x-6 xl:gap-y-5 2xl:gap-x-12">
-        {view === "month" && (
-          <div className="xl:col-start-2 xl:row-start-1">
+        {!q && (
+          <div className={cn("xl:col-start-2 xl:row-start-1", view === "list" && "max-w-6xl lg:col-span-2")}>
             <MonthNav month={s.month} first={firstMonth} last={thisMonth} byMonth={byMonth} onStep={(n) => goMonth(shiftMonth(s.month, n))} onMonth={goMonth} onToday={goToday} />
           </div>
         )}
@@ -185,9 +186,10 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
             </aside>
           </>
         ) : (
-          <main className="min-h-0 lg:col-span-2 lg:row-span-2 lg:overflow-y-auto xl:col-start-2">
+          <main key={q ? "q" : s.month} className={cn("min-h-0 lg:col-span-2 lg:overflow-y-auto xl:col-start-2", q ? "lg:row-span-2" : "xl:row-start-2")}>
             <ListView
-              incidents={shown}
+              incidents={q ? shown : (byMonth.get(s.month) ?? [])}
+              months={!!q}
               openId={s.id}
               onOpen={(i, open) => set({ id: open ? i.id : null, date: i.date, month: i.date.slice(0, 7) })}
               onIncident={goIncident}

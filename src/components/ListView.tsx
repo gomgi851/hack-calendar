@@ -3,8 +3,11 @@ import { dayLabel, groupBy } from "@/lib/calendar"
 import { IncidentItem } from "./IncidentItem"
 import { Button } from "./ui/button"
 
-export function ListView({ incidents, openId, onOpen, onIncident, onReset }: {
-  incidents: Case[]; openId: string | null; onOpen: (i: Case, open: boolean) => void; onIncident: (i: Case) => void; onReset: () => void
+export function ListView({ incidents, months, openId, onOpen, onIncident, onReset }: {
+  incidents: Case[]
+  /** 여러 달이 섞인 검색 결과면 달 제목을 붙인다 */
+  months: boolean
+  openId: string | null; onOpen: (i: Case, open: boolean) => void; onIncident: (i: Case) => void; onReset: () => void
 }) {
   if (!incidents.length)
     return (
@@ -14,18 +17,18 @@ export function ListView({ incidents, openId, onOpen, onIncident, onReset }: {
       </div>
     )
   return (
-    <div className="flex max-w-5xl flex-col gap-8">
+    <div className="flex max-w-6xl flex-col gap-8">
       {[...groupBy(incidents, (i) => i.date.slice(0, 7))].map(([m, inMonth]) => (
         <section key={m}>
-          <h2 className="mb-2 text-2xl font-black tracking-tight">
+          {months && <h2 className="mb-2 text-2xl font-black tracking-tight">
             <span className="mr-1.5 text-base font-bold text-soft">{m.slice(0, 4)}</span>{Number(m.slice(5))}월<span className="ml-2 text-alert">{inMonth.length}건</span>
-          </h2>
+          </h2>}
           <div className="flex flex-col gap-2">
             {[...groupBy(inMonth, (i) => i.date)].map(([d, items]) => (
               <div key={d} className="rounded-xl bg-paper [contain-intrinsic-size:auto_320px] [content-visibility:auto] lg:flex">
-                <p className="shrink-0 px-5 pt-4 text-[15px] font-bold text-soft lg:w-44">{dayLabel(d)}</p>
+                <p className="shrink-0 self-start px-5 pt-4 text-[15px] font-bold lg:sticky lg:top-0 lg:w-44">{dayLabel(d)}{items.length > 1 && <span className="ml-2 text-alert lg:ml-0 lg:block">{items.length}건</span>}</p>
                 <div className="min-w-0 flex-1">
-                  {items.map((i) => <IncidentItem key={i.id} incident={i} onIncident={onIncident} open={i.id === openId} onToggle={() => onOpen(i, i.id !== openId)} />)}
+                  {items.map((i) => <IncidentItem key={i.id} wide incident={i} onIncident={onIncident} open={i.id === openId} onToggle={() => onOpen(i, i.id !== openId)} />)}
                 </div>
               </div>
             ))}

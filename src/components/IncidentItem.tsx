@@ -6,8 +6,11 @@ import { attack, category, STATUS } from "@/lib/meta"
 import { severityOf, TAG } from "@/lib/severity"
 import { cn } from "@/lib/utils"
 
-export function IncidentItem({ incident: i, open, onToggle, onIncident }: {
-  incident: Case; open: boolean; onToggle: () => void; onIncident: (i: Case) => void
+export function IncidentItem({ incident: i, wide, open, onToggle, onIncident }: {
+  incident: Case
+  /** 넓은 화면에서 분야와 공격 유형을 열로 보인다 */
+  wide?: boolean
+  open: boolean; onToggle: () => void; onIncident: (i: Case) => void
 }) {
   const level = severityOf(i.severity)
   const playbook = i.playbooks[0]
@@ -19,10 +22,16 @@ export function IncidentItem({ incident: i, open, onToggle, onIncident }: {
           <span className="min-w-0 flex-1">
             <span className="flex items-baseline justify-between gap-2">
               <span className="text-lg leading-tight font-extrabold tracking-tight">{i.org}</span>
-              {i.affected && <span className="shrink-0 text-lg leading-tight font-extrabold tracking-tight">{affectedLabel(i.affected)}</span>}
+              {i.affected && <span className={cn("shrink-0 text-lg leading-tight font-extrabold tracking-tight", wide && "lg:hidden")}>{affectedLabel(i.affected)}</span>}
             </span>
             <span className="mt-0.5 block text-[15px] leading-snug">{i.title}</span>
           </span>
+          {wide && (
+            <span className="mt-0.5 hidden shrink-0 items-center text-[15px] font-medium lg:flex">
+              {[category(i.category), attack(i.attack)].map((m) => <span key={m.label} className="flex w-32 items-center gap-2"><m.icon className="size-4 text-soft" aria-hidden />{m.label}</span>)}
+              <span className="w-28 text-right text-lg leading-tight font-extrabold tracking-tight">{i.affected && affectedLabel(i.affected)}</span>
+            </span>
+          )}
           <ChevronDown className={cn("mt-1 size-5 shrink-0 text-soft transition-transform", open && "rotate-180")} aria-hidden />
         </button>
       </h3>
