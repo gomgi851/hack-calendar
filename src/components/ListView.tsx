@@ -25,9 +25,9 @@ export function ListView({ incidents, months, openId, onOpen, onIncident, onRese
           </h2>}
           <div className="flex flex-col gap-2">
             {[...groupBy(inMonth, (i) => i.date)].map(([d, items]) => (
-              <div key={d} className="rounded-xl bg-paper [contain-intrinsic-size:auto_320px] [content-visibility:auto] lg:flex">
-                <p className="shrink-0 self-start px-5 pt-4 text-[15px] font-bold lg:sticky lg:top-0 lg:w-44">{dayLabel(d)}{items.length > 1 && <span className="ml-2 text-alert lg:ml-0 lg:block">{items.length}건</span>}</p>
-                <div className="min-w-0 flex-1">
+              <div key={d} className="rounded-xl bg-paper max-sm:bg-transparent [contain-intrinsic-size:auto_320px] [content-visibility:auto] lg:flex">
+                <p className="shrink-0 self-start px-5 pt-4 text-[15px] font-bold max-sm:px-0 max-sm:text-soft lg:sticky lg:top-0 lg:w-44">{dayLabel(d)}{items.length > 1 && <span className="ml-2 text-alert lg:ml-0 lg:block">{items.length}건</span>}</p>
+                <div className="min-w-0 flex-1 divide-y">
                   {items.map((i) => <IncidentItem key={i.id} wide incident={i} onIncident={onIncident} open={i.id === openId} onToggle={() => onOpen(i, i.id !== openId)} />)}
                 </div>
               </div>

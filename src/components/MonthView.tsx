@@ -44,7 +44,7 @@ export function MonthView({ month, date, today, byDay, onDate }: {
         {WEEKDAYS.map((w, i) => <span key={w} className={cn("px-2 text-sm font-semibold text-soft max-sm:text-center", i === 0 && "text-alert")}>{w}</span>)}
       </div>
       <div ref={grid} onKeyDown={onKeyDown}
-        className="grid auto-rows-[66px] grid-cols-7 gap-[3px] sm:gap-1.5 sm:auto-rows-[clamp(80px,min(12cqw,11.6dvh),112px)] short:sm:auto-rows-[75px]">
+        className="grid auto-rows-[54px] grid-cols-7 gap-1.5 sm:auto-rows-[clamp(80px,min(12cqw,11.6dvh),112px)] short:sm:auto-rows-[75px]">
         {cells.map((c) => {
           if (!c.inMonth) return <span key={c.date} />
           const items = byDay.get(c.date) ?? []
@@ -63,15 +63,15 @@ export function MonthView({ month, date, today, byDay, onDate }: {
               aria-label={`${dayLabel(c.date)}, 사고 ${n}건${major.length ? `, 중대 ${major.length}건` : ""}`}
               onClick={() => onDate(c.date)}
               className={cn(
-                "relative flex min-w-0 flex-col rounded-lg p-1.5 text-left max-[430px]:p-1 transition-[filter] sm:px-2.5 sm:py-2 short:sm:py-1.5",
-                n ? cn(tint(n), "hover:brightness-[.97] dark:hover:brightness-125") : "bg-paper/45 text-soft",
+                "flex min-w-0 flex-col rounded-lg text-left transition-[filter] max-sm:items-center max-sm:justify-center sm:px-2.5 sm:py-2 short:sm:py-1.5",
+                n ? cn(tint(n), "hover:brightness-[.97] dark:hover:brightness-125") : "text-soft sm:bg-paper/45",
                 c.date === date && "outline-[3px] -outline-offset-[3px] outline-ink outline-solid",
               )}
             >
-              <span className="flex w-full items-start justify-between gap-1 max-sm:flex-col">
-                <span className={cn("text-[13px] leading-5 font-semibold sm:text-sm", c.date === today && "rounded bg-ink px-1 text-paper sm:px-1.5")}>{c.day}</span>
+              <span className="flex w-full items-start justify-between gap-1 max-sm:flex-col max-sm:items-center max-sm:gap-0.5">
+                <span className={cn("text-[13px] leading-4 font-medium sm:text-sm sm:leading-5 sm:font-semibold", c.date === today && "rounded bg-ink px-1 text-paper sm:px-1.5")}>{c.day}</span>
                 {n > 0 && (
-                  <span className="text-[22px] leading-none font-black tracking-tight whitespace-nowrap max-sm:self-end sm:text-[clamp(24px,3.2cqw,31px)]">{n}<span className="ml-px text-xs font-bold max-[430px]:hidden">건</span></span>
+                  <span className="text-[19px] leading-none font-extrabold tracking-tight whitespace-nowrap sm:font-black sm:text-[clamp(24px,3.2cqw,31px)]">{n}<span className="ml-px text-xs font-bold max-sm:hidden">건</span></span>
                 )}
               </span>
               {n > 0 && (
@@ -81,8 +81,8 @@ export function MonthView({ month, date, today, byDay, onDate }: {
                 </span>
               )}
               {major.length > 0 && (
-                <span aria-hidden className="flex shrink-0 items-center gap-0.5 text-xs leading-none font-bold text-alert-ink max-sm:absolute max-sm:top-2 max-sm:right-1 sm:mt-0.5 sm:gap-1 sm:text-[13px]">
-                  <OctagonAlert className="size-3 sm:size-3.5" /><span className="max-sm:hidden">중대</span><span className="max-[430px]:hidden">{major.length}</span>
+                <span aria-hidden className="mt-0.5 flex shrink-0 items-center gap-1 text-[13px] leading-none font-bold text-alert-ink max-sm:hidden">
+                  <OctagonAlert className="size-3.5" />중대 {major.length}
                 </span>
               )}
             </button>

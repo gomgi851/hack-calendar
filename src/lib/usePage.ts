@@ -10,6 +10,8 @@ export const PAGES: { id: Page; label: string; icon: LucideIcon }[] = [
   { id: "opinions", label: "의견", icon: MessageSquareQuote },
   { id: "jobs", label: "채용", icon: BriefcaseBusiness },
 ]
+/** 휴대폰에서 '동향' 탭 하나로 묶는 메뉴 */
+export const TREND_PAGES: Page[] = ["projects", "papers", "opinions"]
 const read = (): Page => PAGES.find((p) => p.id === new URLSearchParams(location.search).get("p"))?.id ?? "incidents"
 
 /** 메뉴를 옮길 때 보던 주소를 기억해 두었다가 돌아오면 그대로 연다 */

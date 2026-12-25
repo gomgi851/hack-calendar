@@ -46,8 +46,8 @@ export function Chart({ series: s }: { series: JobsFile["series"][number] }) {
   return (
     <figure className="flex min-w-0 flex-col rounded-xl bg-paper p-5">
       <figcaption className="flex items-start justify-between gap-3">
-        <h3 className="font-extrabold">{s.label}</h3>
-        <a href={s.source.url} target="_blank" rel="noreferrer" title={s.source.title} className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-soft hover:text-ink">{s.source.publisher}<ExternalLink className="size-3.5" aria-hidden /></a>
+        <h3 className="font-extrabold text-balance">{s.label}</h3>
+        <a href={s.source.url} target="_blank" rel="noreferrer" title={s.source.title} aria-label={`${s.source.publisher}, ${s.source.title}`} className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-soft hover:text-ink max-sm:-m-3 max-sm:p-3"><span className="max-sm:hidden">{s.source.publisher}</span><ExternalLink className="size-3.5 max-sm:size-[18px]" aria-hidden /></a>
       </figcaption>
       <p aria-live="polite" className="mt-2 flex flex-wrap items-baseline gap-x-2.5">
         <span className="text-3xl font-black tracking-tight">{format(point.value)}<span className="ml-0.5 text-base font-bold">{s.unit}</span></span>

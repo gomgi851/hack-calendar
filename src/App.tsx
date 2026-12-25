@@ -1,23 +1,27 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react"
 import { DayPanel } from "@/components/DayPanel"
-import { Filters } from "@/components/Filters"
+import { Filters, toggle } from "@/components/Filters"
 import { ListView } from "@/components/ListView"
 import { MonthNav } from "@/components/MonthNav"
 import { MonthView } from "@/components/MonthView"
-import { CalendarTools, TopBar } from "@/components/TopBar"
+import { CalendarTools, Subscribe, ThemeButton, TopBar } from "@/components/TopBar"
+import { FilterSheet } from "@/components/FilterSheet"
 import { Button } from "@/components/ui/button"
+import { Segments } from "@/components/ui/segments"
 import { findIncident, groupBy, matches, newsDate, shiftMonth, todayKST } from "@/lib/calendar"
 import { load } from "@/lib/data"
-import { toCases } from "@/lib/severity"
+import { ATTACKS, CATEGORIES } from "@/lib/meta"
+import { SEVERITIES, TAG, toCases } from "@/lib/severity"
 import { useAppState } from "@/lib/useAppState"
-import { usePage, type Page } from "@/lib/usePage"
+import { PAGES, TREND_PAGES, usePage, type Page } from "@/lib/usePage"
+import { usePhone } from "@/lib/usePhone"
 import { cn } from "@/lib/utils"
 import type { AssessmentFile, Case, Incident, NewsFile, NewsItem } from "@/types"
 
 const Trends = lazy(() => import("@/pages/Trends"))
 
 /** 화면 틀: 여백과 폭. 좁은 화면은 아래 탭 자리를 비운다 */
-const FRAME = "mx-auto flex min-h-dvh max-w-[1760px] flex-col gap-4 p-3 max-sm:pb-20 sm:p-5 xl:gap-6 xl:p-6 2xl:px-10"
+const FRAME = "mx-auto flex min-h-dvh max-w-[1760px] flex-col gap-4 p-5 max-sm:gap-6 max-sm:pt-3 max-sm:pb-28 xl:gap-6 xl:p-6 2xl:px-10"
 
 export default function App() {
   const [page, go] = usePage()
@@ -27,12 +31,20 @@ export default function App() {
 
 function TrendFrame({ page, onPage }: { page: Exclude<Page, "incidents">; onPage: (p: Page) => void }) {
   const [q, setQ] = useState("")
+  const [filter, setFilter] = useState<HTMLElement | null>(null)
   return (
     <div className={FRAME}>
-      <TopBar page={page} onPage={onPage} q={q} onSearch={setQ} onHome={() => onPage("incidents")} />
-      <Suspense><Trends page={page} q={q} /></Suspense>
+      <TopBar page={page} onPage={onPage} q={q} onSearch={setQ} onHome={() => onPage("incidents")} filter={<span ref={setFilter} className="contents" />} />
+      <PhoneTrendTabs page={page} onPage={onPage} />
+      <Suspense><Trends page={page} q={q} filterSlot={filter} /></Suspense>
     </div>
   )
+}
+
+/** 휴대폰의 '동향' 탭 안에서 프로젝트·논문·의견을 오간다 */
+function PhoneTrendTabs({ page, onPage }: { page: Page; onPage: (p: Page) => void }) {
+  if (!TREND_PAGES.includes(page)) return null
+  return <Segments label="동향" value={page} onChange={onPage} className="sm:hidden" items={PAGES.filter((p) => TREND_PAGES.includes(p.id))} />
 }
 
 function Incidents({ onPage }: { onPage: (p: Page) => void }) {
@@ -80,8 +92,8 @@ function Loading({ onPage }: { onPage: (p: Page) => void }) {
         <div className="hidden flex-col gap-1.5 xl:flex">{Array.from({ length: 8 }, (_, i) => <span key={i} className="h-9 rounded-lg bg-paper" />)}</div>
         <div className="flex flex-col gap-4">
           <span className="h-11 w-52 rounded-lg bg-paper" />
-          <span className="h-24 rounded-lg bg-paper/60" />
-          <div className="grid auto-rows-[66px] grid-cols-7 gap-[3px] sm:auto-rows-[94px] sm:gap-1.5">{Array.from({ length: 35 }, (_, i) => <span key={i} className="rounded-lg bg-paper" />)}</div>
+          <span className="h-24 rounded-lg bg-paper/60 max-sm:hidden" />
+          <div className="grid auto-rows-[54px] grid-cols-7 gap-1.5 sm:auto-rows-[94px]">{Array.from({ length: 35 }, (_, i) => <span key={i} className="rounded-lg bg-paper" />)}</div>
         </div>
         <span className="hidden h-[480px] rounded-xl bg-paper lg:block" />
       </div>
@@ -93,6 +105,7 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
   const today = useMemo(todayKST, [])
   const thisMonth = today.slice(0, 7)
   const [s, set] = useAppState(incidents, today)
+  const phone = usePhone()
   const panel = useRef<HTMLElement>(null)
 
   const q = s.q.trim()
@@ -119,7 +132,8 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
   const newsByDay = useMemo(() => groupBy(news, newsDate), [news])
   const firstMonth = incidents.at(-1)?.date.slice(0, 7) ?? thisMonth
 
-  const view = q ? "list" : s.view
+  // 휴대폰은 달력 아래에 그날 사고가 바로 이어지므로 목록 보기를 따로 두지 않는다
+  const view = q ? "list" : phone ? "month" : s.view
   const allDayNews = newsByDay.get(s.date) ?? []
   // 다른 날 등록된 사고의 후속 보도. 그날 사고의 기사는 사고 안의 출처로 충분하다
   const followed = shown.filter((i) => i.date !== s.date && allDayNews.some((n) => n.incident === i))
@@ -149,17 +163,24 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
 
   return (
     <div className={cn(FRAME, "lg:h-dvh lg:min-h-[640px]")}>
-      <TopBar page="incidents" onPage={onPage} q={s.q} onSearch={(v) => set({ q: v })} onHome={goHome}>
+      <TopBar page="incidents" onPage={onPage} q={s.q} onSearch={(v) => set({ q: v })} onHome={goHome} filter={
+        <FilterSheet total={shown.length} onReset={() => set({ cats: [], attacks: [], levels: [] })} groups={[
+          { label: "심각도", items: SEVERITIES.map((l) => ({ ...l, tag: TAG[l.id], count: levelCount.get(l.id) ?? 0, on: s.levels.includes(l.id), toggle: () => set({ levels: toggle(s.levels, l.id) }) })) },
+          { label: "분야", items: CATEGORIES.map((c) => ({ ...c, count: catCount.get(c.id) ?? 0, on: s.cats.includes(c.id), toggle: () => set({ cats: toggle(s.cats, c.id) }) })) },
+          // 넓은 화면에서 만든 주소로 들어와 이미 켜져 있을 때만 끌 수 있게 보인다
+          ...(s.attacks.length ? [{ label: "공격 유형", items: ATTACKS.filter((x) => s.attacks.includes(x.id)).map((x) => ({ ...x, count: attackCount.get(x.id) ?? 0, on: true, toggle: () => set({ attacks: toggle(s.attacks, x.id) }) })) }] : []),
+        ]} />
+      }>
         <CalendarTools view={view} onView={(v) => set({ view: v, q: "" })} />
       </TopBar>
       {/* 좁을 때: 달, 필터, 달력, 그날 사고 순서. xl 부터 필터가 왼쪽 줄로 간다 */}
-      <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] content-start gap-4 lg:content-stretch lg:gap-x-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:grid-rows-[auto_auto_minmax(0,1fr)] xl:grid-cols-[164px_minmax(0,960px)_minmax(340px,1fr)] xl:grid-rows-[auto_minmax(0,1fr)] xl:gap-x-6 xl:gap-y-5 2xl:gap-x-12">
+      <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] content-start gap-4 max-sm:gap-5 lg:content-stretch lg:gap-x-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:grid-rows-[auto_auto_minmax(0,1fr)] xl:grid-cols-[164px_minmax(0,960px)_minmax(340px,1fr)] xl:grid-rows-[auto_minmax(0,1fr)] xl:gap-x-6 xl:gap-y-5 2xl:gap-x-12">
         {!q && (
           <div className={cn("xl:col-start-2 xl:row-start-1", view === "list" && "max-w-6xl lg:col-span-2")}>
             <MonthNav month={s.month} first={firstMonth} last={thisMonth} byMonth={byMonth} onStep={(n) => goMonth(shiftMonth(s.month, n))} onMonth={goMonth} onToday={goToday} />
           </div>
         )}
-        <div className={cn("min-h-0 xl:col-span-1 xl:col-start-1 xl:row-span-2 xl:row-start-1", view === "list" && "lg:col-span-2")}>
+        <div className={cn("min-h-0 max-sm:hidden xl:col-span-1 xl:col-start-1 xl:row-span-2 xl:row-start-1", view === "list" && "lg:col-span-2")}>
           <Filters
             cats={s.cats} attacks={s.attacks} levels={s.levels} catCount={catCount} attackCount={attackCount} levelCount={levelCount} total={total}
             onCats={(cats) => set({ cats })} onAttacks={(attacks) => set({ attacks })} onLevels={(levels) => set({ levels })}
@@ -170,7 +191,7 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
             <main className="flex min-h-0 flex-col lg:overflow-y-auto xl:col-start-2 xl:row-start-2">
               <MonthView month={s.month} date={s.date} today={today} byDay={byDay} onDate={pickDate} />
             </main>
-            <aside ref={panel} aria-label="선택한 날" className="min-h-0 overflow-hidden rounded-xl bg-paper lg:flex lg:max-h-full lg:min-h-[480px] lg:flex-col lg:self-start lg:col-start-2 lg:row-span-3 lg:row-start-1 xl:col-start-3 xl:row-span-2">
+            <aside ref={panel} aria-label="선택한 날" className="min-h-0 overflow-hidden rounded-xl bg-paper max-sm:mt-2 max-sm:overflow-visible max-sm:bg-transparent lg:flex lg:max-h-full lg:min-h-[480px] lg:flex-col lg:self-start lg:col-start-2 lg:row-span-3 lg:row-start-1 xl:col-start-3 xl:row-span-2">
               <DayPanel
                 date={s.date}
                 incidents={byDay.get(s.date) ?? []}
@@ -198,6 +219,7 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
           </main>
         )}
       </div>
+      <footer className="flex flex-wrap gap-2 pt-4 sm:hidden"><Subscribe label /><ThemeButton text /></footer>
     </div>
   )
 }

@@ -3,8 +3,9 @@ import { useState } from "react"
 import type { Case } from "@/types"
 import { affectedLabel, shortDay } from "@/lib/calendar"
 import { attack, category, STATUS } from "@/lib/meta"
-import { severityOf, TAG } from "@/lib/severity"
+import { severityOf } from "@/lib/severity"
 import { cn } from "@/lib/utils"
+import { SeverityBadge } from "./ui/badge"
 
 export function IncidentItem({ incident: i, wide, open, onToggle, onIncident }: {
   incident: Case
@@ -14,31 +15,34 @@ export function IncidentItem({ incident: i, wide, open, onToggle, onIncident }: 
 }) {
   const level = severityOf(i.severity)
   const playbook = i.playbooks[0]
+  // 같은 기관이 여러 번 나오면 이름만으로는 구별되지 않는다
+  const similar = i.similar.filter((s, n, all) => all.findIndex((x) => x.org === s.org) === n)
   return (
-    <article id={`i-${i.id}`} className="border-b last:border-b-0">
+    <article id={`i-${i.id}`}>
       <h3>
-        <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full items-start gap-3 px-5 py-4 text-left -outline-offset-3 hover:bg-shade">
-          <span className={cn("mt-0.5 flex w-10 shrink-0 flex-col items-center gap-0.5 rounded-md py-1 text-xs font-bold", TAG[level.id])}><level.icon className="size-[18px]" aria-hidden />{level.label}</span>
+        <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full items-start gap-3 px-5 py-4 text-left -outline-offset-3 hover:bg-shade max-sm:rounded-lg max-sm:px-0">
           <span className="min-w-0 flex-1">
-            <span className="flex items-baseline justify-between gap-2">
-              <span className="text-lg leading-tight font-extrabold tracking-tight">{i.org}</span>
-              {i.affected && <span className={cn("shrink-0 text-lg leading-tight font-extrabold tracking-tight", wide && "lg:hidden")}>{affectedLabel(i.affected)}</span>}
+            <span className="flex items-start gap-2">
+              <SeverityBadge level={i.severity} />
+              <span className="min-w-0 flex-1 text-lg leading-[22px] font-extrabold tracking-tight">{i.org}</span>
+              {/* 휴대폰에서는 뺀다. 규모는 바로 아래 제목에 있다 */}
+              {i.affected && <span className={cn("shrink-0 text-lg leading-[22px] font-extrabold tracking-tight max-sm:hidden", wide && "lg:hidden")}>{affectedLabel(i.affected)}</span>}
             </span>
-            <span className="mt-0.5 block text-[15px] leading-snug">{i.title}</span>
+            <span className="mt-1.5 block text-[15px] leading-snug text-pretty">{i.title}</span>
           </span>
           {wide && (
-            <span className="mt-0.5 hidden shrink-0 items-center text-[15px] font-medium lg:flex">
+            <span className="hidden shrink-0 items-center text-[15px] leading-[22px] font-medium lg:flex">
               {[category(i.category), attack(i.attack)].map((m) => <span key={m.label} className="flex w-32 items-center gap-2"><m.icon className="size-4 text-soft" aria-hidden />{m.label}</span>)}
-              <span className="w-28 text-right text-lg leading-tight font-extrabold tracking-tight">{i.affected && affectedLabel(i.affected)}</span>
+              <span className="w-28 text-right text-lg leading-[22px] font-extrabold tracking-tight">{i.affected && affectedLabel(i.affected)}</span>
             </span>
           )}
-          <ChevronDown className={cn("mt-1 size-5 shrink-0 text-soft transition-transform", open && "rotate-180")} aria-hidden />
+          <ChevronDown className={cn("mt-px size-5 shrink-0 text-soft transition-transform", open && "rotate-180")} aria-hidden />
         </button>
       </h3>
       {open && (
-        <div className="px-5 pb-5">
-          <p className="leading-relaxed">{i.summary}</p>
-          <div className="mt-4 flex flex-wrap items-center gap-1.5">
+        <div className="px-5 pb-5 max-sm:px-0 max-sm:pb-8">
+          <p className="leading-relaxed text-pretty">{i.summary}</p>
+          <div className="mt-4 flex flex-wrap items-center gap-1.5 max-sm:hidden">
             {[category(i.category), attack(i.attack)].map((m) => <span key={m.label} className={CHIP}><m.icon className="size-4 text-soft" aria-hidden />{m.label}</span>)}
             <span className={CHIP}>{STATUS[i.status]}</span>
             {i.occurredAt && i.occurredAt !== i.date && <span className={CHIP}>{occurred(i)} 침해</span>}
@@ -46,30 +50,26 @@ export function IncidentItem({ incident: i, wide, open, onToggle, onIncident }: 
 
           {i.reasons.length > 0 && (
             <Block title={`${level.label} 판단`}>
-              <ul className="flex flex-col gap-1.5">
+              <ul className="flex flex-wrap gap-x-4 gap-y-1.5">
                 {i.reasons.map((r) => <li key={r.label} title={r.text} className="flex items-center gap-2 font-semibold"><Check className="size-4 shrink-0 text-alert" aria-hidden />{r.label}</li>)}
               </ul>
             </Block>
           )}
 
           <Block title="출처">
-            <ul className="-mx-2">
-              {i.sources.map((s) => (
-                <li key={s.url}>
-                  <a href={s.url} target="_blank" rel="noreferrer" title={s.title} className={ROW}>
-                    <span className="shrink-0 font-bold">{s.publisher}</span>
-                    <span className="min-w-0 flex-1 truncate text-soft">{s.title}</span>
-                    <ExternalLink className="size-4 shrink-0 text-soft" aria-hidden />
-                  </a>
-                </li>
+            <div className="flex flex-wrap gap-1.5">
+              {i.sources.map((s, n) => (
+                <a key={s.url} href={s.url} target="_blank" rel="noreferrer" title={s.title} aria-label={`${s.publisher}, ${s.title}`} className={cn(CHIP, "h-9 hover:brightness-95 dark:hover:brightness-125", n > 2 && "max-sm:hidden")}>
+                  {s.publisher}<ExternalLink className="size-3.5 text-soft" aria-hidden />
+                </a>
               ))}
-            </ul>
+            </div>
           </Block>
 
-          {i.similar.length > 0 && (
+          {similar.length > 0 && (
             <Block title="비슷한 사고">
               <div className="flex flex-wrap gap-1.5">
-                {i.similar.map((s) => (
+                {similar.map((s) => (
                   <button key={s.id} type="button" onClick={() => onIncident(s)} title={[s.title, i.similarWhy[s.id]].filter(Boolean).join(", ")} className={cn(CHIP, "h-9 hover:brightness-95 dark:hover:brightness-125")}>
                     {s.org}<ChevronRight className="-mr-1 size-4 text-soft" aria-hidden />
                   </button>
@@ -89,7 +89,7 @@ export function IncidentItem({ incident: i, wide, open, onToggle, onIncident }: 
               </Fold>
             )}
             {i.advisories.length > 0 && (
-              <Fold icon={BellRing} title="관련 공지" count={i.advisories.length}>
+              <Fold className="max-sm:hidden" icon={BellRing} title="관련 공지" count={i.advisories.length}>
                 <ul className="-mx-2">
                   {i.advisories.map((a) => (
                     <li key={a.id}>
@@ -121,9 +121,9 @@ function Block({ title, children }: { title: string; children: React.ReactNode }
   return <section className="mt-5"><h4 className="mb-2 text-sm font-bold text-soft">{title}</h4>{children}</section>
 }
 
-function Fold({ icon: Icon, title, count, children }: { icon: LucideIcon; title: string; count?: number; children: React.ReactNode }) {
+function Fold({ icon: Icon, title, count, className, children }: { className?: string; icon: LucideIcon; title: string; count?: number; children: React.ReactNode }) {
   return (
-    <details className="group">
+    <details className={cn("group", className)}>
       <summary className={cn(BAR, "cursor-pointer list-none [&::-webkit-details-marker]:hidden")}>
         <Icon className="size-[18px] text-soft" aria-hidden />{title}{count && <span className="text-soft">{count}</span>}
         <ChevronDown className="ml-auto size-5 text-soft transition-transform group-open:rotate-180" aria-hidden />

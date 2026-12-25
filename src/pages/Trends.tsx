@@ -3,9 +3,12 @@ import {
   LayoutGrid, MapPin, MessagesSquare, Quote, ShieldAlert, Sparkles, Sprout, Star, Trophy, UserCheck, UserPlus,
   type LucideIcon,
 } from "lucide-react"
-import { useEffect, useState } from "react"
+import { createContext, useContext, useEffect, useState } from "react"
+import { createPortal } from "react-dom"
 import { Chart } from "@/components/Chart"
 import { FilterItem } from "@/components/Filters"
+import { FilterSheet } from "@/components/FilterSheet"
+import { Segments } from "@/components/ui/segments"
 import { productName, vulnType } from "@/lib/vuln"
 import { Button } from "@/components/ui/button"
 import { dayLabel, groupBy, shiftDay, shortDay, todayKST } from "@/lib/calendar"
@@ -50,14 +53,18 @@ const shortDate = (d: string) => d.slice(2).replaceAll("-", ".")
 
 interface Extra { id: string; label: string; icon: LucideIcon; count: number; on: boolean; toggle: () => void }
 
+/** 휴대폰의 필터 버튼이 들어갈 위쪽 자리 */
+const FilterSlot = createContext<HTMLElement | null>(null)
+
 /** 왼쪽 줄에 주제와 그 화면만의 버튼, 오른쪽에 내용 */
-function Layout<T extends { topic: Topic }>({ all = [], items, picked, extras, extraLabel, render, failed, ready, retry, before, after }: {
+function Layout<T extends { topic: Topic }>({ all = [], items, picked, extras, extraLabel, render, failed, ready, retry, before, topics: withTopics = true }: {
   /** all: 거르기 전 전체. 여기 없는 주제는 버튼을 내지 않는다. items: 주제를 빼고 거른 결과 */
   all?: T[]; items: T[]; picked: ReturnType<typeof useParam<Topic>>; extras: Extra[]; extraLabel: string
-  render: (items: T[]) => React.ReactNode; failed: boolean; ready: boolean; retry: () => void; before?: React.ReactNode; after?: React.ReactNode
+  render: (items: T[]) => React.ReactNode; failed: boolean; ready: boolean; retry: () => void; before?: React.ReactNode; topics?: boolean
 }) {
   const [now, setTopic] = picked
-  const topics = TOPICS.filter((t) => now === t.id || all.some((i) => i.topic === t.id))
+  const slot = useContext(FilterSlot)
+  const topics = TOPICS.filter((t) => withTopics && (now === t.id || all.some((i) => i.topic === t.id)))
   const shown = now ? items.filter((i) => i.topic === now) : items
   if (failed)
     return (
@@ -66,9 +73,14 @@ function Layout<T extends { topic: Topic }>({ all = [], items, picked, extras, e
         <Button variant="solid" onClick={retry}>다시 불러오기</Button>
       </main>
     )
+  const groups = [
+    { label: "주제", items: topics.length > 2 ? topics.map((t) => ({ ...t, count: count(items, (i) => i.topic === t.id), on: now === t.id, toggle: () => setTopic(now === t.id ? null : t.id) })) : [] },
+    { label: extraLabel, items: extras },
+  ].filter((g) => g.items.length)
   return (
     <div className="grid flex-1 grid-cols-[minmax(0,1fr)] content-start gap-4 xl:grid-cols-[164px_minmax(0,1fr)] xl:gap-x-6 2xl:gap-x-12">
-      <div className="flex flex-col gap-2 xl:sticky xl:top-6 xl:gap-6 xl:self-start">
+      {slot && groups.length > 0 && createPortal(<FilterSheet groups={groups} total={shown.length} onReset={() => { setTopic(null); extras.find((e) => e.on)?.toggle() }} />, slot)}
+      <div className="flex flex-col gap-2 max-sm:hidden xl:sticky xl:top-6 xl:gap-6 xl:self-start">
         {topics.length > 2 && <div role="group" aria-label="주제" className="-mx-3 flex gap-1 overflow-x-auto px-3 [scrollbar-width:none] sm:mx-0 sm:px-0 md:grid md:grid-cols-10 xl:flex xl:flex-col xl:gap-0.5">
           <FilterItem icon={LayoutGrid} label="전체" count={items.length} on={!now} onClick={() => setTopic(null)} />
           {topics.map((t) => <FilterItem key={t.id} icon={t.icon} label={t.label} count={count(items, (i) => i.topic === t.id)} on={now === t.id} onClick={() => setTopic(now === t.id ? null : t.id)} />)}
@@ -81,15 +93,21 @@ function Layout<T extends { topic: Topic }>({ all = [], items, picked, extras, e
         {before}
         {!ready && <div aria-busy aria-label="불러오는 중" className="flex animate-pulse flex-col gap-2 motion-reduce:animate-none">{Array.from({ length: 7 }, (_, i) => <span key={i} className="h-20 rounded-xl bg-paper" />)}</div>}
         {ready && (shown.length ? render(shown) : <p className="grid min-h-60 place-content-center rounded-xl bg-paper font-semibold text-soft">맞는 항목 없음</p>)}
-        {after}
       </main>
     </div>
   )
 }
 
-const ROW = "group grid gap-x-6 gap-y-2 rounded-xl px-5 py-4 -outline-offset-3 hover:bg-shade"
-const LIST = "flex flex-col divide-y rounded-xl bg-paper"
+const ROW = "group grid gap-x-6 gap-y-2 rounded-xl px-5 py-4 max-sm:px-0 max-sm:py-5 -outline-offset-3 hover:bg-shade"
+const LIST = "flex flex-col divide-y rounded-xl bg-paper max-sm:bg-transparent"
 const Out = () => <ExternalLink className="ml-1.5 inline size-4 shrink-0 align-[-2px] text-soft" aria-hidden />
+/** 바깥 링크 제목. 아이콘이 혼자 다음 줄로 떨어지지 않게 마지막 낱말에 묶는다. 휴대폰에서는 아이콘을 뺀다 */
+function Title({ children: text }: { children: string }) {
+  const at = text.lastIndexOf(" ") + 1
+  return <>{text.slice(0, at)}<span className={cn(text.length - at < 16 && "whitespace-nowrap")}>{text.slice(at)}<span className="max-sm:hidden"><Out /></span></span></>
+}
+/** "0-day" 같은 말이 줄 끝에서 갈라지지 않게 한다 */
+const glue = (text: string) => text.replace(/(\d)-(?=[a-z])/gi, "$1-\u2060")
 
 const ADV_FILTERS = [
   { id: "kr", label: "국내 KISA", icon: MapPin, match: (a: Advisory) => a.region === "kr" },
@@ -125,20 +143,21 @@ function Advisories({ q }: { q: string }) {
       render={(list) => (
         <Days list={list}>
             {(a) => (
-                <a href={a.url} target="_blank" rel="noreferrer" className={cn(ROW, "lg:grid-cols-[minmax(0,1fr)_auto]")}>
+                <a href={a.url} target="_blank" rel="noreferrer" className={cn(ROW, "max-sm:grid-cols-[minmax(0,1fr)_auto] lg:grid-cols-[minmax(0,1fr)_auto]")}>
                   <span className="min-w-0">
-                    <span className="flex flex-wrap items-center gap-2">
+                    <span className="flex flex-wrap items-center gap-2 max-sm:hidden">
                       <span className={cn(
                         "inline-flex h-6 items-center rounded-md px-2 text-xs font-extrabold",
                         a.ransomware ? "bg-red text-white" : a.kind === "kev" ? "bg-heat-2" : "bg-shade",
                       )}>{advKind(a)}</span>
-                      {a.cve && <span className="font-mono text-sm font-bold text-alert">{a.cve}</span>}
+                      {a.cve && <span className="font-mono text-sm font-bold text-alert max-sm:hidden">{a.cve}</span>}
                       {a.ransomware && <span className="text-xs font-extrabold text-alert">랜섬웨어 악용</span>}
                     </span>
-                    <span className="mt-1.5 block text-[17px] leading-snug font-extrabold">{a.product ? productName(a) : a.title}<Out /></span>
+                    <span className="block text-[17px] leading-snug font-extrabold text-pretty sm:mt-1.5"><Title>{a.product ? productName(a) : a.title}</Title></span>
                     {a.product && <span className="mt-0.5 block text-[15px] leading-snug text-soft">{vulnType(a)}</span>}
                   </span>
-                  <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-semibold lg:flex-col lg:items-end lg:justify-center">
+                  {a.dueDate && <span className={cn("pt-0.5 text-sm font-bold sm:hidden", a.dueDate >= today ? "text-alert" : "text-soft")}>{shortDay(a.dueDate)}까지</span>}
+                  <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-semibold max-sm:hidden lg:flex-col lg:items-end lg:justify-center">
                     <span>{a.publisher}</span>
                     {a.dueDate && <span className={cn("font-bold", a.dueDate >= today ? "text-alert" : "text-soft")}>조치기한 {shortDay(a.dueDate)}</span>}
                   </span>
@@ -178,15 +197,15 @@ function Projects({ q }: { q: string }) {
             const [owner, name] = p.id.split("/")
             return (
               <li key={p.id}>
-                <a href={p.url} target="_blank" rel="noreferrer" className={cn(ROW, "sm:grid-cols-[minmax(0,1fr)_auto]")}>
+                <a href={p.url} target="_blank" rel="noreferrer" className={cn(ROW, "grid-cols-[minmax(0,1fr)_auto] max-sm:gap-x-4")}>
                   <span className="min-w-0">
-                    <span className="block text-lg leading-snug font-extrabold tracking-tight"><span className="mr-1.5 text-[15px] font-semibold text-soft">{owner}</span>{name}<Out /></span>
-                    <span className="mt-0.5 block text-[15px] leading-relaxed">{p.summary}</span>
+                    <span className="block text-lg leading-snug font-extrabold tracking-tight"><span className="mr-1.5 text-[15px] font-semibold text-soft max-sm:hidden">{owner}</span><Title>{name}</Title></span>
+                    <span className="mt-0.5 block text-[15px] leading-relaxed text-pretty max-sm:mt-1 max-sm:line-clamp-2">{glue(p.summary)}</span>
                   </span>
-                  <span className="flex items-center gap-x-5 text-[15px] sm:justify-end">
-                    <span className="font-medium text-soft sm:w-24 sm:text-right">{p.language}</span>
-                    <time dateTime={p.createdAt} className="font-medium text-soft sm:w-20 sm:text-right">{shortDate(p.createdAt)}</time>
-                    <span className="flex items-center justify-end gap-1.5 text-lg font-extrabold max-sm:ml-auto sm:w-24"><Star className="size-4 text-soft" aria-label="별" />{compact(p.stars)}</span>
+                  <span className="flex items-center gap-x-5 text-[15px] max-sm:items-start sm:justify-end">
+                    <span className="font-medium text-soft max-sm:hidden sm:w-24 sm:text-right">{p.language}</span>
+                    <time dateTime={p.createdAt} className="font-medium text-soft max-sm:hidden sm:w-20 sm:text-right">{shortDate(p.createdAt)}</time>
+                    <span className="flex items-center justify-end gap-1.5 text-lg font-extrabold max-sm:text-[15px] sm:w-24"><Star className="size-4 text-soft" aria-label="별" />{compact(p.stars)}</span>
                     {list.some((x) => x.starsWeek !== null) && <span title="최근 7일" className="w-16 text-right font-bold text-alert">{p.starsWeek ? `+${compact(p.starsWeek)}` : ""}</span>}
                   </span>
                 </a>
@@ -224,11 +243,11 @@ function Papers({ q }: { q: string }) {
               <li key={p.id}>
                 <a href={p.url} target="_blank" rel="noreferrer" className={cn(ROW, "lg:grid-cols-[minmax(0,1fr)_auto]")}>
                   <span className="min-w-0">
-                    <span className="block text-[17px] leading-snug font-extrabold">{p.summary}<Out /></span>
-                    <span lang="en" className="mt-1 block text-[15px] leading-snug text-soft">{p.title}</span>
+                    <span className="block text-[17px] leading-snug font-extrabold text-pretty"><Title>{glue(p.summary)}</Title></span>
+                    <span lang="en" className="mt-1.5 block text-[15px] leading-snug text-soft max-sm:hidden">{p.title}</span>
                   </span>
-                  <span className="flex flex-wrap items-center gap-2 text-sm font-semibold lg:justify-end">
-                    {p.venue && <span className="text-soft">{p.venue}</span>}
+                  <span className="flex flex-wrap items-center gap-2 text-sm font-semibold empty:hidden lg:justify-end">
+                    {p.venue && <span className="text-soft max-sm:hidden">{p.venue}</span>}
                     {!!p.citations && <span className="text-soft">인용 {compact(p.citations)}</span>}
                     {SIGNALS.filter((s) => (s.id === "award" || s.id === "discussed") && p.signals.includes(s.id)).map((s) => (
                       <span key={s.id} className={cn("inline-flex h-7 items-center gap-1 rounded-md px-2 text-[13px] font-bold", s.id === "award" ? "bg-heat-2" : "bg-shade")}>
@@ -254,11 +273,11 @@ const Month = ({ month }: { month: string }) => (
 function Days<T extends { id: string; publishedAt: string }>({ list, children }: { list: T[]; children: (i: T) => React.ReactNode }) {
   return [...groupBy(list, (i) => i.publishedAt.slice(0, 7))].map(([m, inMonth]) => (
     <section key={m}>
-      <Month month={m} />
+      <div className="max-sm:hidden"><Month month={m} /></div>
       <div className="flex flex-col gap-2">
         {[...groupBy(inMonth, (i) => i.publishedAt.slice(0, 10))].map(([d, items]) => (
-          <div key={d} className="rounded-xl bg-paper lg:flex">
-            <h3 className="shrink-0 self-start px-5 pt-4 text-[15px] font-bold lg:sticky lg:top-0 lg:w-44">{dayLabel(d)}</h3>
+          <div key={d} className="rounded-xl bg-paper max-sm:bg-transparent lg:flex">
+            <h3 className="shrink-0 self-start px-5 pt-4 text-[15px] font-bold max-sm:px-0 max-sm:text-soft lg:sticky lg:top-0 lg:w-44">{dayLabel(d)}</h3>
             <ul className="min-w-0 flex-1 divide-y">{items.map((i) => <li key={i.id}>{children(i)}</li>)}</ul>
           </div>
         ))}
@@ -273,8 +292,8 @@ function Articles({ list }: { list: Opinion[] }) {
       {(o) => (
             <a href={o.url} target="_blank" rel="noreferrer" className={cn(ROW, "sm:grid-cols-[minmax(0,1fr)_auto]")}>
               <span className="min-w-0">
-                <span className="block text-[17px] leading-snug font-extrabold">{o.titleKo ?? o.title}<Out /></span>
-                {o.titleKo && <span lang="en" className="mt-1 block text-[15px] leading-snug text-soft">{o.title}</span>}
+                <span className="block text-[17px] leading-snug font-extrabold text-pretty"><Title>{o.titleKo ?? o.title}</Title></span>
+                {o.titleKo && <span lang="en" className="mt-1 block text-[15px] leading-snug text-soft max-sm:hidden">{o.title}</span>}
               </span>
               <span className="flex items-center gap-x-4 text-[15px] font-semibold sm:justify-end">
                 <span className="hidden text-soft xl:inline">{topic(o.topic).label}</span>
@@ -311,95 +330,96 @@ const JOB_FILTERS = [
   { id: "experienced", label: "경력", icon: UserCheck, match: (p: JobPosting) => p.experience === "experienced" },
 ] as const
 
+const JOB_TABS = [{ id: "trend", label: "추이" }, { id: "posts", label: "공고" }, { id: "news", label: "기사" }] as const
+type JobTab = (typeof JOB_TABS)[number]["id"]
+
 function Jobs({ q }: { q: string }) {
   const { data, failed, retry } = useFile<JobsFile>("jobs")
   const picked = useParam("t", TOPICS.map((t) => t.id))
   const [filter, setFilter] = useParam("f", ["kr", "global", ...JOB_FILTERS.map((f) => f.id)] as const)
-  const postings = data?.postings ?? []
-  const found = postings.filter((p) => has(q, p.title, p.company, p.source, p.career, p.location, p.skills))
+  const [picked2, setTab] = useParam("tab", JOB_TABS.map((t) => t.id))
   const activeJob = JOB_FILTERS.find((f) => f.id === filter)
-  const regionFilter = filter === "kr" || filter === "global" ? filter : null
-  const charts = (data?.series ?? []).filter((s) => (!regionFilter || s.region === regionFilter) && has(q, s.label, s.source.publisher))
-  const articles = (data?.items ?? []).filter((o) => (!regionFilter || o.region === regionFilter) && has(q, o.title, o.titleKo, o.author, o.publisher))
-  const items = activeJob ? found.filter(activeJob.match) : found
+  const tab: JobTab = picked2 ?? (activeJob || picked[0] ? "posts" : "trend")
+  const go = (next: JobTab) => { setTab(next); setFilter(null); picked[1](null) }
 
+  const found = (data?.postings ?? []).filter((p) => has(q, p.title, p.company, p.source, p.career, p.location, p.skills))
+  const region = filter === "kr" || filter === "global" ? filter : null
+  const series = (data?.series ?? []).filter((s) => has(q, s.label, s.source.publisher))
+  const news = (data?.items ?? []).filter((o) => has(q, o.title, o.titleKo, o.author, o.publisher))
+  const inRegion = <T extends { region: string }>(list: T[]) => list.filter((x) => !region || x.region === region)
+  const regions = (list: { region: string }[]) => REGIONS.map((r) => ({ ...r, count: count(list, (x) => x.region === r.id), on: filter === r.id, toggle: () => setFilter(filter === r.id ? null : r.id) }))
+  const common = { picked, failed, ready: !!data, retry, before: <Segments label="채용" value={tab} items={[...JOB_TABS]} onChange={go} /> }
+
+  if (tab === "trend")
+    return (
+      <Layout
+        {...common} topics={false} items={inRegion(series).map((s) => ({ ...s, topic: "other" as const }))} extraLabel="지역" extras={regions(series)}
+        render={(charts) => (
+          <div className="flex flex-col gap-4">
+            {data?.occupation && region !== "global" && !q && <Occupation of={data.occupation} />}
+            <div className="grid gap-4 md:grid-cols-2 2xl:grid-cols-3">{charts.map((s) => <Chart key={s.id} series={s} />)}</div>
+          </div>
+        )}
+      />
+    )
+  if (tab === "news")
+    return <Layout {...common} topics={false} items={inRegion(news)} extraLabel="지역" extras={regions(news)} render={(list) => <Articles list={list} />} />
   return (
     <Layout
-      all={postings}
-      items={items}
-      picked={picked}
-      failed={failed}
-      ready={!!data}
-      retry={retry}
-      extraLabel="2026 월별 추이 · 공고"
-      extras={[
-        { id: "kr", label: "국내 추이", icon: MapPin, count: (data?.series ?? []).filter((s) => s.region === "kr").length, on: filter === "kr", toggle: () => setFilter(filter === "kr" ? null : "kr") },
-        { id: "global", label: "해외 추이", icon: Globe2, count: (data?.series ?? []).filter((s) => s.region === "global").length, on: filter === "global", toggle: () => setFilter(filter === "global" ? null : "global") },
-        ...JOB_FILTERS.map((f) => ({
-          id: f.id, label: f.label, icon: f.icon, count: count(found, f.match),
-          on: filter === f.id, toggle: () => setFilter(filter === f.id ? null : f.id),
-        })),
-      ]}
-      before={
-        !activeJob && !picked[0] && charts.length > 0 && (
-          <section className="flex flex-col gap-4">
-            <h2 className="text-2xl font-black tracking-tight"><span className="mr-1.5 text-base font-bold text-soft">2026</span>월별 보안·IT 채용 추이</h2>
-            {data?.occupation && regionFilter !== "global" && (
-              <div className="flex flex-wrap items-center gap-x-6 gap-y-2 rounded-xl bg-paper px-5 py-3.5 text-[15px]">
-                <a href={data.occupation.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex items-center font-extrabold hover:underline">
-                  {data.occupation.label}
-                  <span className="ml-2 text-sm font-semibold text-soft">{data.occupation.period} · KOSIS</span>
-                  <Out />
-                </a>
-                <span className="font-semibold">구인 <b className="font-extrabold">{data.occupation.openings.toLocaleString("ko-KR")}명</b></span>
-                <span className="font-semibold">채용 <b className="font-extrabold">{data.occupation.hired.toLocaleString("ko-KR")}명</b></span>
-                <span className="font-semibold">미충원 <b className="font-extrabold text-alert">{data.occupation.unfilled.toLocaleString("ko-KR")}명</b></span>
-                <span className="font-semibold">채용계획 <b className="font-extrabold">{data.occupation.planned.toLocaleString("ko-KR")}명</b></span>
-              </div>
-            )}
-            <div className="grid gap-4 md:grid-cols-2 2xl:grid-cols-3">
-              {charts.map((s) => <Chart key={s.id} series={s} />)}
-            </div>
-          </section>
-        )
-      }
+      {...common}
+      all={data?.postings}
+      items={activeJob ? found.filter(activeJob.match) : found}
+      extraLabel="공고"
+      extras={JOB_FILTERS.map((f) => ({ ...f, count: count(found, f.match), on: filter === f.id, toggle: () => setFilter(filter === f.id ? null : f.id) }))}
       render={(list) => (
-        <section className="flex flex-col gap-3">
-          <h2 className="text-2xl font-black tracking-tight">진행 중인 국내 보안 공고<span className="ml-2 text-base font-bold text-soft">{list.length}건</span></h2>
           <ul className={LIST}>
             {list.map((p) => (
               <li key={p.id}>
                 <a href={p.url} target="_blank" rel="noreferrer" className={cn(ROW, "lg:grid-cols-[minmax(0,1fr)_auto]")}>
                   <span className="min-w-0">
                     <span className="block text-[17px] leading-snug font-extrabold">
-                      <span className="mr-2 text-[15px] font-bold text-soft">{p.company}</span>
-                      {p.title}
-                      <Out />
+                      <span className="mr-2 text-[15px] font-bold text-soft max-sm:hidden">{p.company}</span>
+                      <Title>{p.title}</Title>
                     </span>
                     {p.skills.length > 0 && (
-                      <span className="mt-1.5 flex flex-wrap gap-1.5">
+                      <span className="mt-1.5 flex flex-wrap gap-1.5 max-sm:hidden">
                         {p.skills.map((s) => <span key={s} className="rounded-md bg-shade px-2 py-0.5 text-xs font-semibold text-soft">{s}</span>)}
                       </span>
                     )}
                   </span>
                   <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-semibold lg:justify-end">
-                    <span>{p.career}</span>
+                    <span className="font-bold sm:hidden">{p.company}</span>
+                    <span className="max-sm:text-soft">{p.career}</span>
                     {p.location && <span className="text-soft">{p.location}</span>}
-                    <span className="text-soft">{p.deadline ? `~${shortDate(p.deadline)}` : "상시"}</span>
-                    <span className="inline-flex h-6 items-center rounded-md bg-shade px-2 text-xs font-bold">{p.source}</span>
+                    <span className="text-soft max-sm:hidden">{p.deadline ? `~${shortDate(p.deadline)}` : "상시"}</span>
+                    <span className="inline-flex h-6 items-center rounded-md bg-shade px-2 text-xs font-bold max-sm:hidden">{p.source}</span>
                   </span>
                 </a>
               </li>
             ))}
           </ul>
-        </section>
       )}
-      after={!activeJob && !picked[0] && articles.length > 0 && <Articles list={articles} />}
     />
   )
 }
 
-export default function Trends({ page, q }: { page: Exclude<Page, "incidents">; q: string }) {
+/** 직종 하나의 반기 통계 */
+function Occupation({ of: o }: { of: NonNullable<JobsFile["occupation"]> }) {
+  const cells = [["구인", o.openings], ["채용", o.hired], ["미충원", o.unfilled], ["채용계획", o.planned]] as const
+  return (
+    <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-4 rounded-xl bg-paper p-5">
+      <a href={o.sourceUrl} target="_blank" rel="noreferrer" title="KOSIS" className="hover:underline">
+        <span className="block font-extrabold"><Title>{o.label.replace(/ \(.*\)$/, "")}</Title></span>
+        <span className="text-sm font-semibold text-soft">{o.period}</span>
+      </a>
+      <dl className="grid grid-cols-4 gap-x-6 max-sm:w-full max-sm:grid-cols-2 max-sm:gap-y-4 sm:gap-x-10">
+        {cells.map(([k, v]) => <div key={k} className={cn((k === "채용" || k === "채용계획") && "max-sm:hidden")}><dt className="text-sm font-semibold text-soft">{k}</dt><dd className={cn("text-xl font-extrabold tracking-tight", k === "미충원" && "text-alert")}>{v.toLocaleString("ko-KR")}<span className="ml-0.5 text-sm">명</span></dd></div>)}
+      </dl>
+    </div>
+  )
+}
+
+export default function Trends({ page, q, filterSlot }: { page: Exclude<Page, "incidents">; q: string; filterSlot: HTMLElement | null }) {
   const View = { advisories: Advisories, projects: Projects, papers: Papers, opinions: Opinions, jobs: Jobs }[page]
-  return <View key={page} q={q} />
+  return <FilterSlot value={filterSlot}><View key={page} q={q} /></FilterSlot>
 }
