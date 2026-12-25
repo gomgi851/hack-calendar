@@ -208,7 +208,11 @@ export async function main(argv = process.argv.slice(2)) {
     fresh++
   }
 
-  const output = buildOutput({ items, allCriteria })
+  // 내용이 그대로면 시각도 그대로 둔다. 자동 수집이 빈 커밋을 만들지 않게 한다
+  const old = await loadJson(ASSESSMENTS_PATH, {})
+  let output = buildOutput({ items, allCriteria })
+  const same = JSON.stringify([old.items, old.criteria]) === JSON.stringify([output.items, output.criteria])
+  if (same) output = { ...output, updatedAt: old.updatedAt }
   await Promise.all([
     writeJsonAtomic(CACHE_PATH, nextCache),
     writeJsonAtomic(ASSESSMENTS_PATH, output),

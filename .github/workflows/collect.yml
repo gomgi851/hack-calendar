@@ -44,8 +44,8 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3; do
-            if git diff --quiet -- public/data/news.json; then exit 0; fi
             npm run classify
+            if git diff --quiet -- public/data/news.json public/data/assessments.json scripts/rag/cache.json scripts/rag/vectors.json; then exit 0; fi
             git add -- public/data/news.json public/data/assessments.json scripts/rag/cache.json scripts/rag/vectors.json
             git commit -m "Update news headlines"
             if git push origin HEAD:main; then
