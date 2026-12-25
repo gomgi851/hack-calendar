@@ -32652,7 +32652,7 @@
       }
     },
     "7f2528617d9c1a29db76": {
-      "hash": "b1a17457c7036dfe",
+      "hash": "f3355439ac9ab99f",
       "assessment": {
         "severity": "caution",
         "category": "other",
@@ -32668,12 +32668,12 @@
         ],
         "advisories": [
           "kisa-7c432c240e04",
-          "kisa-30582b1c5b25"
+          "kisa-6d02f7b63d9e"
         ],
         "similar": [
           "2026-06-29-doosan-bobcat",
-          "2026-11-22-ds209659",
-          "2026-06-17-comico"
+          "2026-06-17-comico",
+          "2026-11-07-case-209379-3"
         ],
         "similarMeta": [
           {
@@ -32681,11 +32681,11 @@
             "why": "같은 분야·공격"
           },
           {
-            "id": "2026-11-22-ds209659",
+            "id": "2026-06-17-comico",
             "why": "같은 분야·공격"
           },
           {
-            "id": "2026-06-17-comico",
+            "id": "2026-11-07-case-209379-3",
             "why": "같은 분야·공격"
           }
         ],
