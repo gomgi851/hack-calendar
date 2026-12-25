@@ -2527,18 +2527,18 @@
       }
     },
     "2026-09-20-lookpin": {
-      "hash": "f78a93fecc9c5647",
+      "hash": "a48075b723546648",
       "assessment": {
-        "severity": "major",
+        "severity": "caution",
         "category": "commerce",
         "attack": "leak",
         "reasons": [
-          "general-scale-1m"
+          "general-sensitive"
         ],
         "similar": [
           "2026-08-18-sischool",
           "2026-08-18-cheongdam-u",
-          "2026-05-11-soomgo"
+          "2026-09-23-seolhaeone"
         ],
         "by": "gemini-decision-2"
       }
@@ -2718,13 +2718,13 @@
       }
     },
     "2026-09-09-mewpot": {
-      "hash": "f71e573018a112be",
+      "hash": "8e27c7aff6f5f929",
       "assessment": {
-        "severity": "caution",
+        "severity": "minor",
         "category": "other",
         "attack": "leak",
         "reasons": [
-          "general-scale-10k"
+          "general-unknown-plain"
         ],
         "similar": [
           "2026-09-23-seolhaeone",
@@ -3238,18 +3238,18 @@
       }
     },
     "2026-07-20-knda": {
-      "hash": "41d3e53682edd836",
+      "hash": "65bbd9f13a6f8bf2",
       "assessment": {
-        "severity": "major",
+        "severity": "caution",
         "category": "government",
         "attack": "intrusion",
         "reasons": [
-          "strict-scale-10k"
+          "strict-default-caution"
         ],
         "similar": [
           "2026-09-21-haneul-edu",
           "2026-12-09-ksa-school",
-          "2026-11-16-mois-mail"
+          "2026-12-22-niied"
         ],
         "by": "gemini-decision-2"
       }
@@ -3585,13 +3585,13 @@
       }
     },
     "2026-05-12-zara-korea": {
-      "hash": "d806292d9a2cab17",
+      "hash": "61ddea7dddf747eb",
       "assessment": {
-        "severity": "caution",
+        "severity": "minor",
         "category": "commerce",
         "attack": "leak",
         "reasons": [
-          "general-scale-10k"
+          "general-unknown-plain"
         ],
         "similar": [
           "2026-09-20-lookpin",

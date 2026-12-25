@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:23:45.664Z",
+  "updatedAt": "2026-12-25T09:24:14.196Z",
   "items": {
     "2026-12-25-naver-cloud": {
       "severity": "minor",
@@ -2086,16 +2086,16 @@
       "by": "gemini-decision-2"
     },
     "2026-09-20-lookpin": {
-      "severity": "major",
+      "severity": "caution",
       "category": "commerce",
       "attack": "leak",
       "reasons": [
-        "general-scale-1m"
+        "general-sensitive"
       ],
       "similar": [
         "2026-08-18-sischool",
         "2026-08-18-cheongdam-u",
-        "2026-05-11-soomgo"
+        "2026-09-23-seolhaeone"
       ],
       "by": "gemini-decision-2"
     },
@@ -2244,11 +2244,11 @@
       "by": "gemini-decision-2"
     },
     "2026-09-09-mewpot": {
-      "severity": "caution",
+      "severity": "minor",
       "category": "other",
       "attack": "leak",
       "reasons": [
-        "general-scale-10k"
+        "general-unknown-plain"
       ],
       "similar": [
         "2026-09-23-seolhaeone",
@@ -2674,16 +2674,16 @@
       "by": "gemini-decision-2"
     },
     "2026-07-20-knda": {
-      "severity": "major",
+      "severity": "caution",
       "category": "government",
       "attack": "intrusion",
       "reasons": [
-        "strict-scale-10k"
+        "strict-default-caution"
       ],
       "similar": [
         "2026-09-21-haneul-edu",
         "2026-12-09-ksa-school",
-        "2026-11-16-mois-mail"
+        "2026-12-22-niied"
       ],
       "by": "gemini-decision-2"
     },
@@ -2961,11 +2961,11 @@
       "by": "gemini-decision-2"
     },
     "2026-05-12-zara-korea": {
-      "severity": "caution",
+      "severity": "minor",
       "category": "commerce",
       "attack": "leak",
       "reasons": [
-        "general-scale-10k"
+        "general-unknown-plain"
       ],
       "similar": [
         "2026-09-20-lookpin",
