@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { ExternalLink, TrendingDown, TrendingUp } from "lucide-react"
 import type { JobsFile } from "@/types"
+import { todayKST } from "@/lib/calendar"
 import { cn } from "@/lib/utils"
 
 const W = 400
@@ -17,7 +18,9 @@ export function Chart({ series: s }: { series: JobsFile["series"][number] }) {
   const before = s.points[i - 1]
   // 비율끼리는 %로 견주면 부풀려 보이므로 차이(%p)를 쓴다
   const share = s.unit === "%" || s.unit === "pt"
-  const change = !before || (!share && !before.value) ? null : share ? point.value - before.value : ((point.value - before.value) / Math.abs(before.value)) * 100
+  // 아직 끝나지 않은 달을 지난달 전체와 견주면 줄어든 것처럼 보인다
+  const partial = !share && point.period === todayKST().slice(0, 7)
+  const change = partial || !before || (!share && !before.value) ? null : share ? point.value - before.value : ((point.value - before.value) / Math.abs(before.value)) * 100
   const bars = n <= 12
   const values = s.points.map((p) => p.value)
   // 막대는 길이로 읽으므로 0에서 시작한다. 선은 움직임이 보이게 값 범위에 맞춘다
@@ -49,7 +52,7 @@ export function Chart({ series: s }: { series: JobsFile["series"][number] }) {
       <p aria-live="polite" className="mt-2 flex flex-wrap items-baseline gap-x-2.5">
         <span className="text-3xl font-black tracking-tight">{format(point.value)}<span className="ml-0.5 text-base font-bold">{s.unit}</span></span>
         {change !== null && <span className="font-bold">{change > 0 ? <TrendingUp className="mr-1 inline size-4 align-[-2px]" aria-label="증가" /> : change < 0 ? <TrendingDown className="mr-1 inline size-4 align-[-2px]" aria-label="감소" /> : null}{Math.abs(change).toLocaleString("ko-KR", { maximumFractionDigits: 1 })}{s.unit === "%" ? "%p" : s.unit === "pt" ? "pt" : "%"}</span>}
-        <span className="text-[15px] font-semibold text-soft">{label(point.period)}</span>
+        <span className="text-[15px] font-semibold text-soft">{label(point.period)}{partial && " 집계 중"}</span>
       </p>
       <svg
         viewBox={`0 0 ${W} ${H}`} tabIndex={0} role="img" aria-label={`${s.label}: ${s.points.map((p) => `${label(p.period)} ${format(p.value)}${s.unit}`).join(", ")}`}

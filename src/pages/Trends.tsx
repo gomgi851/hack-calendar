@@ -8,7 +8,7 @@ import { Chart } from "@/components/Chart"
 import { FilterItem } from "@/components/Filters"
 import { productName, vulnType } from "@/lib/vuln"
 import { Button } from "@/components/ui/button"
-import { dayLabel, groupBy, shiftDay, todayKST } from "@/lib/calendar"
+import { dayLabel, groupBy, shiftDay, shortDay, todayKST } from "@/lib/calendar"
 import { load } from "@/lib/data"
 import { TOPICS, topic } from "@/lib/topics"
 import { cn } from "@/lib/utils"
@@ -77,7 +77,7 @@ function Layout<T extends { topic: Topic }>({ all = [], items, picked, extras, e
           {extras.map((e) => <FilterItem key={e.id} row icon={e.icon} label={e.label} count={e.count} on={e.on} onClick={e.toggle} />)}
         </div>
       </div>
-      <main className="flex max-w-5xl min-w-0 flex-col gap-8">
+      <main className="flex max-w-6xl min-w-0 flex-col gap-8">
         {before}
         {!ready && <div aria-busy aria-label="불러오는 중" className="flex animate-pulse flex-col gap-2 motion-reduce:animate-none">{Array.from({ length: 7 }, (_, i) => <span key={i} className="h-20 rounded-xl bg-paper" />)}</div>}
         {ready && (shown.length ? render(shown) : <p className="grid min-h-60 place-content-center rounded-xl bg-paper font-semibold text-soft">맞는 항목 없음</p>)}
@@ -99,14 +99,17 @@ const ADV_FILTERS = [
 ] as const
 
 const ADV_KIND: Record<Advisory["kind"], string> = {
-  notice: "패치 권고",
+  notice: "보안 공지",
   guide: "분석·가이드",
   vuln: "국내 CVE",
   kev: "실제 악용",
 }
 
+const advKind = (a: Advisory) => (a.kind === "notice" && /업데이트|패치|취약점/.test(a.title) ? "패치 권고" : ADV_KIND[a.kind])
+
 function Advisories({ q }: { q: string }) {
   const { data, failed, retry } = useFile<TrendFile<Advisory>>("advisories")
+  const today = todayKST()
   const picked = useParam("t", TOPICS.map((t) => t.id))
   const [filter, setFilter] = useParam("f", ADV_FILTERS.map((f) => f.id))
   const found = (data?.items ?? []).filter((a) => has(q, a.title, a.action, a.publisher, a.cve, a.vendor, a.product))
@@ -119,19 +122,16 @@ function Advisories({ q }: { q: string }) {
         id: f.id, label: f.label, icon: f.icon, count: count(found, f.match),
         on: filter === f.id, toggle: () => setFilter(filter === f.id ? null : f.id),
       }))}
-      render={(list) => [...groupBy(list, (a) => a.publishedAt.slice(0, 7))].map(([m, inMonth]) => (
-        <section key={m}>
-          <Month month={m} />
-          <ul className={LIST}>
-            {inMonth.map((a) => (
-              <li key={a.id}>
+      render={(list) => (
+        <Days list={list}>
+            {(a) => (
                 <a href={a.url} target="_blank" rel="noreferrer" className={cn(ROW, "lg:grid-cols-[minmax(0,1fr)_auto]")}>
                   <span className="min-w-0">
                     <span className="flex flex-wrap items-center gap-2">
                       <span className={cn(
                         "inline-flex h-6 items-center rounded-md px-2 text-xs font-extrabold",
-                        a.ransomware ? "bg-red text-white" : a.region === "kr" ? "bg-heat-2" : "bg-shade",
-                      )}>{ADV_KIND[a.kind]}</span>
+                        a.ransomware ? "bg-red text-white" : a.kind === "kev" ? "bg-heat-2" : "bg-shade",
+                      )}>{advKind(a)}</span>
                       {a.cve && <span className="font-mono text-sm font-bold text-alert">{a.cve}</span>}
                       {a.ransomware && <span className="text-xs font-extrabold text-alert">랜섬웨어 악용</span>}
                     </span>
@@ -140,17 +140,12 @@ function Advisories({ q }: { q: string }) {
                   </span>
                   <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-semibold lg:flex-col lg:items-end lg:justify-center">
                     <span>{a.publisher}</span>
-                    <span className="flex items-center gap-3 text-soft">
-                      {a.dueDate && <span className="font-bold text-alert">조치기한 {shortDate(a.dueDate)}</span>}
-                      <time dateTime={a.publishedAt}>{shortDate(a.publishedAt)}</time>
-                    </span>
+                    {a.dueDate && <span className={cn("font-bold", a.dueDate >= today ? "text-alert" : "text-soft")}>조치기한 {shortDay(a.dueDate)}</span>}
                   </span>
                 </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))}
+            )}
+        </Days>
+      )}
     />
   )
 }
@@ -255,13 +250,27 @@ const Month = ({ month }: { month: string }) => (
   <h2 className="mb-3 text-2xl font-black tracking-tight"><span className="mr-1.5 text-base font-bold text-soft">{month.slice(0, 4)}</span>{Number(month.slice(5))}월</h2>
 )
 
-function Articles({ list }: { list: Opinion[] }) {
-  return [...groupBy(list, (o) => o.publishedAt.slice(0, 7))].map(([m, inMonth]) => (
+/** 달 제목 아래 날짜별 묶음. 날짜는 왼쪽에 한 번만 쓴다 */
+function Days<T extends { id: string; publishedAt: string }>({ list, children }: { list: T[]; children: (i: T) => React.ReactNode }) {
+  return [...groupBy(list, (i) => i.publishedAt.slice(0, 7))].map(([m, inMonth]) => (
     <section key={m}>
       <Month month={m} />
-      <ul className={LIST}>
-        {inMonth.map((o) => (
-          <li key={o.id}>
+      <div className="flex flex-col gap-2">
+        {[...groupBy(inMonth, (i) => i.publishedAt.slice(0, 10))].map(([d, items]) => (
+          <div key={d} className="rounded-xl bg-paper lg:flex">
+            <h3 className="shrink-0 self-start px-5 pt-4 text-[15px] font-bold lg:sticky lg:top-0 lg:w-44">{dayLabel(d)}</h3>
+            <ul className="min-w-0 flex-1 divide-y">{items.map((i) => <li key={i.id}>{children(i)}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  ))
+}
+
+function Articles({ list }: { list: Opinion[] }) {
+  return (
+    <Days list={list}>
+      {(o) => (
             <a href={o.url} target="_blank" rel="noreferrer" className={cn(ROW, "sm:grid-cols-[minmax(0,1fr)_auto]")}>
               <span className="min-w-0">
                 <span className="block text-[17px] leading-snug font-extrabold">{o.titleKo ?? o.title}<Out /></span>
@@ -269,15 +278,12 @@ function Articles({ list }: { list: Opinion[] }) {
               </span>
               <span className="flex items-center gap-x-4 text-[15px] font-semibold sm:justify-end">
                 <span className="hidden text-soft xl:inline">{topic(o.topic).label}</span>
-                <span>{[o.author, o.publisher].filter((x, i, all) => x && all.indexOf(x) === i).join(", ")}</span>
-                <time dateTime={o.publishedAt} title={dayLabel(o.publishedAt.slice(0, 10))} className="font-medium text-soft">{shortDate(o.publishedAt.slice(0, 10))}</time>
+                <span className="truncate sm:max-w-60" title={o.author ?? undefined}>{[o.author?.replace(/, .*/, " 외"), o.publisher].filter((x, i, all) => x && all.indexOf(x) === i).join(", ")}</span>
               </span>
             </a>
-          </li>
-        ))}
-      </ul>
-    </section>
-  ))
+      )}
+    </Days>
+  )
 }
 
 const REGIONS = [{ id: "kr", label: "국내", icon: MapPin }, { id: "global", label: "해외", icon: Globe2 }] as const
