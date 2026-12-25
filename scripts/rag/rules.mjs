@@ -8,7 +8,7 @@ export const STRICT_CATEGORIES = new Set(["finance", "government"])
 const NEGATION_RE = /(?:유출|노출|포함|반출|탈취|확인|발생)되지\s*않|않았|않다|없었|없다|아니다|안전하|미포함|미유출/
 const ENCRYPT_RE = /암호화(?:된|돼|되어|된\s)|해시(?:된|화)|일방향\s*암호/
 const KEY_SAFE_RE = /(?:복호화\s*키|암호를?\s*푸는\s*키).{0,12}(?:유출되지\s*않|안전|없)/
-const OUTAGE_RE = /멈췄|중단|마비|먹통|접속\s*불가|서비스\s*장애|시스템\s*폐쇄|다운되|불통/
+const OUTAGE_RE = /멈췄|중단|마비|먹통|접속\s*불가|접속이?\s*끊|서비스\s*장애|시스템\s*폐쇄|시스템(?:을|이)?\s*(?:선제적으로\s*|긴급\s*)?(?:차단|끊)|다운되|불통/
 
 const SENSITIVE_GROUPS = [
   { key: "rrn", re: /주민등록번호|주민번호|실명확인번호|외국인등록/ },
@@ -166,9 +166,9 @@ function pickReasons(ids, validSet) {
 }
 
 /**
- * Deterministic rule-based classification grounded on retrieved criteria IDs.
+ * 기준표(criteria.json)로 등급을 정한다. facts 는 모델이 본문에서 읽은 사실이고, 없으면 정규식으로 읽는다.
  */
-export function assessByRule(item, allCriteria) {
+export function assessByRule(item, allCriteria, facts = null) {
   const text = [item.org, item.title, item.summary].filter(Boolean).join(" ")
   const category = CATEGORIES.includes(item.category) ? item.category : detectCategory(text)
   const attack = ATTACKS.includes(item.attack) ? item.attack : detectAttack(text)
@@ -179,7 +179,9 @@ export function assessByRule(item, allCriteria) {
   const found = item.affected ?? extractAffected(text)
   const affected = item.affected || item.affected === undefined || found?.count >= 1e4 ? found : null
   const strict = STRICT_CATEGORIES.has(category)
-  const info = analyzeText(text)
+  const info = { ...analyzeText(text), ...facts }
+  info.allEncrypted = !info.leakedSensitive.length && info.encryptedSensitive.length > 0
+  info.negatedSensitive = info.negatedSensitive.filter((k) => !info.leakedSensitive.includes(k) && !info.encryptedSensitive.includes(k))
 
   const won = affected?.unit === "원"
   const n = affected?.count ?? null
@@ -280,56 +282,5 @@ export function assessByRule(item, allCriteria) {
     category,
     attack,
     reasons: pickReasons(reasons, validSet),
-  }
-}
-
-/**
- * Validate LLM output against schema, retrieved criteria IDs, and domain invariants.
- */
-export function validateAssessment(candidate, { status, retrievedCriteriaIds, validIncidentIds, selfId }) {
-  if (!candidate || typeof candidate !== "object" || Array.isArray(candidate)) {
-    return { ok: false, reason: "응답이 객체가 아님" }
-  }
-  const { severity, category, attack, reasons, similar } = candidate
-  if (!SEVERITIES.includes(severity)) return { ok: false, reason: "severity 값 오류" }
-  if (!CATEGORIES.includes(category)) return { ok: false, reason: "category 값 오류" }
-  if (!ATTACKS.includes(attack)) return { ok: false, reason: "attack 값 오류" }
-  if (!Array.isArray(reasons) || reasons.length < 1 || reasons.length > 3) {
-    return { ok: false, reason: "reasons 개수 오류(1~3)" }
-  }
-  const allowedCriteria = new Set(retrievedCriteriaIds)
-  for (const id of reasons) {
-    if (typeof id !== "string" || !allowedCriteria.has(id)) {
-      return { ok: false, reason: `검색되지 않은 기준 인용: ${id}` }
-    }
-  }
-  const cleanSimilar = []
-  if (similar !== undefined) {
-    if (!Array.isArray(similar) || similar.length > 3) {
-      return { ok: false, reason: "similar 개수 오류(0~3)" }
-    }
-    const allowedIncidents = new Set(validIncidentIds)
-    for (const id of similar) {
-      if (typeof id !== "string" || id === selfId || !allowedIncidents.has(id)) {
-        return { ok: false, reason: `유효하지 않은 유사 사건 ID: ${id}` }
-      }
-      if (!cleanSimilar.includes(id)) cleanSimilar.push(id)
-    }
-  }
-  if (STRICT_CATEGORIES.has(category) && severity === "minor") {
-    return { ok: false, reason: "금융·정부 분야는 경미 불가" }
-  }
-  if (status === "claimed" && severity === "major") {
-    return { ok: false, reason: "해커 주장(claimed) 사고는 중대 불가" }
-  }
-  return {
-    ok: true,
-    value: {
-      severity,
-      category,
-      attack,
-      reasons: [...new Set(reasons)],
-      similar: cleanSimilar,
-    },
   }
 }

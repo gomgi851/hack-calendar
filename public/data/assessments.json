@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:01:30.039Z",
+  "updatedAt": "2026-12-25T09:23:45.664Z",
   "items": {
     "2026-12-25-naver-cloud": {
       "severity": "minor",
@@ -13,7 +13,7 @@
         "2026-12-06-lg-ensol",
         "2026-12-23-kt-cloud"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-25-customs": {
       "severity": "major",
@@ -28,7 +28,7 @@
         "2026-12-25-kdu",
         "2026-12-10-court"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-25-yonsei-2": {
       "severity": "major",
@@ -42,7 +42,7 @@
         "2026-01-12-kyowon",
         "2026-09-18-think-hwangso"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-25-kdu": {
       "severity": "major",
@@ -56,7 +56,7 @@
         "2026-12-04-thinkbig",
         "2026-06-29-kfia"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-24-woongjin": {
       "severity": "minor",
@@ -70,7 +70,7 @@
         "2026-11-13-socar",
         "2026-12-04-thinkbig"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-24-snuh": {
       "severity": "caution",
@@ -86,7 +86,7 @@
         "2026-07-09-cresoty",
         "2026-12-14-hanmi"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-24-kfb": {
       "severity": "major",
@@ -101,7 +101,7 @@
         "2026-10-02-hana-bank",
         "2026-11-27-suhyup-bank"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-24-glowpick": {
       "severity": "major",
@@ -116,7 +116,7 @@
         "2026-12-07-lf-mall",
         "2026-12-23-watcha"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-24-career-net": {
       "severity": "minor",
@@ -130,7 +130,7 @@
         "2026-03-24-catch",
         "2026-12-24-woongjin"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-23-watcha": {
       "severity": "minor",
@@ -144,7 +144,7 @@
         "2026-12-16-smilegate",
         "2026-12-09-soop"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-23-mofa-call": {
       "severity": "caution",
@@ -159,7 +159,7 @@
         "2026-05-24-vol-1365",
         "2026-12-20-khnp"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-23-kt-cloud": {
       "severity": "caution",
@@ -173,7 +173,7 @@
         "2026-11-16-mois-mail",
         "2026-12-09-kg-mobile"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-23-homeplus": {
       "severity": "minor",
@@ -187,7 +187,7 @@
         "2025-12-26-shinsegae",
         "2026-11-13-kb-capital"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-22-niied": {
       "severity": "caution",
@@ -201,7 +201,7 @@
         "2026-09-29-gov24-kids",
         "2026-12-18-mois-ai-lab"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-22-ikea": {
       "severity": "minor",
@@ -215,7 +215,7 @@
         "2026-11-13-socar",
         "2026-12-22-catchtable"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-22-catchtable": {
       "severity": "minor",
@@ -229,7 +229,7 @@
         "2026-12-24-glowpick",
         "2026-12-19-nonghyup-mall"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-21-upstage": {
       "severity": "minor",
@@ -243,7 +243,7 @@
         "2026-12-21-hankyung",
         "2026-09-23-gabia"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-21-hyundai-motor-sec": {
       "severity": "major",
@@ -251,15 +251,14 @@
       "attack": "leak",
       "reasons": [
         "strict-scale-10k",
-        "strict-rrn",
-        "strict-password-cert"
+        "strict-rrn"
       ],
       "similar": [
         "2026-10-03-hyundai-capital",
         "2026-11-21-samsung-sec",
         "2026-11-25-kis-savings"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-21-hankyung": {
       "severity": "minor",
@@ -273,7 +272,7 @@
         "2026-12-19-teps",
         "2026-03-24-catch"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-20-khnp": {
       "severity": "major",
@@ -287,7 +286,7 @@
         "2026-12-23-mofa-call",
         "2026-10-14-drug-safety"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-20-hrdk": {
       "severity": "major",
@@ -301,7 +300,7 @@
         "2026-10-14-drug-safety",
         "2026-11-22-kepco"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-19-teps": {
       "severity": "minor",
@@ -315,7 +314,7 @@
         "2026-03-24-catch",
         "2026-12-21-hankyung"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-19-nonghyup-mall": {
       "severity": "caution",
@@ -329,7 +328,7 @@
         "2026-11-23-hd-robotics",
         "2026-11-13-myrealtrip"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-19-kyobo-paper": {
       "severity": "caution",
@@ -343,7 +342,7 @@
         "2026-11-18-yu",
         "2026-12-19-teps"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-19-kwater": {
       "severity": "major",
@@ -358,7 +357,7 @@
         "2026-12-06-prosecution",
         "2026-12-20-hrdk"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-18-ssi-plus": {
       "severity": "major",
@@ -373,21 +372,21 @@
         "2026-12-18-fsb",
         "2026-12-17-sc-bank"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-18-sabangnet": {
-      "severity": "minor",
+      "severity": "caution",
       "category": "commerce",
       "attack": "leak",
       "reasons": [
-        "general-unknown-plain"
+        "general-sensitive"
       ],
       "similar": [
         "2026-12-22-catchtable",
         "2026-08-28-29cm",
         "2026-11-29-danawa"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-18-myongji-hospital": {
       "severity": "caution",
@@ -401,7 +400,7 @@
         "2026-12-04-trost",
         "2026-12-12-goodoc-dump"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-18-mois-ai-lab": {
       "severity": "caution",
@@ -415,7 +414,7 @@
         "2026-11-16-mois-mail",
         "2025-06-07-nrf"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-18-khu": {
       "severity": "caution",
@@ -429,7 +428,7 @@
         "2026-11-19-jj-univ",
         "2026-12-10-ssu"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-18-hancom-with": {
       "severity": "caution",
@@ -443,7 +442,7 @@
         "2026-11-19-postech",
         "2026-03-24-catch"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-18-fsb": {
       "severity": "caution",
@@ -457,7 +456,7 @@
         "2026-10-04-welcome-savings",
         "2026-10-03-hyundai-capital"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-18-dongsung-pharm": {
       "severity": "caution",
@@ -471,7 +470,7 @@
         "2025-12-28-inha",
         "2026-12-14-hanmi"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-17-woori-bank": {
       "severity": "major",
@@ -485,7 +484,7 @@
         "2026-09-28-bok",
         "2026-10-02-busan-bank"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-17-tmoney-mobility": {
       "severity": "caution",
@@ -499,14 +498,13 @@
         "2026-12-14-hanmi",
         "2026-11-29-danawa"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-17-sc-bank": {
       "severity": "major",
       "category": "finance",
       "attack": "leak",
       "reasons": [
-        "strict-rrn",
         "strict-account-card"
       ],
       "similar": [
@@ -514,7 +512,7 @@
         "2026-10-02-hana-bank",
         "2026-11-27-suhyup-bank"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-17-qanda": {
       "severity": "caution",
@@ -528,7 +526,7 @@
         "2026-10-22-yonsei",
         "2026-11-19-jj-univ"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-16-smilegate": {
       "severity": "minor",
@@ -542,7 +540,7 @@
         "2026-12-23-watcha",
         "2025-03-06-blackyak"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-15-poom": {
       "severity": "caution",
@@ -556,7 +554,7 @@
         "2026-10-26-ticketbay",
         "2026-12-07-lf-mall"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-15-dcb": {
       "severity": "major",
@@ -570,7 +568,7 @@
         "2026-11-05-seoul-volunteer",
         "2026-12-06-prosecution"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-14-k-eta": {
       "severity": "major",
@@ -584,7 +582,7 @@
         "2026-10-14-drug-safety",
         "2026-12-23-mofa-call"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-14-hanmi": {
       "severity": "caution",
@@ -598,7 +596,7 @@
         "2026-07-09-cresoty",
         "2026-12-17-tmoney-mobility"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-13-nice-ict": {
       "severity": "major",
@@ -612,7 +610,7 @@
         "2026-12-08-hyundai-card",
         "2026-12-17-woori-bank"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-12-pulmuone": {
       "severity": "caution",
@@ -626,7 +624,7 @@
         "2025-05-13-dior",
         "2026-12-24-glowpick"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-12-goodoc-dump": {
       "severity": "caution",
@@ -641,7 +639,7 @@
         "2026-12-04-trost",
         "2026-02-10-ksbns"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-11-kia-shop": {
       "severity": "caution",
@@ -655,7 +653,7 @@
         "2026-11-23-kurly",
         "2026-10-19-hollys"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-11-gangnam-unni-2": {
       "severity": "major",
@@ -669,7 +667,7 @@
         "2026-08-28-29cm",
         "2026-12-18-dongsung-pharm"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-11-cu": {
       "severity": "minor",
@@ -683,7 +681,7 @@
         "2026-12-07-lf-mall",
         "2025-03-06-blackyak"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-10-ssu": {
       "severity": "caution",
@@ -697,7 +695,7 @@
         "2026-11-30-keimyung",
         "2026-12-10-seoultech"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-10-seoultech": {
       "severity": "caution",
@@ -711,7 +709,7 @@
         "2026-12-18-khu",
         "2026-10-22-yonsei"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-10-lotte-on": {
       "severity": "major",
@@ -725,7 +723,7 @@
         "2025-09-02-lotte-card",
         "2026-12-23-homeplus"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-10-coway": {
       "severity": "caution",
@@ -739,7 +737,7 @@
         "2026-11-23-kurly",
         "2026-12-09-kcc"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-10-court": {
       "severity": "caution",
@@ -753,7 +751,7 @@
         "2026-12-25-customs",
         "2026-10-14-drug-safety"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-09-tplus": {
       "severity": "minor",
@@ -767,7 +765,7 @@
         "2026-12-23-homeplus",
         "2025-03-06-blackyak"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-09-soop": {
       "severity": "minor",
@@ -781,7 +779,7 @@
         "2026-12-14-k-eta",
         "2026-12-07-kdb"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-09-seoul-health": {
       "severity": "caution",
@@ -795,7 +793,7 @@
         "2026-12-15-dcb",
         "2026-12-20-hrdk"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-09-ksa-school": {
       "severity": "minor",
@@ -809,7 +807,7 @@
         "2026-01-12-kyowon",
         "2026-12-25-yonsei-2"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-09-kcc": {
       "severity": "caution",
@@ -823,36 +821,35 @@
         "2026-11-13-kb-capital",
         "2026-12-10-coway"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-08-payco": {
       "severity": "major",
       "category": "finance",
       "attack": "leak",
       "reasons": [
-        "strict-scale-10k",
-        "strict-password-cert"
+        "strict-scale-10k"
       ],
       "similar": [
         "2025-09-02-lotte-card",
         "2026-10-03-hyundai-capital",
         "2026-12-19-nonghyup-mall"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-08-ksd": {
-      "severity": "caution",
+      "severity": "major",
       "category": "finance",
       "attack": "leak",
       "reasons": [
-        "strict-small-leak"
+        "strict-rrn"
       ],
       "similar": [
         "2026-12-01-hanwha-life",
         "2026-12-21-hyundai-motor-sec",
         "2026-11-21-samsung-sec"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-08-hyundai-card": {
       "severity": "major",
@@ -867,7 +864,7 @@
         "2026-12-13-nice-ict",
         "2026-12-19-nonghyup-mall"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-09-kg-mobile": {
       "severity": "caution",
@@ -881,7 +878,7 @@
         "2026-12-05-freet",
         "2026-11-30-skylife"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-07-lf-mall": {
       "severity": "caution",
@@ -896,7 +893,7 @@
         "2025-02-27-gs-shop",
         "2026-12-24-glowpick"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-07-kdb": {
       "severity": "major",
@@ -911,7 +908,7 @@
         "2026-11-07-mirae-sec",
         "2026-10-13-kfcc"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-06-prosecution": {
       "severity": "major",
@@ -925,21 +922,21 @@
         "2026-12-23-mofa-call",
         "2026-12-20-hrdk"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-06-lg-ensol": {
-      "severity": "caution",
+      "severity": "major",
       "category": "other",
       "attack": "ransomware",
       "reasons": [
-        "general-ransomware"
+        "general-ransom-down"
       ],
       "similar": [
         "2026-12-25-yonsei-2",
         "2025-09-21-asset-managers",
         "2026-12-25-naver-cloud"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-05-freet": {
       "severity": "caution",
@@ -953,7 +950,7 @@
         "2026-12-09-kg-mobile",
         "2025-04-22-skt"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-05-11st": {
       "severity": "minor",
@@ -967,7 +964,7 @@
         "2026-12-07-lf-mall",
         "2025-03-06-blackyak"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-04-trost": {
       "severity": "caution",
@@ -981,22 +978,21 @@
         "2026-12-18-myongji-hospital",
         "2026-12-12-goodoc-dump"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-04-thinkbig": {
       "severity": "caution",
       "category": "education",
       "attack": "leak",
       "reasons": [
-        "general-sensitive",
-        "encrypted-info"
+        "general-sensitive"
       ],
       "similar": [
         "2026-12-24-woongjin",
         "2026-09-29-gov24-kids",
         "2026-12-10-seoultech"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-04-segye": {
       "severity": "minor",
@@ -1010,7 +1006,7 @@
         "2026-03-24-catch",
         "2026-12-24-career-net"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-03-lezhin": {
       "severity": "major",
@@ -1024,7 +1020,7 @@
         "2026-12-18-hancom-with",
         "2026-12-09-kg-mobile"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-02-univ-18": {
       "severity": "caution",
@@ -1038,7 +1034,7 @@
         "2026-12-10-seoultech",
         "2026-11-30-keimyung"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-01-nh-sec": {
       "severity": "caution",
@@ -1052,7 +1048,7 @@
         "2026-12-21-hyundai-motor-sec",
         "2026-10-29-bithumb"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-01-hanwha-life": {
       "severity": "caution",
@@ -1066,7 +1062,7 @@
         "2026-11-13-kb-capital",
         "2026-11-25-kis-savings"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-30-skylife": {
       "severity": "caution",
@@ -1080,7 +1076,7 @@
         "2026-12-09-kg-mobile",
         "2026-11-25-kicc"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-30-krx": {
       "severity": "caution",
@@ -1094,7 +1090,7 @@
         "2026-09-28-bok",
         "2026-10-02-hana-bank"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-30-keimyung": {
       "severity": "caution",
@@ -1108,21 +1104,21 @@
         "2026-12-10-ssu",
         "2026-12-18-khu"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-29-danawa": {
-      "severity": "minor",
+      "severity": "caution",
       "category": "commerce",
       "attack": "leak",
       "reasons": [
-        "general-unknown-plain"
+        "general-sensitive"
       ],
       "similar": [
         "2026-08-28-29cm",
         "2026-12-18-sabangnet",
         "2026-12-17-tmoney-mobility"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-29-sunchang-lib": {
       "severity": "caution",
@@ -1136,7 +1132,7 @@
         "2026-11-28-epost",
         "2026-11-19-jj-univ"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-28-epost": {
       "severity": "major",
@@ -1150,21 +1146,21 @@
         "2026-12-18-mois-ai-lab",
         "2025-06-07-nrf"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-27-suhyup-bank": {
-      "severity": "major",
+      "severity": "caution",
       "category": "finance",
       "attack": "leak",
       "reasons": [
-        "strict-rrn"
+        "strict-small-leak"
       ],
       "similar": [
         "2026-12-24-kfb",
         "2026-10-03-hyundai-capital",
         "2026-10-13-kfcc"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-12-01-donga-univ": {
       "severity": "caution",
@@ -1178,7 +1174,7 @@
         "2026-10-29-pknu",
         "2026-12-02-univ-18"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-26-oliveyoung": {
       "severity": "minor",
@@ -1192,7 +1188,7 @@
         "2026-11-23-kurly",
         "2026-12-11-kia-shop"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-25-kis-savings": {
       "severity": "major",
@@ -1206,7 +1202,7 @@
         "2026-12-18-fsb",
         "2026-10-03-yegaram"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-24-nhn-kcp": {
       "severity": "caution",
@@ -1220,7 +1216,7 @@
         "2026-12-08-payco",
         "2026-12-08-ksd"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-25-kicc": {
       "severity": "caution",
@@ -1234,7 +1230,7 @@
         "2026-11-14-dooray",
         "2026-09-28-bok"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-23-kurly": {
       "severity": "caution",
@@ -1248,7 +1244,7 @@
         "2026-12-10-coway",
         "2026-11-26-oliveyoung"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-23-hd-robotics": {
       "severity": "caution",
@@ -1263,7 +1259,7 @@
         "2026-12-21-hyundai-motor-sec",
         "2026-03-24-catch"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-22-kepco": {
       "severity": "major",
@@ -1279,7 +1275,7 @@
         "2026-12-20-hrdk",
         "2026-12-06-prosecution"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-21-samsung-sec": {
       "severity": "major",
@@ -1295,7 +1291,7 @@
         "2026-10-28-daishin",
         "2026-11-07-mirae-sec"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-19-postech": {
       "severity": "caution",
@@ -1309,7 +1305,7 @@
         "2026-11-16-hansung",
         "2026-10-22-yonsei"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-19-jj-univ": {
       "severity": "major",
@@ -1323,7 +1319,7 @@
         "2026-12-10-ssu",
         "2026-12-18-khu"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-19-hana-savings": {
       "severity": "caution",
@@ -1337,7 +1333,7 @@
         "2026-10-03-yegaram",
         "2026-10-02-hana-bank"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-18-yu": {
       "severity": "caution",
@@ -1351,7 +1347,7 @@
         "2026-12-19-kyobo-paper",
         "2026-12-19-teps"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-16-mois-mail": {
       "severity": "caution",
@@ -1365,7 +1361,7 @@
         "2026-08-20-cert-agency",
         "2026-12-14-k-eta"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-16-hansung": {
       "severity": "caution",
@@ -1380,7 +1376,7 @@
         "2026-11-19-jj-univ",
         "2026-11-19-postech"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-16-chak": {
       "severity": "major",
@@ -1394,7 +1390,7 @@
         "2026-11-22-kepco",
         "2026-12-06-prosecution"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-14-yellow-umbrella": {
       "severity": "major",
@@ -1409,21 +1405,21 @@
         "2026-10-13-kfcc",
         "2026-12-25-customs"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-14-dooray": {
-      "severity": "minor",
+      "severity": "caution",
       "category": "other",
       "attack": "leak",
       "reasons": [
-        "general-unknown-plain"
+        "general-sensitive"
       ],
       "similar": [
         "2026-11-25-kicc",
         "2026-10-29-jinair",
         "2026-12-18-sabangnet"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-13-startup-all": {
       "severity": "major",
@@ -1437,7 +1433,7 @@
         "2026-12-14-k-eta",
         "2026-12-06-prosecution"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-13-socar": {
       "severity": "minor",
@@ -1451,7 +1447,7 @@
         "2025-12-26-shinsegae",
         "2026-11-06-ssg"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-13-myrealtrip": {
       "severity": "caution",
@@ -1465,7 +1461,7 @@
         "2026-10-30-gmarket",
         "2026-08-28-29cm"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-13-kb-capital": {
       "severity": "caution",
@@ -1479,7 +1475,7 @@
         "2026-10-14-kdb-capital",
         "2026-10-03-hyundai-capital"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-12-multicampus": {
       "severity": "caution",
@@ -1493,7 +1489,7 @@
         "2025-12-26-shinsegae",
         "2026-12-24-woongjin"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-08-sm-ent": {
       "severity": "caution",
@@ -1507,7 +1503,7 @@
         "2026-10-30-hanwha-systems",
         "2026-12-21-hankyung"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-07-mirae-sec": {
       "severity": "major",
@@ -1522,7 +1518,7 @@
         "2026-12-07-kdb",
         "2026-10-28-daishin"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-06-ssg": {
       "severity": "minor",
@@ -1536,7 +1532,7 @@
         "2026-11-13-myrealtrip",
         "2026-10-30-gmarket"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-06-hanpass": {
       "severity": "major",
@@ -1550,7 +1546,7 @@
         "2026-12-01-hanwha-life",
         "2025-04-23-ks-job"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-05-seoul-volunteer": {
       "severity": "major",
@@ -1564,7 +1560,7 @@
         "2026-05-24-vol-1365",
         "2026-12-15-dcb"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-02-hybe": {
       "severity": "caution",
@@ -1578,13 +1574,14 @@
         "2026-10-30-hanwha-systems",
         "2025-04-23-ks-job"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-11-01-moin": {
       "severity": "major",
       "category": "finance",
       "attack": "leak",
       "reasons": [
+        "strict-rrn",
         "strict-account-card"
       ],
       "similar": [
@@ -1592,7 +1589,7 @@
         "2026-11-06-hanpass",
         "2025-09-02-lotte-card"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-30-hanwha-systems": {
       "severity": "minor",
@@ -1606,7 +1603,7 @@
         "2026-11-02-hybe",
         "2026-03-24-catch"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-30-gmarket": {
       "severity": "caution",
@@ -1620,35 +1617,35 @@
         "2026-12-18-sabangnet",
         "2026-11-14-dooray"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-29-sk-planet": {
-      "severity": "minor",
+      "severity": "caution",
       "category": "commerce",
       "attack": "leak",
       "reasons": [
-        "general-unknown-plain"
+        "general-sensitive"
       ],
       "similar": [
         "2026-11-06-ssg",
         "2026-10-04-welcome-savings",
         "2026-10-25-giftiel"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-29-pknu": {
-      "severity": "minor",
+      "severity": "caution",
       "category": "education",
       "attack": "leak",
       "reasons": [
-        "general-small-contact"
+        "general-sensitive"
       ],
       "similar": [
         "2026-10-22-yonsei",
         "2026-12-10-seoultech",
         "2026-12-10-ssu"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-29-jinair": {
       "severity": "minor",
@@ -1662,7 +1659,7 @@
         "2026-11-14-dooray",
         "2026-12-21-hankyung"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-29-bithumb": {
       "severity": "caution",
@@ -1676,7 +1673,7 @@
         "2026-12-01-nh-sec",
         "2026-10-16-gopax"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-28-onda": {
       "severity": "minor",
@@ -1690,7 +1687,7 @@
         "2026-11-14-dooray",
         "2026-11-13-socar"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-28-daishin": {
       "severity": "major",
@@ -1705,7 +1702,7 @@
         "2026-11-07-mirae-sec",
         "2026-12-21-hyundai-motor-sec"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-26-ticketbay": {
       "severity": "caution",
@@ -1719,7 +1716,7 @@
         "2026-12-12-pulmuone",
         "2026-12-07-lf-mall"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-26-mirae-life": {
       "severity": "caution",
@@ -1733,7 +1730,7 @@
         "2026-12-25-yonsei-2",
         "2026-11-07-mirae-sec"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-25-giftiel": {
       "severity": "major",
@@ -1747,7 +1744,7 @@
         "2026-10-29-sk-planet",
         "2026-11-13-kb-capital"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-23-korean-air-pnr": {
       "severity": "caution",
@@ -1761,7 +1758,7 @@
         "2026-10-29-jinair",
         "2025-11-20-coupang"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-22-yonsei": {
       "severity": "caution",
@@ -1775,7 +1772,7 @@
         "2026-11-12-multicampus",
         "2026-12-25-yonsei-2"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-21-nolbal": {
       "severity": "caution",
@@ -1789,7 +1786,7 @@
         "2026-12-21-hankyung",
         "2026-12-16-smilegate"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-19-hollys": {
       "severity": "major",
@@ -1803,7 +1800,7 @@
         "2026-12-22-ikea",
         "2026-11-23-kurly"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-16-gopax": {
       "severity": "caution",
@@ -1817,7 +1814,7 @@
         "2026-10-29-bithumb",
         "2026-12-01-nh-sec"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-14-kdb-capital": {
       "severity": "major",
@@ -1831,21 +1828,21 @@
         "2026-10-03-hyundai-capital",
         "2026-10-13-kfcc"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-14-drug-safety": {
-      "severity": "caution",
+      "severity": "major",
       "category": "government",
       "attack": "leak",
       "reasons": [
-        "strict-small-leak"
+        "strict-medical"
       ],
       "similar": [
         "2026-12-20-hrdk",
         "2026-12-14-k-eta",
         "2026-12-06-prosecution"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-13-malgnsoft": {
       "severity": "major",
@@ -1859,7 +1856,7 @@
         "2026-09-29-gov24-kids",
         "2026-06-29-kfia"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-13-kfcc": {
       "severity": "major",
@@ -1873,7 +1870,7 @@
         "2026-12-24-kfb",
         "2026-10-03-hyundai-capital"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-04-welcome-savings": {
       "severity": "caution",
@@ -1887,7 +1884,7 @@
         "2026-11-25-kis-savings",
         "2026-10-03-yegaram"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-03-yegaram": {
       "severity": "major",
@@ -1901,7 +1898,7 @@
         "2026-10-04-welcome-savings",
         "2026-11-19-hana-savings"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-03-hyundai-capital": {
       "severity": "major",
@@ -1915,7 +1912,7 @@
         "2026-12-24-kfb",
         "2026-12-21-hyundai-motor-sec"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-02-hana-bank": {
       "severity": "major",
@@ -1929,7 +1926,7 @@
         "2026-12-24-kfb",
         "2026-12-17-sc-bank"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-10-02-busan-bank": {
       "severity": "caution",
@@ -1943,7 +1940,21 @@
         "2026-12-17-woori-bank",
         "2026-11-25-kis-savings"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-09-30-small-hospitals-ransomware": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "similar": [
+        "2026-07-24-military-hospitals",
+        "2026-09-23-boryung-cordblood",
+        "2026-12-18-dongsung-pharm"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-09-29-gov24-kids": {
       "severity": "major",
@@ -1957,7 +1968,36 @@
         "2026-10-13-malgnsoft",
         "2026-12-25-customs"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-09-29-canon-academy": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-06-08-st-unitas",
+        "2026-09-23-seolhaeone",
+        "2026-06-11-fastcampus"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-26-parnas-hotel": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-08-26-mecross",
+        "2026-09-09-mewpot",
+        "2026-12-21-hankyung"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-09-28-bok": {
       "severity": "caution",
@@ -1971,7 +2011,22 @@
         "2026-11-13-kb-capital",
         "2026-11-25-kis-savings"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-09-23-febc": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain",
+        "negated-info"
+      ],
+      "similar": [
+        "2026-09-06-koem-payments",
+        "2026-04-06-changeok-tteok",
+        "2026-09-23-seolhaeone"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-09-23-gabia": {
       "severity": "minor",
@@ -1985,7 +2040,78 @@
         "2026-11-02-hybe",
         "2026-12-23-homeplus"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-09-23-seolhaeone": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-06-06-cu-post",
+        "2026-09-09-mewpot",
+        "2026-06-08-st-unitas"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-23-kscs": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2026-08-18-sseda-academy",
+        "2026-08-18-sischool",
+        "2026-08-18-cheongdam-u"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-23-boryung-cordblood": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "ransomware",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-09-09-gojin-motors",
+        "2026-09-23-febc",
+        "2026-12-18-dongsung-pharm"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-20-lookpin": {
+      "severity": "major",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2026-08-18-sischool",
+        "2026-08-18-cheongdam-u",
+        "2026-05-11-soomgo"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-21-haneul-edu": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-09-18-think-hwangso",
+        "2026-07-20-knda",
+        "2026-12-09-ksa-school"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-09-18-think-hwangso": {
       "severity": "minor",
@@ -1999,7 +2125,179 @@
         "2026-12-25-yonsei-2",
         "2026-10-22-yonsei"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-09-17-klid": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-08-07-iitp",
+        "2026-11-16-mois-mail",
+        "2026-07-24-daejin-univ"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-17-kakaogames": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact",
+        "negated-info"
+      ],
+      "similar": [
+        "2026-10-14-kdb-capital",
+        "2026-09-20-lookpin",
+        "2026-08-07-iitp"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-17-etomato": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "intrusion",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-09-23-seolhaeone",
+        "2026-06-08-st-unitas",
+        "2026-06-06-cu-post"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-16-liveklass": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain",
+        "negated-info"
+      ],
+      "similar": [
+        "2026-11-18-yu",
+        "2026-07-24-daejin-univ",
+        "2026-06-08-st-unitas"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-16-dcent-wallet": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "theft",
+      "reasons": [
+        "strict-password-cert"
+      ],
+      "similar": [
+        "2026-06-03-tving",
+        "2025-11-27-upbit",
+        "2026-04-08-actionpower"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-12-hyundai-supplier": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "similar": [
+        "2026-06-06-cu-post",
+        "2026-06-15-daechang-solution",
+        "2026-07-09-kakaostyle"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-10-incheon-city": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-08-07-iitp",
+        "2026-12-19-kwater",
+        "2026-12-06-prosecution"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-09-tosspayments": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-account-card",
+        "strict-password-cert"
+      ],
+      "similar": [
+        "2026-09-06-koem-payments",
+        "2025-09-02-lotte-card",
+        "2026-12-08-payco"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-09-mewpot": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-09-23-seolhaeone",
+        "2026-12-21-hankyung",
+        "2026-07-24-daejin-univ"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-09-gojin-motors": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "similar": [
+        "2026-07-08-sejong-hospital",
+        "2026-09-23-seolhaeone",
+        "2026-09-23-febc"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-07-hwahae": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-06-06-cu-post",
+        "2026-04-06-changeok-tteok",
+        "2026-08-26-mecross"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-07-gangnam-unni": {
+      "severity": "major",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-10k-sensitive"
+      ],
+      "similar": [
+        "2026-12-11-gangnam-unni-2",
+        "2026-09-07-hwahae",
+        "2026-08-26-daehang-hospital"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-09-06-weverse": {
       "severity": "caution",
@@ -2013,7 +2311,51 @@
         "2026-12-03-lezhin",
         "2025-02-27-gs-shop"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-09-06-koem-payments": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-account-card",
+        "strict-password-cert"
+      ],
+      "similar": [
+        "2026-09-23-febc",
+        "2026-09-09-tosspayments",
+        "2026-04-06-changeok-tteok"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-01-sk-innovation": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain",
+        "negated-info"
+      ],
+      "similar": [
+        "2026-11-13-socar",
+        "2026-09-01-lotte-chemical",
+        "2026-11-08-sm-ent"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-09-01-lotte-chemical": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-09-01-sk-innovation",
+        "2026-09-23-seolhaeone",
+        "2026-08-23-solmoro-cc"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-08-28-29cm": {
       "severity": "caution",
@@ -2027,7 +2369,22 @@
         "2026-11-29-danawa",
         "2026-12-11-cu"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-08-27-air-liquide-korea": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2026-06-29-doosan-bobcat",
+        "2026-03-07-hyundai-elevator",
+        "2026-06-11-vitech-system"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-08-26-calt": {
       "severity": "minor",
@@ -2041,7 +2398,35 @@
         "2026-09-18-think-hwangso",
         "2026-12-21-hankyung"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-08-26-mecross": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-06-06-cu-post",
+        "2026-09-07-hwahae",
+        "2026-09-26-parnas-hotel"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-08-26-daehang-hospital": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-24-snuh",
+        "2026-05-21-wonjin-plastic",
+        "2026-09-07-gangnam-unni"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-08-21-jls": {
       "severity": "caution",
@@ -2056,7 +2441,7 @@
         "2026-06-11-fastcampus",
         "2026-11-18-yu"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-08-20-cert-agency": {
       "severity": "minor",
@@ -2070,7 +2455,21 @@
         "2026-10-13-malgnsoft",
         "2026-09-29-gov24-kids"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-08-19-geto-ddos": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "ddos",
+      "reasons": [
+        "ddos-unknown"
+      ],
+      "similar": [
+        "2026-04-17-mofa",
+        "2026-09-17-etomato",
+        "2026-08-14-paichai-ddos"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-08-23-fly": {
       "severity": "caution",
@@ -2084,7 +2483,67 @@
         "2026-11-28-epost",
         "2026-12-03-lezhin"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-08-18-sseda-academy": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2026-08-18-cheongdam-u",
+        "2026-08-18-sischool",
+        "2026-09-23-kscs"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-08-18-sischool": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "claimed-cap",
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2026-08-18-sseda-academy",
+        "2026-08-18-cheongdam-u",
+        "2026-09-23-kscs"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-08-18-higen-rnm": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "similar": [
+        "2026-04-08-actionpower",
+        "2026-06-29-doosan-bobcat",
+        "2026-06-11-vitech-system"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-08-18-cheongdam-u": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k",
+        "encrypted-info",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2026-08-18-sseda-academy",
+        "2026-08-18-sischool",
+        "2026-09-20-lookpin"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-08-16-sogang": {
       "severity": "caution",
@@ -2098,7 +2557,64 @@
         "2026-12-10-ssu",
         "2026-10-22-yonsei"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-08-14-paichai-ddos": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "ddos",
+      "reasons": [
+        "ddos-unknown"
+      ],
+      "similar": [
+        "2026-09-16-liveklass",
+        "2026-04-17-mofa",
+        "2026-12-25-yonsei-2"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-08-23-solmoro-cc": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-09-23-seolhaeone",
+        "2026-12-21-hankyung",
+        "2026-09-01-lotte-chemical"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-08-07-iitp": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-password-cert"
+      ],
+      "similar": [
+        "2026-06-08-st-unitas",
+        "2026-09-17-klid",
+        "2026-09-23-seolhaeone"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-08-07-dpk-bluewave": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-09-23-seolhaeone",
+        "2026-04-18-leeandlee-cc",
+        "2026-06-08-st-unitas"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-07-28-wemix-usd": {
       "severity": "major",
@@ -2112,7 +2628,7 @@
         "2025-11-27-upbit",
         "2026-10-29-bithumb"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-07-26-chaevi": {
       "severity": "caution",
@@ -2126,7 +2642,65 @@
         "2026-10-28-daishin",
         "2026-10-19-hollys"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-07-24-military-hospitals": {
+      "severity": "major",
+      "category": "government",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-medical"
+      ],
+      "similar": [
+        "2026-09-30-small-hospitals-ransomware",
+        "2026-09-23-febc",
+        "2026-07-08-sejong-hospital"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-07-24-daejin-univ": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain",
+        "negated-info"
+      ],
+      "similar": [
+        "2026-09-23-seolhaeone",
+        "2026-09-16-liveklass",
+        "2026-11-18-yu"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-07-20-knda": {
+      "severity": "major",
+      "category": "government",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-09-21-haneul-edu",
+        "2026-12-09-ksa-school",
+        "2026-11-16-mois-mail"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-07-11-newsystock": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution",
+        "negated-info"
+      ],
+      "similar": [
+        "2026-09-29-canon-academy",
+        "2026-12-19-nonghyup-mall",
+        "2026-11-25-kis-savings"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-07-09-cresoty": {
       "severity": "caution",
@@ -2140,7 +2714,64 @@
         "2026-12-24-snuh",
         "2026-12-18-dongsung-pharm"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-07-09-kakaostyle": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-06-06-cu-post",
+        "2026-04-06-changeok-tteok",
+        "2026-09-12-hyundai-supplier"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-07-08-sejong-hospital": {
+      "severity": "minor",
+      "category": "medical",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-09-23-febc",
+        "2026-09-23-seolhaeone",
+        "2026-05-21-wonjin-plastic"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-06-30-embrain-panelpower": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "intrusion",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-06-06-cu-post",
+        "2026-08-26-mecross",
+        "2026-09-17-etomato"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-06-29-doosan-bobcat": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-sensitive",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2026-03-07-hyundai-elevator",
+        "2026-06-17-comico",
+        "2026-06-15-daechang-solution"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-06-29-kfia": {
       "severity": "caution",
@@ -2154,7 +2785,65 @@
         "2025-09-21-asset-managers",
         "2026-03-24-catch"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-06-18-modu-startup": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-06-06-cu-post",
+        "2026-11-13-startup-all",
+        "2026-12-20-hrdk"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-06-17-comico": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "ransomware",
+      "reasons": [
+        "general-sensitive",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2026-06-29-doosan-bobcat",
+        "2026-04-13-joycity",
+        "2026-04-09-kukje-pharm"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-06-15-daechang-solution": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2026-06-29-doosan-bobcat",
+        "2026-03-07-hyundai-elevator",
+        "2026-04-13-joycity"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-06-14-mukkebi": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-04-06-changeok-tteok",
+        "2026-05-11-soomgo",
+        "2026-12-18-sabangnet"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-06-11-fastcampus": {
       "severity": "caution",
@@ -2169,7 +2858,65 @@
         "2026-11-12-multicampus",
         "2026-12-19-kyobo-paper"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-06-11-vitech-system": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "similar": [
+        "2026-08-18-higen-rnm",
+        "2025-09-21-asset-managers",
+        "2026-06-29-doosan-bobcat"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-06-08-st-unitas": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-09-29-canon-academy",
+        "2026-09-23-seolhaeone",
+        "2026-06-03-tving"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-06-06-cu-post": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-09-23-seolhaeone",
+        "2026-09-07-hwahae",
+        "2026-04-06-changeok-tteok"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-06-03-tving": {
+      "severity": "major",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2026-04-18-leeandlee-cc",
+        "2026-06-08-st-unitas",
+        "2026-09-23-seolhaeone"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-05-24-vol-1365": {
       "severity": "caution",
@@ -2183,7 +2930,232 @@
         "2026-12-18-mois-ai-lab",
         "2026-11-05-seoul-volunteer"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
+    },
+    "2026-05-21-wonjin-plastic": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-07-08-sejong-hospital",
+        "2026-08-26-daehang-hospital",
+        "2026-12-12-goodoc-dump"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-05-19-518-foundation": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "ddos",
+      "reasons": [
+        "ddos-unknown"
+      ],
+      "similar": [
+        "2026-08-26-calt",
+        "2026-04-17-mofa",
+        "2026-08-14-paichai-ddos"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-05-12-zara-korea": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-09-20-lookpin",
+        "2026-09-12-hyundai-supplier",
+        "2026-05-11-soomgo"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-05-11-soomgo": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "intrusion",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-04-06-changeok-tteok",
+        "2026-12-19-nonghyup-mall",
+        "2026-09-20-lookpin"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-05-06-mod-korea": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2026-06-29-doosan-bobcat",
+        "2026-12-18-mois-ai-lab",
+        "2026-05-11-soomgo"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-29-nextstudy": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-09-21-haneul-edu",
+        "2026-12-09-ksa-school",
+        "2026-06-08-st-unitas"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-23-duo": {
+      "severity": "major",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-10k-sensitive"
+      ],
+      "similar": [
+        "2026-04-18-leeandlee-cc",
+        "2026-03-24-catch",
+        "2026-08-07-dpk-bluewave"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-22-kosi": {
+      "severity": "major",
+      "category": "government",
+      "attack": "ransomware",
+      "reasons": [
+        "strict-ransom-down"
+      ],
+      "similar": [
+        "2026-09-09-gojin-motors",
+        "2026-06-11-vitech-system",
+        "2026-12-18-dongsung-pharm"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-18-leeandlee-cc": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-08-23-solmoro-cc",
+        "2026-04-23-duo",
+        "2026-06-03-tving"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-17-mofa": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "ddos",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-08-19-geto-ddos",
+        "2026-08-14-paichai-ddos",
+        "2026-05-19-518-foundation"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-14-hyundai-pharm": {
+      "severity": "major",
+      "category": "medical",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransom-down"
+      ],
+      "similar": [
+        "2026-04-09-kukje-pharm",
+        "2026-09-23-boryung-cordblood",
+        "2025-07-14-sgi"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-13-joycity": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "ransomware",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-04-09-kukje-pharm",
+        "2026-06-17-comico",
+        "2026-08-18-higen-rnm"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-09-sk-innovation-es": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-09-01-sk-innovation",
+        "2026-04-23-duo",
+        "2026-08-26-mecross"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-09-kukje-pharm": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "similar": [
+        "2026-04-13-joycity",
+        "2026-06-17-comico",
+        "2026-06-29-doosan-bobcat"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-08-actionpower": {
+      "severity": "major",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransom-down"
+      ],
+      "similar": [
+        "2026-06-29-doosan-bobcat",
+        "2026-08-18-higen-rnm",
+        "2026-03-07-hyundai-elevator"
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-04-06-changeok-tteok": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-09-23-febc",
+        "2026-09-07-hwahae",
+        "2026-06-06-cu-post"
+      ],
+      "by": "gemini-decision-2"
     },
     "2026-03-24-catch": {
       "severity": "minor",
@@ -2197,7 +3169,7 @@
         "2026-12-21-hankyung",
         "2025-03-06-blackyak"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-03-07-hyundai-elevator": {
       "severity": "caution",
@@ -2212,7 +3184,7 @@
         "2026-12-18-dongsung-pharm",
         "2025-09-21-asset-managers"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-02-10-ksbns": {
       "severity": "caution",
@@ -2226,7 +3198,7 @@
         "2026-11-23-hd-robotics",
         "2026-12-14-hanmi"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2026-01-12-kyowon": {
       "severity": "major",
@@ -2240,7 +3212,7 @@
         "2025-08-18-welcome-group",
         "2025-12-28-inha"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-12-29-korean-air-staff": {
       "severity": "major",
@@ -2254,7 +3226,7 @@
         "2026-12-09-kcc",
         "2026-11-08-sm-ent"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-12-28-inha": {
       "severity": "major",
@@ -2268,7 +3240,7 @@
         "2026-01-12-kyowon",
         "2026-11-18-yu"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-12-26-shinsegae": {
       "severity": "caution",
@@ -2282,7 +3254,7 @@
         "2026-11-13-socar",
         "2026-11-12-multicampus"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-11-27-upbit": {
       "severity": "major",
@@ -2296,7 +3268,7 @@
         "2026-10-29-bithumb",
         "2026-07-28-wemix-usd"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-11-20-coupang": {
       "severity": "major",
@@ -2310,7 +3282,7 @@
         "2026-12-24-glowpick",
         "2026-08-23-fly"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-10-17-onnara": {
       "severity": "major",
@@ -2324,7 +3296,7 @@
         "2026-11-16-mois-mail",
         "2025-06-07-nrf"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-09-21-asset-managers": {
       "severity": "caution",
@@ -2338,7 +3310,7 @@
         "2025-07-14-sgi",
         "2026-06-29-kfia"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-09-11-kt-femto": {
       "severity": "caution",
@@ -2352,7 +3324,7 @@
         "2026-11-30-krx",
         "2025-04-22-skt"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-09-02-lotte-card": {
       "severity": "major",
@@ -2368,7 +3340,7 @@
         "2026-11-22-kepco",
         "2026-12-10-lotte-on"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-08-18-welcome-group": {
       "severity": "caution",
@@ -2382,21 +3354,21 @@
         "2026-01-12-kyowon",
         "2025-09-21-asset-managers"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-08-11-yes24-2": {
-      "severity": "caution",
+      "severity": "major",
       "category": "commerce",
       "attack": "ransomware",
       "reasons": [
-        "general-ransomware"
+        "general-ransom-down"
       ],
       "similar": [
         "2025-06-09-yes24",
         "2026-12-25-yonsei-2",
         "2025-07-14-sgi"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-07-14-sgi": {
       "severity": "major",
@@ -2410,7 +3382,7 @@
         "2025-09-21-asset-managers",
         "2025-08-11-yes24-2"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-06-09-yes24": {
       "severity": "major",
@@ -2424,7 +3396,7 @@
         "2025-07-14-sgi",
         "2025-08-18-welcome-group"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-06-07-nrf": {
       "severity": "major",
@@ -2438,7 +3410,7 @@
         "2026-11-28-epost",
         "2025-04-22-skt"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-05-28-tiffany": {
       "severity": "minor",
@@ -2452,7 +3424,7 @@
         "2026-12-23-homeplus",
         "2026-11-25-kicc"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-05-13-dior": {
       "severity": "major",
@@ -2466,7 +3438,7 @@
         "2026-11-23-kurly",
         "2026-10-25-giftiel"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-05-02-albamon": {
       "severity": "caution",
@@ -2480,7 +3452,7 @@
         "2026-09-23-gabia",
         "2026-10-29-jinair"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-04-23-ks-job": {
       "severity": "caution",
@@ -2494,7 +3466,7 @@
         "2026-11-02-hybe",
         "2026-12-21-hankyung"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-04-22-skt": {
       "severity": "major",
@@ -2508,7 +3480,7 @@
         "2026-11-30-skylife",
         "2025-06-07-nrf"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-03-06-blackyak": {
       "severity": "caution",
@@ -2522,7 +3494,7 @@
         "2026-11-13-kb-capital",
         "2026-12-23-homeplus"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-03-04-wemix": {
       "severity": "major",
@@ -2536,7 +3508,7 @@
         "2026-07-28-wemix-usd",
         "2026-11-21-samsung-sec"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-02-27-gs-shop": {
       "severity": "major",
@@ -2550,7 +3522,7 @@
         "2026-12-07-lf-mall",
         "2026-12-12-pulmuone"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2025-01-07-gs25": {
       "severity": "caution",
@@ -2564,7 +3536,7 @@
         "2026-12-24-glowpick",
         "2026-11-23-kurly"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "010dbd201783fd03aab2": {
       "severity": "major",
@@ -2578,7 +3550,7 @@
         "2026-12-14-k-eta",
         "2026-05-24-vol-1365"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "40185a09f5556db8253d": {
       "severity": "minor",
@@ -2592,7 +3564,7 @@
         "2026-12-09-ksa-school",
         "2026-09-18-think-hwangso"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "fa59518e25511e3dd806": {
       "severity": "major",
@@ -2606,7 +3578,7 @@
         "2025-12-28-inha",
         "2026-01-12-kyowon"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "30ff74450bdc9676bb45": {
       "severity": "caution",
@@ -2621,7 +3593,7 @@
         "2025-09-21-asset-managers",
         "2025-06-09-yes24"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "69dadb03f9ca3d2a640e": {
       "severity": "major",
@@ -2635,7 +3607,7 @@
         "2026-10-13-malgnsoft",
         "2026-06-29-kfia"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "2b87dd4797920ae2f29c": {
       "severity": "caution",
@@ -2649,7 +3621,7 @@
         "2026-12-18-dongsung-pharm",
         "2026-12-24-career-net"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "bd865776f4e6c1f37b50": {
       "severity": "caution",
@@ -2663,7 +3635,7 @@
         "2026-12-14-hanmi",
         "2026-12-18-myongji-hospital"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "8b7f30a1108ea2fe424f": {
       "severity": "caution",
@@ -2677,7 +3649,7 @@
         "2026-10-22-yonsei",
         "2026-11-19-jj-univ"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "626ebadd68d630c34772": {
       "severity": "major",
@@ -2692,7 +3664,7 @@
         "2026-10-03-hyundai-capital",
         "2026-11-27-suhyup-bank"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "a6dd348bcd1bb308827d": {
       "severity": "major",
@@ -2706,7 +3678,7 @@
         "2025-09-02-lotte-card",
         "2026-10-03-hyundai-capital"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "bab9bcf40128038241c9": {
       "severity": "minor",
@@ -2720,7 +3692,7 @@
         "2026-12-24-glowpick",
         "2026-12-09-soop"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "477afdb64e3a1909228b": {
       "severity": "minor",
@@ -2734,7 +3706,7 @@
         "2026-11-23-kurly",
         "2026-12-10-lotte-on"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "a4ff8f1170a3f6b820d5": {
       "severity": "caution",
@@ -2748,13 +3720,14 @@
         "2026-10-26-mirae-life",
         "2026-12-18-fsb"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "e8a14c3156b4c8536aab": {
       "severity": "major",
       "category": "finance",
       "attack": "leak",
       "reasons": [
+        "strict-medical",
         "strict-account-card"
       ],
       "similar": [
@@ -2762,7 +3735,7 @@
         "2025-09-02-lotte-card",
         "2026-12-14-hanmi"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "d14da05b690b67925e72": {
       "severity": "major",
@@ -2776,7 +3749,7 @@
         "2026-12-24-snuh",
         "2026-12-18-fsb"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "5e9adaf1e999cdbccb99": {
       "severity": "minor",
@@ -2790,7 +3763,7 @@
         "2026-12-22-ikea",
         "2025-04-23-ks-job"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "e65188f51df65185f248": {
       "severity": "caution",
@@ -2805,7 +3778,7 @@
         "2025-09-21-asset-managers",
         "2026-12-24-career-net"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     },
     "750f473fd3a332e57fb9": {
       "severity": "caution",
@@ -2819,7 +3792,7 @@
         "2026-11-18-yu",
         "2026-06-11-fastcampus"
       ],
-      "by": "rule"
+      "by": "gemini-decision-2"
     }
   },
   "criteria": {
@@ -2842,6 +3815,10 @@
     "strict-password-cert": {
       "label": "비밀번호·인증서 유출",
       "text": "금융 또는 정부·공공 기관에서 비밀번호, 공동인증서, 공인인증서 등 인증 정보가 유출된 경우 중대로 분류한다."
+    },
+    "strict-medical": {
+      "label": "의료·건강정보 유출",
+      "text": "금융 또는 정부·공공 기관에서 진료·처방·건강 등 의료정보가 유출된 경우 중대로 분류한다."
     },
     "strict-ransom-down": {
       "label": "랜섬웨어 업무 중단",
@@ -2906,6 +3883,10 @@
     "encrypted-info": {
       "label": "암호화된 정보",
       "text": "유출된 민감정보가 암호화되어 있고 복호화 키가 안전하다면 위험도를 낮춰 고려한다."
+    },
+    "ddos-unknown": {
+      "label": "규모 미공개 디도스",
+      "text": "피해 규모가 공개되지 않고 장기간 서비스 마비가 확인되지 않은 디도스(DDoS) 공격은 경미로 분류한다."
     }
   }
 }

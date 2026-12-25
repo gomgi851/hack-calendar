@@ -86,7 +86,7 @@ export function merge(items, now) {
     titles.push(key)
     urls.add(item.url)
     output.push(item)
-    if (output.length === 1500) break
+    if (output.length === 5000) break
   }
   return output
 }

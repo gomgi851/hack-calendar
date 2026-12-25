@@ -1,8 +1,8 @@
 import { readFile } from "node:fs/promises"
 import { describe, expect, it, vi } from "vitest"
 import { buildOutput } from "../rag/classify.mjs"
-import { classifyWithGemini } from "../rag/llm.mjs"
-import { analyzeText, assessByRule, extractAffected, validateAssessment } from "../rag/rules.mjs"
+import { QUESTIONS, readFacts } from "../rag/facts.mjs"
+import { analyzeText, assessByRule, extractAffected } from "../rag/rules.mjs"
 import { buildBm25, createHybridIndex, incidentToText } from "../rag/search.mjs"
 
 const criteria = JSON.parse(await readFile(new URL("../rag/criteria.json", import.meta.url), "utf8"))
@@ -86,67 +86,6 @@ describe("RAG 규칙 및 안전장치", () => {
     expect(res.reasons).toContain("claimed-cap")
   })
 
-  it("잘못된 LLM 응답(미검색 기준, 금융 경미, claimed 중대, 스키마 오류)을 폐기한다", async () => {
-    const base = {
-      status: "confirmed",
-      retrievedCriteriaIds: ["strict-scale-10k", "strict-default-caution"],
-      validIncidentIds: ["2026-12-25-customs"],
-      selfId: "2026-12-25-self",
-    }
-
-    expect(
-      validateAssessment(
-        { severity: "major", category: "finance", attack: "leak", reasons: ["hallucinated-id"], similar: [] },
-        base,
-      ).ok,
-    ).toBe(false)
-
-    expect(
-      validateAssessment(
-        { severity: "minor", category: "finance", attack: "leak", reasons: ["strict-default-caution"], similar: [] },
-        base,
-      ).ok,
-    ).toBe(false)
-
-    expect(
-      validateAssessment(
-        { severity: "major", category: "commerce", attack: "leak", reasons: ["strict-scale-10k"], similar: [] },
-        { ...base, status: "claimed" },
-      ).ok,
-    ).toBe(false)
-
-    const fakeFetch = vi.fn(async () =>
-      Response.json({
-        candidates: [
-          {
-            content: {
-              parts: [
-                {
-                  text: JSON.stringify({
-                    severity: "minor",
-                    category: "government",
-                    attack: "leak",
-                    reasons: ["strict-default-caution"],
-                    similar: [],
-                  }),
-                },
-              ],
-            },
-          },
-        ],
-      }),
-    )
-    const llmRes = await classifyWithGemini({
-      apiKey: "dummy-key",
-      item: { org: "기관", category: "government", attack: "leak", status: "confirmed", title: "테스트", summary: "" },
-      retrievedCriteria: criteria.filter(c => c.id === "strict-default-caution"),
-      similarIncidents: [{ id: "2026-12-25-customs", org: "관세청", category: "government", attack: "leak", status: "investigating", title: "유출", summary: "" }],
-      fetchImpl: fakeFetch,
-    })
-    expect(llmRes.ok).toBe(false)
-    expect(llmRes.reason).toContain("경미 불가")
-  })
-
   it("검색 결과에서 자기 자신(excludeId)을 제외한다", async () => {
     const docs = [
       { id: "a", text: incidentToText({ org: "관세청", category: "government", attack: "leak", status: "investigating", affected: { count: 860000, unit: "명" }, title: "세관신고 웹 86만 명 유출", summary: "여권번호 일부 유출" }) },
@@ -177,5 +116,68 @@ describe("RAG 규칙 및 안전장치", () => {
     expect(extractAffected("AI 학습 콴다 11만5000여명 개인정보 추가 유출")).toEqual({ count: 115000, unit: "명" })
     expect(extractAffected("은행연합회 해킹 대출모집인 5만9천여 명 유출")).toEqual({ count: 59000, unit: "명" })
     expect(extractAffected("왓챠 694명 개인정보 유출")).toEqual({ count: 694, unit: "명" })
+  })
+
+  it("규모 미공개 디도스는 경미로, 랜섬웨어 시스템 차단은 중대로 분류한다", () => {
+    const ddos = assessByRule(
+      {
+        org: "테스트몰",
+        category: "commerce",
+        attack: "ddos",
+        status: "confirmed",
+        affected: null,
+        title: "쇼핑몰 디도스 공격",
+        summary: "일시적 접속 지연이 발생했으나 피해 규모는 미공개다.",
+      },
+      criteria,
+    )
+    expect(ddos.severity).toBe("minor")
+    expect(ddos.reasons).toContain("ddos-unknown")
+
+    const ransomBlock = assessByRule(
+      {
+        org: "테스트기업",
+        category: "other",
+        attack: "ransomware",
+        status: "confirmed",
+        affected: null,
+        title: "사이버 공격으로 시스템 차단",
+        summary: "랜섬웨어 공격을 받아 시스템을 긴급 차단하고 복구 중이다.",
+      },
+      criteria,
+    )
+    expect(ransomBlock.severity).toBe("major")
+    expect(ransomBlock.reasons).toContain("general-ransom-down")
+  })
+})
+
+describe("모델이 읽은 사실", () => {
+  const item = { org: "테스트", category: "other", attack: "leak", status: "confirmed", affected: null, title: "정보 유출", summary: "" }
+  const reply = (yes) => Response.json({ answers: Object.fromEntries(Object.keys(QUESTIONS).map((id) => [id, { type: "noul", noul: yes.includes(id) ? 0.97 : 0.02 }])) })
+  const opts = (fetchImpl, more) => ({ apiKey: "dummy-key", fetchImpl, sleepImpl: async () => {}, ...more })
+
+  it("암호화된 정보와 그대로 유출된 정보를 나눈다", async () => {
+    const facts = await readFacts(item, opts(async () => reply(["rrn", "auth", "authEncrypted", "outage"])))
+    expect(facts).toEqual({ leakedSensitive: ["rrn"], encryptedSensitive: ["auth"], serviceOutage: true })
+  })
+
+  it("모델이 읽은 사실이 정규식보다 앞선다", () => {
+    const text = { ...item, summary: "주민등록번호가 유출됐다." }
+    expect(assessByRule(text, criteria).severity).toBe("caution")
+    expect(assessByRule(text, criteria, { leakedSensitive: [], encryptedSensitive: [], serviceOutage: false }).severity).toBe("minor")
+  })
+
+  it("규모 기준은 모델과 상관없이 숫자로 정한다", () => {
+    const none = { leakedSensitive: [], encryptedSensitive: [], serviceOutage: false }
+    expect(assessByRule({ ...item, category: "finance", affected: { count: 840000, unit: "건" } }, criteria, none).reasons).toContain("strict-scale-10k")
+  })
+
+  it("429/503은 간격을 늘려 다시 묻고, 끝내 실패하거나 답이 빠지면 오류를 낸다", async () => {
+    const delays = []
+    const replies = [new Response("", { status: 503 }), new Response("", { status: 429 }), reply([])]
+    await readFacts(item, opts(async () => replies.shift(), { baseDelayMs: 1000, sleepImpl: async (ms) => { delays.push(ms) } }))
+    expect(delays).toEqual([1000, 2000])
+    await expect(readFacts(item, opts(async () => new Response("", { status: 503 })))).rejects.toThrow("HTTP 503")
+    await expect(readFacts(item, opts(async () => Response.json({ answers: {} })))).rejects.toThrow("응답 오류")
   })
 })
