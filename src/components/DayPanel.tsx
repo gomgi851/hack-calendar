@@ -2,6 +2,8 @@ import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react"
 import { useEffect, useRef } from "react"
 import type { Case, NewsItem } from "@/types"
 import { dayLabel } from "@/lib/calendar"
+import { severityOf, TAG } from "@/lib/severity"
+import { cn } from "@/lib/utils"
 import { IncidentItem } from "./IncidentItem"
 import { Button } from "./ui/button"
 
@@ -35,6 +37,7 @@ export function DayPanel({ date, incidents, news, openId, prev, next, onOpen, on
               {news.map((n) => (
                 <li key={n.id}>
                   <a href={n.url} target="_blank" rel="noreferrer" className="flex items-start gap-2 rounded-lg px-2 py-2 text-[15px] leading-snug hover:bg-shade">
+                    {n.severity && <span className={cn("shrink-0 rounded-md px-1.5 py-0.5 text-xs font-bold", TAG[n.severity])}>{severityOf(n.severity).label}</span>}
                     <span className="flex-1">{n.title}<span className="ml-1.5 text-sm text-soft">{n.publisher}</span></span>
                     <ExternalLink className="mt-0.5 size-4 shrink-0 text-soft" aria-hidden />
                   </a>

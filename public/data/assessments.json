@@ -1,0 +1,2911 @@
+{
+  "updatedAt": "2026-12-25T09:01:30.039Z",
+  "items": {
+    "2026-12-25-naver-cloud": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-08-26-calt",
+        "2026-12-06-lg-ensol",
+        "2026-12-23-kt-cloud"
+      ],
+      "by": "rule"
+    },
+    "2026-12-25-customs": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-09-29-gov24-kids",
+        "2026-12-25-kdu",
+        "2026-12-10-court"
+      ],
+      "by": "rule"
+    },
+    "2026-12-25-yonsei-2": {
+      "severity": "major",
+      "category": "education",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransom-down"
+      ],
+      "similar": [
+        "2025-12-28-inha",
+        "2026-01-12-kyowon",
+        "2026-09-18-think-hwangso"
+      ],
+      "by": "rule"
+    },
+    "2026-12-25-kdu": {
+      "severity": "major",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-10k-sensitive"
+      ],
+      "similar": [
+        "2026-12-10-seoultech",
+        "2026-12-04-thinkbig",
+        "2026-06-29-kfia"
+      ],
+      "by": "rule"
+    },
+    "2026-12-24-woongjin": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-10-30-hanwha-systems",
+        "2026-11-13-socar",
+        "2026-12-04-thinkbig"
+      ],
+      "by": "rule"
+    },
+    "2026-12-24-snuh": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info",
+        "negated-info"
+      ],
+      "similar": [
+        "2026-12-18-myongji-hospital",
+        "2026-07-09-cresoty",
+        "2026-12-14-hanmi"
+      ],
+      "by": "rule"
+    },
+    "2026-12-24-kfb": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-10-03-hyundai-capital",
+        "2026-10-02-hana-bank",
+        "2026-11-27-suhyup-bank"
+      ],
+      "by": "rule"
+    },
+    "2026-12-24-glowpick": {
+      "severity": "major",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-10-21-nolbal",
+        "2026-12-07-lf-mall",
+        "2026-12-23-watcha"
+      ],
+      "by": "rule"
+    },
+    "2026-12-24-career-net": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-04-segye",
+        "2026-03-24-catch",
+        "2026-12-24-woongjin"
+      ],
+      "by": "rule"
+    },
+    "2026-12-23-watcha": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-12-24-glowpick",
+        "2026-12-16-smilegate",
+        "2026-12-09-soop"
+      ],
+      "by": "rule"
+    },
+    "2026-12-23-mofa-call": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-encrypted",
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-12-06-prosecution",
+        "2026-05-24-vol-1365",
+        "2026-12-20-khnp"
+      ],
+      "by": "rule"
+    },
+    "2026-12-23-kt-cloud": {
+      "severity": "caution",
+      "category": "telecom",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-11-30-skylife",
+        "2026-11-16-mois-mail",
+        "2026-12-09-kg-mobile"
+      ],
+      "by": "rule"
+    },
+    "2026-12-23-homeplus": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-12-09-tplus",
+        "2025-12-26-shinsegae",
+        "2026-11-13-kb-capital"
+      ],
+      "by": "rule"
+    },
+    "2026-12-22-niied": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-12-14-k-eta",
+        "2026-09-29-gov24-kids",
+        "2026-12-18-mois-ai-lab"
+      ],
+      "by": "rule"
+    },
+    "2026-12-22-ikea": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-18-sabangnet",
+        "2026-11-13-socar",
+        "2026-12-22-catchtable"
+      ],
+      "by": "rule"
+    },
+    "2026-12-22-catchtable": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-18-sabangnet",
+        "2026-12-24-glowpick",
+        "2026-12-19-nonghyup-mall"
+      ],
+      "by": "rule"
+    },
+    "2026-12-21-upstage": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-03-24-catch",
+        "2026-12-21-hankyung",
+        "2026-09-23-gabia"
+      ],
+      "by": "rule"
+    },
+    "2026-12-21-hyundai-motor-sec": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-rrn",
+        "strict-password-cert"
+      ],
+      "similar": [
+        "2026-10-03-hyundai-capital",
+        "2026-11-21-samsung-sec",
+        "2026-11-25-kis-savings"
+      ],
+      "by": "rule"
+    },
+    "2026-12-21-hankyung": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-11-08-sm-ent",
+        "2026-12-19-teps",
+        "2026-03-24-catch"
+      ],
+      "by": "rule"
+    },
+    "2026-12-20-khnp": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-06-prosecution",
+        "2026-12-23-mofa-call",
+        "2026-10-14-drug-safety"
+      ],
+      "by": "rule"
+    },
+    "2026-12-20-hrdk": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-06-prosecution",
+        "2026-10-14-drug-safety",
+        "2026-11-22-kepco"
+      ],
+      "by": "rule"
+    },
+    "2026-12-19-teps": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-11-18-yu",
+        "2026-03-24-catch",
+        "2026-12-21-hankyung"
+      ],
+      "by": "rule"
+    },
+    "2026-12-19-nonghyup-mall": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-07-lf-mall",
+        "2026-11-23-hd-robotics",
+        "2026-11-13-myrealtrip"
+      ],
+      "by": "rule"
+    },
+    "2026-12-19-kyobo-paper": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-02-10-ksbns",
+        "2026-11-18-yu",
+        "2026-12-19-teps"
+      ],
+      "by": "rule"
+    },
+    "2026-12-19-kwater": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-11-22-kepco",
+        "2026-12-06-prosecution",
+        "2026-12-20-hrdk"
+      ],
+      "by": "rule"
+    },
+    "2026-12-18-ssi-plus": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-account-card",
+        "strict-password-cert"
+      ],
+      "similar": [
+        "2026-11-25-kis-savings",
+        "2026-12-18-fsb",
+        "2026-12-17-sc-bank"
+      ],
+      "by": "rule"
+    },
+    "2026-12-18-sabangnet": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-22-catchtable",
+        "2026-08-28-29cm",
+        "2026-11-29-danawa"
+      ],
+      "by": "rule"
+    },
+    "2026-12-18-myongji-hospital": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-24-snuh",
+        "2026-12-04-trost",
+        "2026-12-12-goodoc-dump"
+      ],
+      "by": "rule"
+    },
+    "2026-12-18-mois-ai-lab": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-09-29-gov24-kids",
+        "2026-11-16-mois-mail",
+        "2025-06-07-nrf"
+      ],
+      "by": "rule"
+    },
+    "2026-12-18-khu": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-11-30-keimyung",
+        "2026-11-19-jj-univ",
+        "2026-12-10-ssu"
+      ],
+      "by": "rule"
+    },
+    "2026-12-18-hancom-with": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-11-16-hansung",
+        "2026-11-19-postech",
+        "2026-03-24-catch"
+      ],
+      "by": "rule"
+    },
+    "2026-12-18-fsb": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-11-25-kis-savings",
+        "2026-10-04-welcome-savings",
+        "2026-10-03-hyundai-capital"
+      ],
+      "by": "rule"
+    },
+    "2026-12-18-dongsung-pharm": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "ransomware",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-17-tmoney-mobility",
+        "2025-12-28-inha",
+        "2026-12-14-hanmi"
+      ],
+      "by": "rule"
+    },
+    "2026-12-17-woori-bank": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-10-02-hana-bank",
+        "2026-09-28-bok",
+        "2026-10-02-busan-bank"
+      ],
+      "by": "rule"
+    },
+    "2026-12-17-tmoney-mobility": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-11-08-sm-ent",
+        "2026-12-14-hanmi",
+        "2026-11-29-danawa"
+      ],
+      "by": "rule"
+    },
+    "2026-12-17-sc-bank": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn",
+        "strict-account-card"
+      ],
+      "similar": [
+        "2026-12-07-kdb",
+        "2026-10-02-hana-bank",
+        "2026-11-27-suhyup-bank"
+      ],
+      "by": "rule"
+    },
+    "2026-12-17-qanda": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-11-30-keimyung",
+        "2026-10-22-yonsei",
+        "2026-11-19-jj-univ"
+      ],
+      "by": "rule"
+    },
+    "2026-12-16-smilegate": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-10-21-nolbal",
+        "2026-12-23-watcha",
+        "2025-03-06-blackyak"
+      ],
+      "by": "rule"
+    },
+    "2026-12-15-poom": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2025-03-06-blackyak",
+        "2026-10-26-ticketbay",
+        "2026-12-07-lf-mall"
+      ],
+      "by": "rule"
+    },
+    "2026-12-15-dcb": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-09-seoul-health",
+        "2026-11-05-seoul-volunteer",
+        "2026-12-06-prosecution"
+      ],
+      "by": "rule"
+    },
+    "2026-12-14-k-eta": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-06-prosecution",
+        "2026-10-14-drug-safety",
+        "2026-12-23-mofa-call"
+      ],
+      "by": "rule"
+    },
+    "2026-12-14-hanmi": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-02-10-ksbns",
+        "2026-07-09-cresoty",
+        "2026-12-17-tmoney-mobility"
+      ],
+      "by": "rule"
+    },
+    "2026-12-13-nice-ict": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-11-25-kicc",
+        "2026-12-08-hyundai-card",
+        "2026-12-17-woori-bank"
+      ],
+      "by": "rule"
+    },
+    "2026-12-12-pulmuone": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2025-02-27-gs-shop",
+        "2025-05-13-dior",
+        "2026-12-24-glowpick"
+      ],
+      "by": "rule"
+    },
+    "2026-12-12-goodoc-dump": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "claimed-cap",
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2026-12-18-myongji-hospital",
+        "2026-12-04-trost",
+        "2026-02-10-ksbns"
+      ],
+      "by": "rule"
+    },
+    "2026-12-11-kia-shop": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-11-26-oliveyoung",
+        "2026-11-23-kurly",
+        "2026-10-19-hollys"
+      ],
+      "by": "rule"
+    },
+    "2026-12-11-gangnam-unni-2": {
+      "severity": "major",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2026-12-04-trost",
+        "2026-08-28-29cm",
+        "2026-12-18-dongsung-pharm"
+      ],
+      "by": "rule"
+    },
+    "2026-12-11-cu": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2025-11-20-coupang",
+        "2026-12-07-lf-mall",
+        "2025-03-06-blackyak"
+      ],
+      "by": "rule"
+    },
+    "2026-12-10-ssu": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-11-19-jj-univ",
+        "2026-11-30-keimyung",
+        "2026-12-10-seoultech"
+      ],
+      "by": "rule"
+    },
+    "2026-12-10-seoultech": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-10-29-pknu",
+        "2026-12-18-khu",
+        "2026-10-22-yonsei"
+      ],
+      "by": "rule"
+    },
+    "2026-12-10-lotte-on": {
+      "severity": "major",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2026-10-25-giftiel",
+        "2025-09-02-lotte-card",
+        "2026-12-23-homeplus"
+      ],
+      "by": "rule"
+    },
+    "2026-12-10-coway": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-09-soop",
+        "2026-11-23-kurly",
+        "2026-12-09-kcc"
+      ],
+      "by": "rule"
+    },
+    "2026-12-10-court": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-12-06-prosecution",
+        "2026-12-25-customs",
+        "2026-10-14-drug-safety"
+      ],
+      "by": "rule"
+    },
+    "2026-12-09-tplus": {
+      "severity": "minor",
+      "category": "telecom",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-12-05-freet",
+        "2026-12-23-homeplus",
+        "2025-03-06-blackyak"
+      ],
+      "by": "rule"
+    },
+    "2026-12-09-soop": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-12-10-coway",
+        "2026-12-14-k-eta",
+        "2026-12-07-kdb"
+      ],
+      "by": "rule"
+    },
+    "2026-12-09-seoul-health": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-11-05-seoul-volunteer",
+        "2026-12-15-dcb",
+        "2026-12-20-hrdk"
+      ],
+      "by": "rule"
+    },
+    "2026-12-09-ksa-school": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-09-18-think-hwangso",
+        "2026-01-12-kyowon",
+        "2026-12-25-yonsei-2"
+      ],
+      "by": "rule"
+    },
+    "2026-12-09-kcc": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2025-12-29-korean-air-staff",
+        "2026-11-13-kb-capital",
+        "2026-12-10-coway"
+      ],
+      "by": "rule"
+    },
+    "2026-12-08-payco": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-password-cert"
+      ],
+      "similar": [
+        "2025-09-02-lotte-card",
+        "2026-10-03-hyundai-capital",
+        "2026-12-19-nonghyup-mall"
+      ],
+      "by": "rule"
+    },
+    "2026-12-08-ksd": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-12-01-hanwha-life",
+        "2026-12-21-hyundai-motor-sec",
+        "2026-11-21-samsung-sec"
+      ],
+      "by": "rule"
+    },
+    "2026-12-08-hyundai-card": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2025-09-02-lotte-card",
+        "2026-12-13-nice-ict",
+        "2026-12-19-nonghyup-mall"
+      ],
+      "by": "rule"
+    },
+    "2026-12-09-kg-mobile": {
+      "severity": "caution",
+      "category": "telecom",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-09-tplus",
+        "2026-12-05-freet",
+        "2026-11-30-skylife"
+      ],
+      "by": "rule"
+    },
+    "2026-12-07-lf-mall": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-12-19-nonghyup-mall",
+        "2025-02-27-gs-shop",
+        "2026-12-24-glowpick"
+      ],
+      "by": "rule"
+    },
+    "2026-12-07-kdb": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn",
+        "strict-account-card"
+      ],
+      "similar": [
+        "2026-12-17-sc-bank",
+        "2026-11-07-mirae-sec",
+        "2026-10-13-kfcc"
+      ],
+      "by": "rule"
+    },
+    "2026-12-06-prosecution": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-20-khnp",
+        "2026-12-23-mofa-call",
+        "2026-12-20-hrdk"
+      ],
+      "by": "rule"
+    },
+    "2026-12-06-lg-ensol": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "similar": [
+        "2026-12-25-yonsei-2",
+        "2025-09-21-asset-managers",
+        "2026-12-25-naver-cloud"
+      ],
+      "by": "rule"
+    },
+    "2026-12-05-freet": {
+      "severity": "caution",
+      "category": "telecom",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-09-tplus",
+        "2026-12-09-kg-mobile",
+        "2025-04-22-skt"
+      ],
+      "by": "rule"
+    },
+    "2026-12-05-11st": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-12-11-cu",
+        "2026-12-07-lf-mall",
+        "2025-03-06-blackyak"
+      ],
+      "by": "rule"
+    },
+    "2026-12-04-trost": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-14-hanmi",
+        "2026-12-18-myongji-hospital",
+        "2026-12-12-goodoc-dump"
+      ],
+      "by": "rule"
+    },
+    "2026-12-04-thinkbig": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-12-24-woongjin",
+        "2026-09-29-gov24-kids",
+        "2026-12-10-seoultech"
+      ],
+      "by": "rule"
+    },
+    "2026-12-04-segye": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2025-04-23-ks-job",
+        "2026-03-24-catch",
+        "2026-12-24-career-net"
+      ],
+      "by": "rule"
+    },
+    "2026-12-03-lezhin": {
+      "severity": "major",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2025-03-06-blackyak",
+        "2026-12-18-hancom-with",
+        "2026-12-09-kg-mobile"
+      ],
+      "by": "rule"
+    },
+    "2026-12-02-univ-18": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-10-ssu",
+        "2026-12-10-seoultech",
+        "2026-11-30-keimyung"
+      ],
+      "by": "rule"
+    },
+    "2026-12-01-nh-sec": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-11-25-kis-savings",
+        "2026-12-21-hyundai-motor-sec",
+        "2026-10-29-bithumb"
+      ],
+      "by": "rule"
+    },
+    "2026-12-01-hanwha-life": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-10-14-kdb-capital",
+        "2026-11-13-kb-capital",
+        "2026-11-25-kis-savings"
+      ],
+      "by": "rule"
+    },
+    "2026-11-30-skylife": {
+      "severity": "caution",
+      "category": "telecom",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-23-kt-cloud",
+        "2026-12-09-kg-mobile",
+        "2026-11-25-kicc"
+      ],
+      "by": "rule"
+    },
+    "2026-11-30-krx": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-11-25-kis-savings",
+        "2026-09-28-bok",
+        "2026-10-02-hana-bank"
+      ],
+      "by": "rule"
+    },
+    "2026-11-30-keimyung": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-11-19-jj-univ",
+        "2026-12-10-ssu",
+        "2026-12-18-khu"
+      ],
+      "by": "rule"
+    },
+    "2026-11-29-danawa": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-08-28-29cm",
+        "2026-12-18-sabangnet",
+        "2026-12-17-tmoney-mobility"
+      ],
+      "by": "rule"
+    },
+    "2026-11-29-sunchang-lib": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-12-01-donga-univ",
+        "2026-11-28-epost",
+        "2026-11-19-jj-univ"
+      ],
+      "by": "rule"
+    },
+    "2026-11-28-epost": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-14-k-eta",
+        "2026-12-18-mois-ai-lab",
+        "2025-06-07-nrf"
+      ],
+      "by": "rule"
+    },
+    "2026-11-27-suhyup-bank": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-12-24-kfb",
+        "2026-10-03-hyundai-capital",
+        "2026-10-13-kfcc"
+      ],
+      "by": "rule"
+    },
+    "2026-12-01-donga-univ": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-11-18-yu",
+        "2026-10-29-pknu",
+        "2026-12-02-univ-18"
+      ],
+      "by": "rule"
+    },
+    "2026-11-26-oliveyoung": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2025-03-06-blackyak",
+        "2026-11-23-kurly",
+        "2026-12-11-kia-shop"
+      ],
+      "by": "rule"
+    },
+    "2026-11-25-kis-savings": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-11-13-kb-capital",
+        "2026-12-18-fsb",
+        "2026-10-03-yegaram"
+      ],
+      "by": "rule"
+    },
+    "2026-11-24-nhn-kcp": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-10-03-hyundai-capital",
+        "2026-12-08-payco",
+        "2026-12-08-ksd"
+      ],
+      "by": "rule"
+    },
+    "2026-11-25-kicc": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-12-13-nice-ict",
+        "2026-11-14-dooray",
+        "2026-09-28-bok"
+      ],
+      "by": "rule"
+    },
+    "2026-11-23-kurly": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2025-05-13-dior",
+        "2026-12-10-coway",
+        "2026-11-26-oliveyoung"
+      ],
+      "by": "rule"
+    },
+    "2026-11-23-hd-robotics": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-02-10-ksbns",
+        "2026-12-21-hyundai-motor-sec",
+        "2026-03-24-catch"
+      ],
+      "by": "rule"
+    },
+    "2026-11-22-kepco": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-rrn",
+        "strict-account-card"
+      ],
+      "similar": [
+        "2026-12-19-kwater",
+        "2026-12-20-hrdk",
+        "2026-12-06-prosecution"
+      ],
+      "by": "rule"
+    },
+    "2026-11-21-samsung-sec": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-rrn",
+        "strict-password-cert"
+      ],
+      "similar": [
+        "2026-12-21-hyundai-motor-sec",
+        "2026-10-28-daishin",
+        "2026-11-07-mirae-sec"
+      ],
+      "by": "rule"
+    },
+    "2026-11-19-postech": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-10-ssu",
+        "2026-11-16-hansung",
+        "2026-10-22-yonsei"
+      ],
+      "by": "rule"
+    },
+    "2026-11-19-jj-univ": {
+      "severity": "major",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-10k-sensitive"
+      ],
+      "similar": [
+        "2026-11-30-keimyung",
+        "2026-12-10-ssu",
+        "2026-12-18-khu"
+      ],
+      "by": "rule"
+    },
+    "2026-11-19-hana-savings": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-11-25-kis-savings",
+        "2026-10-03-yegaram",
+        "2026-10-02-hana-bank"
+      ],
+      "by": "rule"
+    },
+    "2026-11-18-yu": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-01-donga-univ",
+        "2026-12-19-kyobo-paper",
+        "2026-12-19-teps"
+      ],
+      "by": "rule"
+    },
+    "2026-11-16-mois-mail": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-09-29-gov24-kids",
+        "2026-08-20-cert-agency",
+        "2026-12-14-k-eta"
+      ],
+      "by": "rule"
+    },
+    "2026-11-16-hansung": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-12-10-seoultech",
+        "2026-11-19-jj-univ",
+        "2026-11-19-postech"
+      ],
+      "by": "rule"
+    },
+    "2026-11-16-chak": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-account-card"
+      ],
+      "similar": [
+        "2026-12-20-hrdk",
+        "2026-11-22-kepco",
+        "2026-12-06-prosecution"
+      ],
+      "by": "rule"
+    },
+    "2026-11-14-yellow-umbrella": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-12-24-kfb",
+        "2026-10-13-kfcc",
+        "2026-12-25-customs"
+      ],
+      "by": "rule"
+    },
+    "2026-11-14-dooray": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-11-25-kicc",
+        "2026-10-29-jinair",
+        "2026-12-18-sabangnet"
+      ],
+      "by": "rule"
+    },
+    "2026-11-13-startup-all": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-09-seoul-health",
+        "2026-12-14-k-eta",
+        "2026-12-06-prosecution"
+      ],
+      "by": "rule"
+    },
+    "2026-11-13-socar": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-24-woongjin",
+        "2025-12-26-shinsegae",
+        "2026-11-06-ssg"
+      ],
+      "by": "rule"
+    },
+    "2026-11-13-myrealtrip": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-19-nonghyup-mall",
+        "2026-10-30-gmarket",
+        "2026-08-28-29cm"
+      ],
+      "by": "rule"
+    },
+    "2026-11-13-kb-capital": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-11-25-kis-savings",
+        "2026-10-14-kdb-capital",
+        "2026-10-03-hyundai-capital"
+      ],
+      "by": "rule"
+    },
+    "2026-11-12-multicampus": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-10-22-yonsei",
+        "2025-12-26-shinsegae",
+        "2026-12-24-woongjin"
+      ],
+      "by": "rule"
+    },
+    "2026-11-08-sm-ent": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-11-02-hybe",
+        "2026-10-30-hanwha-systems",
+        "2026-12-21-hankyung"
+      ],
+      "by": "rule"
+    },
+    "2026-11-07-mirae-sec": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-account-card"
+      ],
+      "similar": [
+        "2026-10-29-bithumb",
+        "2026-12-07-kdb",
+        "2026-10-28-daishin"
+      ],
+      "by": "rule"
+    },
+    "2026-11-06-ssg": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-18-sabangnet",
+        "2026-11-13-myrealtrip",
+        "2026-10-30-gmarket"
+      ],
+      "by": "rule"
+    },
+    "2026-11-06-hanpass": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-11-01-moin",
+        "2026-12-01-hanwha-life",
+        "2025-04-23-ks-job"
+      ],
+      "by": "rule"
+    },
+    "2026-11-05-seoul-volunteer": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-09-seoul-health",
+        "2026-05-24-vol-1365",
+        "2026-12-15-dcb"
+      ],
+      "by": "rule"
+    },
+    "2026-11-02-hybe": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-11-08-sm-ent",
+        "2026-10-30-hanwha-systems",
+        "2025-04-23-ks-job"
+      ],
+      "by": "rule"
+    },
+    "2026-11-01-moin": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-account-card"
+      ],
+      "similar": [
+        "2025-04-23-ks-job",
+        "2026-11-06-hanpass",
+        "2025-09-02-lotte-card"
+      ],
+      "by": "rule"
+    },
+    "2026-10-30-hanwha-systems": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-11-08-sm-ent",
+        "2026-11-02-hybe",
+        "2026-03-24-catch"
+      ],
+      "by": "rule"
+    },
+    "2026-10-30-gmarket": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "theft",
+      "reasons": [
+        "general-theft"
+      ],
+      "similar": [
+        "2026-11-16-chak",
+        "2026-12-18-sabangnet",
+        "2026-11-14-dooray"
+      ],
+      "by": "rule"
+    },
+    "2026-10-29-sk-planet": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-11-06-ssg",
+        "2026-10-04-welcome-savings",
+        "2026-10-25-giftiel"
+      ],
+      "by": "rule"
+    },
+    "2026-10-29-pknu": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-10-22-yonsei",
+        "2026-12-10-seoultech",
+        "2026-12-10-ssu"
+      ],
+      "by": "rule"
+    },
+    "2026-10-29-jinair": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-09-23-gabia",
+        "2026-11-14-dooray",
+        "2026-12-21-hankyung"
+      ],
+      "by": "rule"
+    },
+    "2026-10-29-bithumb": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-11-07-mirae-sec",
+        "2026-12-01-nh-sec",
+        "2026-10-16-gopax"
+      ],
+      "by": "rule"
+    },
+    "2026-10-28-onda": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-18-sabangnet",
+        "2026-11-14-dooray",
+        "2026-11-13-socar"
+      ],
+      "by": "rule"
+    },
+    "2026-10-28-daishin": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-account-card"
+      ],
+      "similar": [
+        "2026-11-21-samsung-sec",
+        "2026-11-07-mirae-sec",
+        "2026-12-21-hyundai-motor-sec"
+      ],
+      "by": "rule"
+    },
+    "2026-10-26-ticketbay": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-15-poom",
+        "2026-12-12-pulmuone",
+        "2026-12-07-lf-mall"
+      ],
+      "by": "rule"
+    },
+    "2026-10-26-mirae-life": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-02-10-ksbns",
+        "2026-12-25-yonsei-2",
+        "2026-11-07-mirae-sec"
+      ],
+      "by": "rule"
+    },
+    "2026-10-25-giftiel": {
+      "severity": "major",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-10k-sensitive"
+      ],
+      "similar": [
+        "2026-12-10-lotte-on",
+        "2026-10-29-sk-planet",
+        "2026-11-13-kb-capital"
+      ],
+      "by": "rule"
+    },
+    "2026-10-23-korean-air-pnr": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2025-12-29-korean-air-staff",
+        "2026-10-29-jinair",
+        "2025-11-20-coupang"
+      ],
+      "by": "rule"
+    },
+    "2026-10-22-yonsei": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-10-29-pknu",
+        "2026-11-12-multicampus",
+        "2026-12-25-yonsei-2"
+      ],
+      "by": "rule"
+    },
+    "2026-10-21-nolbal": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-24-glowpick",
+        "2026-12-21-hankyung",
+        "2026-12-16-smilegate"
+      ],
+      "by": "rule"
+    },
+    "2026-10-19-hollys": {
+      "severity": "major",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2026-12-11-kia-shop",
+        "2026-12-22-ikea",
+        "2026-11-23-kurly"
+      ],
+      "by": "rule"
+    },
+    "2026-10-16-gopax": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-10-03-hyundai-capital",
+        "2026-10-29-bithumb",
+        "2026-12-01-nh-sec"
+      ],
+      "by": "rule"
+    },
+    "2026-10-14-kdb-capital": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-11-13-kb-capital",
+        "2026-10-03-hyundai-capital",
+        "2026-10-13-kfcc"
+      ],
+      "by": "rule"
+    },
+    "2026-10-14-drug-safety": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-12-20-hrdk",
+        "2026-12-14-k-eta",
+        "2026-12-06-prosecution"
+      ],
+      "by": "rule"
+    },
+    "2026-10-13-malgnsoft": {
+      "severity": "major",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2026-11-19-jj-univ",
+        "2026-09-29-gov24-kids",
+        "2026-06-29-kfia"
+      ],
+      "by": "rule"
+    },
+    "2026-10-13-kfcc": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-10-14-kdb-capital",
+        "2026-12-24-kfb",
+        "2026-10-03-hyundai-capital"
+      ],
+      "by": "rule"
+    },
+    "2026-10-04-welcome-savings": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-12-18-fsb",
+        "2026-11-25-kis-savings",
+        "2026-10-03-yegaram"
+      ],
+      "by": "rule"
+    },
+    "2026-10-03-yegaram": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-11-25-kis-savings",
+        "2026-10-04-welcome-savings",
+        "2026-11-19-hana-savings"
+      ],
+      "by": "rule"
+    },
+    "2026-10-03-hyundai-capital": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-10-14-kdb-capital",
+        "2026-12-24-kfb",
+        "2026-12-21-hyundai-motor-sec"
+      ],
+      "by": "rule"
+    },
+    "2026-10-02-hana-bank": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-12-17-woori-bank",
+        "2026-12-24-kfb",
+        "2026-12-17-sc-bank"
+      ],
+      "by": "rule"
+    },
+    "2026-10-02-busan-bank": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-09-28-bok",
+        "2026-12-17-woori-bank",
+        "2026-11-25-kis-savings"
+      ],
+      "by": "rule"
+    },
+    "2026-09-29-gov24-kids": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-11-16-mois-mail",
+        "2026-10-13-malgnsoft",
+        "2026-12-25-customs"
+      ],
+      "by": "rule"
+    },
+    "2026-09-28-bok": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-10-02-busan-bank",
+        "2026-11-13-kb-capital",
+        "2026-11-25-kis-savings"
+      ],
+      "by": "rule"
+    },
+    "2026-09-23-gabia": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-10-29-jinair",
+        "2026-11-02-hybe",
+        "2026-12-23-homeplus"
+      ],
+      "by": "rule"
+    },
+    "2026-09-18-think-hwangso": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-09-ksa-school",
+        "2026-12-25-yonsei-2",
+        "2026-10-22-yonsei"
+      ],
+      "by": "rule"
+    },
+    "2026-09-06-weverse": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-16-smilegate",
+        "2026-12-03-lezhin",
+        "2025-02-27-gs-shop"
+      ],
+      "by": "rule"
+    },
+    "2026-08-28-29cm": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-18-sabangnet",
+        "2026-11-29-danawa",
+        "2026-12-11-cu"
+      ],
+      "by": "rule"
+    },
+    "2026-08-26-calt": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-25-naver-cloud",
+        "2026-09-18-think-hwangso",
+        "2026-12-21-hankyung"
+      ],
+      "by": "rule"
+    },
+    "2026-08-21-jls": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-12-19-kyobo-paper",
+        "2026-06-11-fastcampus",
+        "2026-11-18-yu"
+      ],
+      "by": "rule"
+    },
+    "2026-08-20-cert-agency": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-11-16-mois-mail",
+        "2026-10-13-malgnsoft",
+        "2026-09-29-gov24-kids"
+      ],
+      "by": "rule"
+    },
+    "2026-08-23-fly": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2025-11-20-coupang",
+        "2026-11-28-epost",
+        "2026-12-03-lezhin"
+      ],
+      "by": "rule"
+    },
+    "2026-08-16-sogang": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-11-30-keimyung",
+        "2026-12-10-ssu",
+        "2026-10-22-yonsei"
+      ],
+      "by": "rule"
+    },
+    "2026-07-28-wemix-usd": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "theft",
+      "reasons": [
+        "strict-loss-1b"
+      ],
+      "similar": [
+        "2025-03-04-wemix",
+        "2025-11-27-upbit",
+        "2026-10-29-bithumb"
+      ],
+      "by": "rule"
+    },
+    "2026-07-26-chaevi": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-11-gangnam-unni-2",
+        "2026-10-28-daishin",
+        "2026-10-19-hollys"
+      ],
+      "by": "rule"
+    },
+    "2026-07-09-cresoty": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-14-hanmi",
+        "2026-12-24-snuh",
+        "2026-12-18-dongsung-pharm"
+      ],
+      "by": "rule"
+    },
+    "2026-06-29-kfia": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-10-13-malgnsoft",
+        "2025-09-21-asset-managers",
+        "2026-03-24-catch"
+      ],
+      "by": "rule"
+    },
+    "2026-06-11-fastcampus": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "similar": [
+        "2026-08-21-jls",
+        "2026-11-12-multicampus",
+        "2026-12-19-kyobo-paper"
+      ],
+      "by": "rule"
+    },
+    "2026-05-24-vol-1365": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "similar": [
+        "2026-12-23-mofa-call",
+        "2026-12-18-mois-ai-lab",
+        "2026-11-05-seoul-volunteer"
+      ],
+      "by": "rule"
+    },
+    "2026-03-24-catch": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-19-teps",
+        "2026-12-21-hankyung",
+        "2025-03-06-blackyak"
+      ],
+      "by": "rule"
+    },
+    "2026-03-07-hyundai-elevator": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2025-12-28-inha",
+        "2026-12-18-dongsung-pharm",
+        "2025-09-21-asset-managers"
+      ],
+      "by": "rule"
+    },
+    "2026-02-10-ksbns": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-19-kyobo-paper",
+        "2026-11-23-hd-robotics",
+        "2026-12-14-hanmi"
+      ],
+      "by": "rule"
+    },
+    "2026-01-12-kyowon": {
+      "severity": "major",
+      "category": "education",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransom-down"
+      ],
+      "similar": [
+        "2026-12-25-yonsei-2",
+        "2025-08-18-welcome-group",
+        "2025-12-28-inha"
+      ],
+      "by": "rule"
+    },
+    "2025-12-29-korean-air-staff": {
+      "severity": "major",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-10k-sensitive"
+      ],
+      "similar": [
+        "2026-10-23-korean-air-pnr",
+        "2026-12-09-kcc",
+        "2026-11-08-sm-ent"
+      ],
+      "by": "rule"
+    },
+    "2025-12-28-inha": {
+      "severity": "major",
+      "category": "education",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransom-down"
+      ],
+      "similar": [
+        "2026-12-25-yonsei-2",
+        "2026-01-12-kyowon",
+        "2026-11-18-yu"
+      ],
+      "by": "rule"
+    },
+    "2025-12-26-shinsegae": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-23-homeplus",
+        "2026-11-13-socar",
+        "2026-11-12-multicampus"
+      ],
+      "by": "rule"
+    },
+    "2025-11-27-upbit": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "theft",
+      "reasons": [
+        "strict-loss-1b"
+      ],
+      "similar": [
+        "2025-03-04-wemix",
+        "2026-10-29-bithumb",
+        "2026-07-28-wemix-usd"
+      ],
+      "by": "rule"
+    },
+    "2025-11-20-coupang": {
+      "severity": "major",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2026-12-11-cu",
+        "2026-12-24-glowpick",
+        "2026-08-23-fly"
+      ],
+      "by": "rule"
+    },
+    "2025-10-17-onnara": {
+      "severity": "major",
+      "category": "government",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-password-cert"
+      ],
+      "similar": [
+        "2026-12-18-mois-ai-lab",
+        "2026-11-16-mois-mail",
+        "2025-06-07-nrf"
+      ],
+      "by": "rule"
+    },
+    "2025-09-21-asset-managers": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "ransomware",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2025-08-18-welcome-group",
+        "2025-07-14-sgi",
+        "2026-06-29-kfia"
+      ],
+      "by": "rule"
+    },
+    "2025-09-11-kt-femto": {
+      "severity": "caution",
+      "category": "telecom",
+      "attack": "theft",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-09-soop",
+        "2026-11-30-krx",
+        "2025-04-22-skt"
+      ],
+      "by": "rule"
+    },
+    "2025-09-02-lotte-card": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-account-card",
+        "strict-password-cert"
+      ],
+      "similar": [
+        "2026-11-21-samsung-sec",
+        "2026-11-22-kepco",
+        "2026-12-10-lotte-on"
+      ],
+      "by": "rule"
+    },
+    "2025-08-18-welcome-group": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "ransomware",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-12-18-dongsung-pharm",
+        "2026-01-12-kyowon",
+        "2025-09-21-asset-managers"
+      ],
+      "by": "rule"
+    },
+    "2025-08-11-yes24-2": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "similar": [
+        "2025-06-09-yes24",
+        "2026-12-25-yonsei-2",
+        "2025-07-14-sgi"
+      ],
+      "by": "rule"
+    },
+    "2025-07-14-sgi": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "ransomware",
+      "reasons": [
+        "strict-ransom-down"
+      ],
+      "similar": [
+        "2025-06-09-yes24",
+        "2025-09-21-asset-managers",
+        "2025-08-11-yes24-2"
+      ],
+      "by": "rule"
+    },
+    "2025-06-09-yes24": {
+      "severity": "major",
+      "category": "commerce",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransom-down"
+      ],
+      "similar": [
+        "2025-08-11-yes24-2",
+        "2025-07-14-sgi",
+        "2025-08-18-welcome-group"
+      ],
+      "by": "rule"
+    },
+    "2025-06-07-nrf": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-14-k-eta",
+        "2026-11-28-epost",
+        "2025-04-22-skt"
+      ],
+      "by": "rule"
+    },
+    "2025-05-28-tiffany": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2025-05-13-dior",
+        "2026-12-23-homeplus",
+        "2026-11-25-kicc"
+      ],
+      "by": "rule"
+    },
+    "2025-05-13-dior": {
+      "severity": "major",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2025-05-28-tiffany",
+        "2026-11-23-kurly",
+        "2026-10-25-giftiel"
+      ],
+      "by": "rule"
+    },
+    "2025-05-02-albamon": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-17-tmoney-mobility",
+        "2026-09-23-gabia",
+        "2026-10-29-jinair"
+      ],
+      "by": "rule"
+    },
+    "2025-04-23-ks-job": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-04-segye",
+        "2026-11-02-hybe",
+        "2026-12-21-hankyung"
+      ],
+      "by": "rule"
+    },
+    "2025-04-22-skt": {
+      "severity": "major",
+      "category": "telecom",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2026-12-05-freet",
+        "2026-11-30-skylife",
+        "2025-06-07-nrf"
+      ],
+      "by": "rule"
+    },
+    "2025-03-06-blackyak": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-07-lf-mall",
+        "2026-11-13-kb-capital",
+        "2026-12-23-homeplus"
+      ],
+      "by": "rule"
+    },
+    "2025-03-04-wemix": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "theft",
+      "reasons": [
+        "strict-loss-1b"
+      ],
+      "similar": [
+        "2025-11-27-upbit",
+        "2026-07-28-wemix-usd",
+        "2026-11-21-samsung-sec"
+      ],
+      "by": "rule"
+    },
+    "2025-02-27-gs-shop": {
+      "severity": "major",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-1m"
+      ],
+      "similar": [
+        "2025-01-07-gs25",
+        "2026-12-07-lf-mall",
+        "2026-12-12-pulmuone"
+      ],
+      "by": "rule"
+    },
+    "2025-01-07-gs25": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2025-02-27-gs-shop",
+        "2026-12-24-glowpick",
+        "2026-11-23-kurly"
+      ],
+      "by": "rule"
+    },
+    "010dbd201783fd03aab2": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-25-customs",
+        "2026-12-14-k-eta",
+        "2026-05-24-vol-1365"
+      ],
+      "by": "rule"
+    },
+    "40185a09f5556db8253d": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-25-yonsei-2",
+        "2026-12-09-ksa-school",
+        "2026-09-18-think-hwangso"
+      ],
+      "by": "rule"
+    },
+    "fa59518e25511e3dd806": {
+      "severity": "major",
+      "category": "education",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransom-down"
+      ],
+      "similar": [
+        "2026-12-25-yonsei-2",
+        "2025-12-28-inha",
+        "2026-01-12-kyowon"
+      ],
+      "by": "rule"
+    },
+    "30ff74450bdc9676bb45": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2026-12-24-career-net",
+        "2025-09-21-asset-managers",
+        "2025-06-09-yes24"
+      ],
+      "by": "rule"
+    },
+    "69dadb03f9ca3d2a640e": {
+      "severity": "major",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-10k-sensitive"
+      ],
+      "similar": [
+        "2026-12-25-kdu",
+        "2026-10-13-malgnsoft",
+        "2026-06-29-kfia"
+      ],
+      "by": "rule"
+    },
+    "2b87dd4797920ae2f29c": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "similar": [
+        "2025-09-21-asset-managers",
+        "2026-12-18-dongsung-pharm",
+        "2026-12-24-career-net"
+      ],
+      "by": "rule"
+    },
+    "bd865776f4e6c1f37b50": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-12-24-snuh",
+        "2026-12-14-hanmi",
+        "2026-12-18-myongji-hospital"
+      ],
+      "by": "rule"
+    },
+    "8b7f30a1108ea2fe424f": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "similar": [
+        "2026-12-17-qanda",
+        "2026-10-22-yonsei",
+        "2026-11-19-jj-univ"
+      ],
+      "by": "rule"
+    },
+    "626ebadd68d630c34772": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k",
+        "strict-rrn"
+      ],
+      "similar": [
+        "2026-12-24-kfb",
+        "2026-10-03-hyundai-capital",
+        "2026-11-27-suhyup-bank"
+      ],
+      "by": "rule"
+    },
+    "a6dd348bcd1bb308827d": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "similar": [
+        "2026-12-24-kfb",
+        "2025-09-02-lotte-card",
+        "2026-10-03-hyundai-capital"
+      ],
+      "by": "rule"
+    },
+    "bab9bcf40128038241c9": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-12-23-watcha",
+        "2026-12-24-glowpick",
+        "2026-12-09-soop"
+      ],
+      "by": "rule"
+    },
+    "477afdb64e3a1909228b": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "similar": [
+        "2026-12-23-homeplus",
+        "2026-11-23-kurly",
+        "2026-12-10-lotte-on"
+      ],
+      "by": "rule"
+    },
+    "a4ff8f1170a3f6b820d5": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "similar": [
+        "2026-08-26-calt",
+        "2026-10-26-mirae-life",
+        "2026-12-18-fsb"
+      ],
+      "by": "rule"
+    },
+    "e8a14c3156b4c8536aab": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-account-card"
+      ],
+      "similar": [
+        "2026-12-24-snuh",
+        "2025-09-02-lotte-card",
+        "2026-12-14-hanmi"
+      ],
+      "by": "rule"
+    },
+    "d14da05b690b67925e72": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-account-card"
+      ],
+      "similar": [
+        "2026-11-25-kicc",
+        "2026-12-24-snuh",
+        "2026-12-18-fsb"
+      ],
+      "by": "rule"
+    },
+    "5e9adaf1e999cdbccb99": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "similar": [
+        "2026-12-21-hankyung",
+        "2026-12-22-ikea",
+        "2025-04-23-ks-job"
+      ],
+      "by": "rule"
+    },
+    "e65188f51df65185f248": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware",
+        "claimed-cap"
+      ],
+      "similar": [
+        "2025-12-28-inha",
+        "2025-09-21-asset-managers",
+        "2026-12-24-career-net"
+      ],
+      "by": "rule"
+    },
+    "750f473fd3a332e57fb9": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "similar": [
+        "2026-08-21-jls",
+        "2026-11-18-yu",
+        "2026-06-11-fastcampus"
+      ],
+      "by": "rule"
+    }
+  },
+  "criteria": {
+    "strict-scale-10k": {
+      "label": "금융·정부 1만 이상",
+      "text": "금융 또는 정부·공공 기관에서 1만 명·건 이상의 개인정보·자료가 유출된 경우 중대로 분류한다."
+    },
+    "strict-loss-1b": {
+      "label": "금융·정부 10억 이상",
+      "text": "금융 또는 정부·공공 기관에서 10억 원 이상의 자산 탈취·금전 피해가 발생한 경우 중대로 분류한다."
+    },
+    "strict-rrn": {
+      "label": "고유식별정보 유출",
+      "text": "금융 또는 정부·공공 기관에서 주민등록번호, 실명확인번호, 여권번호 등 고유식별정보가 유출된 경우 중대로 분류한다."
+    },
+    "strict-account-card": {
+      "label": "계좌·카드정보 유출",
+      "text": "금융 또는 정부·공공 기관에서 계좌번호, 신용카드번호 등 금융거래 핵심 정보가 유출된 경우 중대로 분류한다."
+    },
+    "strict-password-cert": {
+      "label": "비밀번호·인증서 유출",
+      "text": "금융 또는 정부·공공 기관에서 비밀번호, 공동인증서, 공인인증서 등 인증 정보가 유출된 경우 중대로 분류한다."
+    },
+    "strict-ransom-down": {
+      "label": "랜섬웨어 업무 중단",
+      "text": "금융 또는 정부·공공 기관이 랜섬웨어 공격으로 발급·거래·민원 등 업무나 서비스가 중단된 경우 중대로 분류한다."
+    },
+    "strict-small-leak": {
+      "label": "금융·정부 기관",
+      "text": "금융 또는 정부·공공 기관에서 1만 명·건 미만이고 핵심 민감정보 유출이 없는 경우 경미 대신 주의로 분류한다."
+    },
+    "strict-default-caution": {
+      "label": "금융·정부 기관",
+      "text": "금융 또는 정부·공공 기관 사고는 규모가 미공개이거나 조사 중이어도 경미로 분류하지 않고 최소 주의로 분류한다."
+    },
+    "strict-encrypted": {
+      "label": "암호화된 정보 유출",
+      "text": "금융 또는 정부·공공 기관에서 비밀번호·카드번호 등이 암호화되어 유출된 경우 복호화 키 안전 여부를 고려해 주의로 본다."
+    },
+    "general-scale-1m": {
+      "label": "100만 명·건 이상",
+      "text": "일반 기관에서 100만 명·건 이상의 대규모 개인정보 또는 데이터가 유출된 경우 중대로 분류한다."
+    },
+    "general-10k-sensitive": {
+      "label": "1만 이상 민감정보",
+      "text": "일반 기관에서 1만 명·건 이상이면서 주민등록번호, 여권, 의료·진료정보, 금융정보가 포함된 유출은 중대로 분류한다."
+    },
+    "general-ransom-down": {
+      "label": "랜섬웨어 서비스 중단",
+      "text": "랜섬웨어 공격으로 홈페이지, 학사시스템, 주문·예매 등 실제 서비스가 중단되거나 접속 불가가 된 경우 중대로 분류한다."
+    },
+    "general-scale-10k": {
+      "label": "1만 명·건 이상",
+      "text": "일반 기관에서 1만 명·건 이상 100만 미만이고 민감정보가 없는 유출은 주의로 분류한다."
+    },
+    "general-sensitive": {
+      "label": "민감정보 포함 유출",
+      "text": "주민등록번호, 여권, 의료·진료·상담정보, 계좌·카드번호, 비밀번호 등 민감정보가 포함된 유출은 규모가 작거나 미공개여도 주의로 분류한다."
+    },
+    "general-ransomware": {
+      "label": "랜섬웨어 침해 발생",
+      "text": "서비스 중단이 확인되지 않았으나 랜섬웨어 감염이나 랜섬웨어 조직의 공격이 발생한 경우 주의로 분류한다."
+    },
+    "general-theft": {
+      "label": "자산 탈취·부정결제",
+      "text": "가상자산 탈취나 부정결제 등 직접적인 금전·자산 탈취 사고는 피해 규모가 작아도 주의 이상으로 분류한다."
+    },
+    "general-small-contact": {
+      "label": "소규모 연락처 유출",
+      "text": "일반 기관에서 1만 명·건 미만이고 이름, 이메일, 전화번호, 주소 등 연락처 수준만 유출된 경우 경미로 분류한다."
+    },
+    "general-unknown-plain": {
+      "label": "규모 미공개",
+      "text": "일반 기관에서 피해 규모가 미공개이고 민감정보 유출이나 랜섬웨어 서비스 중단이 없는 경우 경미로 분류한다."
+    },
+    "claimed-cap": {
+      "label": "공격자 주장만 존재",
+      "text": "해커나 랜섬웨어 조직의 주장만 있고 피해 기관이 확인하지 않은 사고(status=claimed)는 중대로 올리지 않는다."
+    },
+    "negated-info": {
+      "label": "민감정보 제외 확인",
+      "text": "'유출되지 않았다', '포함되지 않았다'처럼 부정된 항목은 실제로 유출된 것으로 보지 않고 판정에서 제외한다."
+    },
+    "encrypted-info": {
+      "label": "암호화된 정보",
+      "text": "유출된 민감정보가 암호화되어 있고 복호화 키가 안전하다면 위험도를 낮춰 고려한다."
+    }
+  }
+}

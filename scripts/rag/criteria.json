@@ -1,0 +1,170 @@
+[
+  {
+    "id": "strict-scale-10k",
+    "label": "금융·정부 1만 이상",
+    "text": "금융 또는 정부·공공 기관에서 1만 명·건 이상의 개인정보·자료가 유출된 경우 중대로 분류한다.",
+    "level": "major",
+    "scope": "strict"
+  },
+  {
+    "id": "strict-loss-1b",
+    "label": "금융·정부 10억 이상",
+    "text": "금융 또는 정부·공공 기관에서 10억 원 이상의 자산 탈취·금전 피해가 발생한 경우 중대로 분류한다.",
+    "level": "major",
+    "scope": "strict"
+  },
+  {
+    "id": "strict-rrn",
+    "label": "고유식별정보 유출",
+    "text": "금융 또는 정부·공공 기관에서 주민등록번호, 실명확인번호, 여권번호 등 고유식별정보가 유출된 경우 중대로 분류한다.",
+    "level": "major",
+    "scope": "strict"
+  },
+  {
+    "id": "strict-account-card",
+    "label": "계좌·카드정보 유출",
+    "text": "금융 또는 정부·공공 기관에서 계좌번호, 신용카드번호 등 금융거래 핵심 정보가 유출된 경우 중대로 분류한다.",
+    "level": "major",
+    "scope": "strict"
+  },
+  {
+    "id": "strict-password-cert",
+    "label": "비밀번호·인증서 유출",
+    "text": "금융 또는 정부·공공 기관에서 비밀번호, 공동인증서, 공인인증서 등 인증 정보가 유출된 경우 중대로 분류한다.",
+    "level": "major",
+    "scope": "strict"
+  },
+  {
+    "id": "strict-medical",
+    "label": "의료·건강정보 유출",
+    "text": "금융 또는 정부·공공 기관에서 진료·처방·건강 등 의료정보가 유출된 경우 중대로 분류한다.",
+    "level": "major",
+    "scope": "strict"
+  },
+  {
+    "id": "strict-ransom-down",
+    "label": "랜섬웨어 업무 중단",
+    "text": "금융 또는 정부·공공 기관이 랜섬웨어 공격으로 발급·거래·민원 등 업무나 서비스가 중단된 경우 중대로 분류한다.",
+    "level": "major",
+    "scope": "strict"
+  },
+  {
+    "id": "strict-small-leak",
+    "label": "금융·정부 기관",
+    "text": "금융 또는 정부·공공 기관에서 1만 명·건 미만이고 핵심 민감정보 유출이 없는 경우 경미 대신 주의로 분류한다.",
+    "level": "caution",
+    "scope": "strict"
+  },
+  {
+    "id": "strict-default-caution",
+    "label": "금융·정부 기관",
+    "text": "금융 또는 정부·공공 기관 사고는 규모가 미공개이거나 조사 중이어도 경미로 분류하지 않고 최소 주의로 분류한다.",
+    "level": "caution",
+    "scope": "strict"
+  },
+  {
+    "id": "strict-encrypted",
+    "label": "암호화된 정보 유출",
+    "text": "금융 또는 정부·공공 기관에서 비밀번호·카드번호 등이 암호화되어 유출된 경우 복호화 키 안전 여부를 고려해 주의로 본다.",
+    "level": "caution",
+    "scope": "strict"
+  },
+  {
+    "id": "general-scale-1m",
+    "label": "100만 명·건 이상",
+    "text": "일반 기관에서 100만 명·건 이상의 대규모 개인정보 또는 데이터가 유출된 경우 중대로 분류한다.",
+    "level": "major",
+    "scope": "general"
+  },
+  {
+    "id": "general-loss-10b",
+    "label": "100억 원 이상 피해",
+    "text": "일반 기관에서 100억 원 이상의 자산 탈취 또는 금전 피해가 발생한 경우 중대로 분류한다.",
+    "level": "major",
+    "scope": "general"
+  },
+  {
+    "id": "general-10k-sensitive",
+    "label": "1만 이상 민감정보",
+    "text": "일반 기관에서 1만 명·건 이상이면서 주민등록번호, 여권, 의료·진료정보, 금융정보가 포함된 유출은 중대로 분류한다.",
+    "level": "major",
+    "scope": "general"
+  },
+  {
+    "id": "general-ransom-down",
+    "label": "랜섬웨어 서비스 중단",
+    "text": "랜섬웨어 공격으로 홈페이지, 학사시스템, 주문·예매 등 실제 서비스가 중단되거나 접속 불가가 된 경우 중대로 분류한다.",
+    "level": "major",
+    "scope": "general"
+  },
+  {
+    "id": "general-scale-10k",
+    "label": "1만 명·건 이상",
+    "text": "일반 기관에서 1만 명·건 이상 100만 미만이고 민감정보가 없는 유출은 주의로 분류한다.",
+    "level": "caution",
+    "scope": "general"
+  },
+  {
+    "id": "general-sensitive",
+    "label": "민감정보 포함 유출",
+    "text": "주민등록번호, 여권, 의료·진료·상담정보, 계좌·카드번호, 비밀번호 등 민감정보가 포함된 유출은 규모가 작거나 미공개여도 주의로 분류한다.",
+    "level": "caution",
+    "scope": "general"
+  },
+  {
+    "id": "general-ransomware",
+    "label": "랜섬웨어 침해 발생",
+    "text": "서비스 중단이 확인되지 않았으나 랜섬웨어 감염이나 랜섬웨어 조직의 공격이 발생한 경우 주의로 분류한다.",
+    "level": "caution",
+    "scope": "general"
+  },
+  {
+    "id": "general-theft",
+    "label": "자산 탈취·부정결제",
+    "text": "가상자산 탈취나 부정결제 등 직접적인 금전·자산 탈취 사고는 피해 규모가 작아도 주의 이상으로 분류한다.",
+    "level": "caution",
+    "scope": "general"
+  },
+  {
+    "id": "general-small-contact",
+    "label": "소규모 연락처 유출",
+    "text": "일반 기관에서 1만 명·건 미만이고 이름, 이메일, 전화번호, 주소 등 연락처 수준만 유출된 경우 경미로 분류한다.",
+    "level": "minor",
+    "scope": "general"
+  },
+  {
+    "id": "general-unknown-plain",
+    "label": "규모 미공개",
+    "text": "일반 기관에서 피해 규모가 미공개이고 민감정보 유출이나 랜섬웨어 서비스 중단이 없는 경우 경미로 분류한다.",
+    "level": "minor",
+    "scope": "general"
+  },
+  {
+    "id": "claimed-cap",
+    "label": "공격자 주장만 존재",
+    "text": "해커나 랜섬웨어 조직의 주장만 있고 피해 기관이 확인하지 않은 사고(status=claimed)는 중대로 올리지 않는다.",
+    "level": "caution",
+    "scope": "all"
+  },
+  {
+    "id": "negated-info",
+    "label": "민감정보 제외 확인",
+    "text": "'유출되지 않았다', '포함되지 않았다'처럼 부정된 항목은 실제로 유출된 것으로 보지 않고 판정에서 제외한다.",
+    "level": "minor",
+    "scope": "all"
+  },
+  {
+    "id": "encrypted-info",
+    "label": "암호화된 정보",
+    "text": "유출된 민감정보가 암호화되어 있고 복호화 키가 안전하다면 위험도를 낮춰 고려한다.",
+    "level": "caution",
+    "scope": "all"
+  },
+  {
+    "id": "ddos-unknown",
+    "label": "규모 미공개 디도스",
+    "text": "피해 규모가 공개되지 않고 장기간 서비스 마비가 확인되지 않은 디도스(DDoS) 공격은 경미로 분류한다.",
+    "level": "minor",
+    "scope": "all"
+  }
+]

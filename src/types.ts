@@ -1,4 +1,5 @@
 /** 데이터 계약. public/data/*.json 과 scripts/ 가 모두 이 형식을 따른다. */
+import type { Severity } from "./lib/severity"
 export type CategoryId =
   | "finance" // 금융: 은행, 카드, 보험, 증권, 가상자산 거래소
   | "government" // 정부·공공: 부처, 지자체, 공공기관, 공기업, 군, 법원
@@ -80,6 +81,8 @@ export interface NewsItem {
   /** ISO 8601 (+09:00) */
   publishedAt: string
   category: CategoryId | null
+  /** assessments.json에서 합친다 */
+  severity?: Severity
 }
 
 export interface NewsFile {

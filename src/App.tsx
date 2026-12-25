@@ -30,7 +30,7 @@ export default function App() {
       load<NewsFile>("news").then((n) => n.items, () => []), // 뉴스가 없어도 달력은 뜬다
       load<AssessmentFile>("assessments").catch(() => null),
     ]).then(
-      ([incidents, news, assessments]) => live && setData({ incidents: toCases(incidents, assessments), news }),
+      ([incidents, news, assessments]) => live && setData({ incidents: toCases(incidents, assessments), news: news.map((n) => ({ ...n, severity: assessments?.items[n.id]?.severity })) }),
       () => live && setFailed(true),
     )
     return () => { live = false }

@@ -34,7 +34,7 @@ export function MonthNav({ month, first, last, byMonth, onStep, onMonth, onToday
               aria-label={`${Number(m.slice(5))}월, ${n}건`}
               onClick={() => onMonth(m)}
               className={cn(
-                "flex h-11 min-w-0 flex-col items-center justify-center rounded-md leading-none sm:flex-row sm:gap-1.5",
+                "flex h-11 min-w-0 flex-col items-center justify-center rounded-md leading-none sm:flex-row sm:gap-1.5 lg:flex-col lg:gap-0.5 2xl:flex-row 2xl:gap-1.5",
                 heat(n, MONTH_STEPS),
                 m === month && "outline-[3px] -outline-offset-[3px] outline-ink outline-solid",
                 off && "opacity-40",

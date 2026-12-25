@@ -13,7 +13,7 @@ jobs:
   collect:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 15
     permissions:
       contents: write
       actions: write
@@ -25,7 +25,11 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
-      # Both scripts use Node built-ins only.
+      - run: npm ci
+      - uses: actions/cache@v6
+        with:
+          path: node_modules/@huggingface/transformers/.cache
+          key: rag-model-e5-small
       - run: npm run collect
         env:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
@@ -33,14 +37,17 @@ jobs:
       - run: npm run validate
       - id: publish
         shell: bash
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3; do
-            git add -- public/data/news.json
-            if git diff --cached --quiet; then exit 0; fi
-            git commit -m "Update news headlines" -- public/data/news.json
+            if git diff --quiet -- public/data/news.json; then exit 0; fi
+            npm run classify
+            git add -- public/data/news.json public/data/assessments.json scripts/rag/cache.json scripts/rag/vectors.json
+            git commit -m "Update news headlines"
             if git push origin HEAD:main; then
               echo 'changed=true' >> "$GITHUB_OUTPUT"
               exit 0
