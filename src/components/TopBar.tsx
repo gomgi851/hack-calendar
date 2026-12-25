@@ -39,8 +39,8 @@ export function TopBar({ page, onPage, q, onSearch, onHome, children }: {
 
   return (
     <header className="flex flex-wrap items-center gap-x-2 gap-y-3 lg:flex-nowrap">
-      <h1 className="mr-auto sm:mr-3 xl:mr-0 xl:w-[172px] 2xl:w-[204px]">
-        <button type="button" onClick={onHome} className="rounded-md text-xl font-black tracking-tight">해킹 달력</button>
+      <h1 className="mr-auto text-xl font-black tracking-tight sm:mr-3 xl:mr-0 xl:w-[172px] 2xl:w-[204px]">
+        <button type="button" onClick={onHome} className="rounded-md">해킹 달력</button>
       </h1>
       {/* 좁은 화면에서는 아래쪽 탭이 된다 */}
       <nav aria-label="메뉴" className="z-40 flex max-sm:fixed max-sm:inset-x-0 max-sm:bottom-0 max-sm:border-t max-sm:bg-paper max-sm:pb-[env(safe-area-inset-bottom)] sm:mr-auto sm:gap-0.5 lg:mr-4">

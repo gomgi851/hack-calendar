@@ -44,7 +44,7 @@ export function MonthNav({ month, first, last, byMonth, onStep, onMonth, onToday
               )}
             >
               <span className="flex h-[60px] w-full short:h-9 short:[--bar:1rem] max-w-12 flex-col items-center justify-end gap-1">
-                {n > 0 && <><span className="text-[13px] font-extrabold sm:text-[15px]">{n}</span><SeverityBar vertical items={items} max={max} /></>}
+                {n > 0 && <><span className="text-[13px] font-extrabold sm:text-[15px]">{n}</span><SeverityBar items={items} max={max} /></>}
               </span>
               <span className={cn("mt-1.5 text-xs sm:text-sm", m === month ? "font-extrabold" : "font-medium")}>{Number(m.slice(5))}<span className="max-sm:hidden">월</span></span>
             </button>

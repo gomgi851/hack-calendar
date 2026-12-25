@@ -2,7 +2,6 @@ import { useEffect, useRef } from "react"
 import type { Case } from "@/types"
 import { affectedLabel, dayLabel, getCalendarCells, shiftDay, WEEKDAYS } from "@/lib/calendar"
 import { cn } from "@/lib/utils"
-import { SeverityBar } from "./SeverityBar"
 import { SeverityBadge } from "./ui/badge"
 import { HoverCard, HoverCardContent, HoverCardTrigger } from "./ui/hover-card"
 
@@ -82,7 +81,7 @@ export function MonthView({ month, date, today, byDay, onDate }: {
                   {items.map((i) => <span key={i.id} className={cn("w-full truncate", i.severity === "major" ? "font-extrabold" : "font-medium")}>{i.org}</span>)}
                 </span>
               )}
-              {major.length > 0 && <SeverityBar items={major} max={max} className="mt-auto h-1 shrink-0 sm:mt-1.5 sm:h-[5px]" />}
+              {major.length > 0 && <span aria-hidden className="mt-auto h-1 shrink-0 sm:mt-1.5 sm:h-[5px] min-w-1.5 rounded-full bg-red dark:bg-alert" style={{ width: `${(major.length / max) * 100}%` }} />}
             </button>
           )
           if (!n) return cell

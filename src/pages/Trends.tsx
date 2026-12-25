@@ -79,6 +79,7 @@ function Layout<T extends { topic: Topic }>({ all = [], items, picked, extras, e
       </div>
       <main className="flex max-w-5xl min-w-0 flex-col gap-8">
         {before}
+        {!ready && <div aria-busy aria-label="불러오는 중" className="flex animate-pulse flex-col gap-2 motion-reduce:animate-none">{Array.from({ length: 7 }, (_, i) => <span key={i} className="h-20 rounded-xl bg-paper" />)}</div>}
         {ready && (shown.length ? render(shown) : <p className="grid min-h-60 place-content-center rounded-xl bg-paper font-semibold text-soft">맞는 항목 없음</p>)}
         {after}
       </main>

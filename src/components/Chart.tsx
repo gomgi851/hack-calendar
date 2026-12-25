@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { ExternalLink } from "lucide-react"
+import { ExternalLink, TrendingDown, TrendingUp } from "lucide-react"
 import type { JobsFile } from "@/types"
 import { cn } from "@/lib/utils"
 
@@ -48,7 +48,7 @@ export function Chart({ series: s }: { series: JobsFile["series"][number] }) {
       </figcaption>
       <p aria-live="polite" className="mt-2 flex flex-wrap items-baseline gap-x-2.5">
         <span className="text-3xl font-black tracking-tight">{format(point.value)}<span className="ml-0.5 text-base font-bold">{s.unit}</span></span>
-        {change !== null && <span className="font-bold">{change > 0 ? "▲" : change < 0 ? "▼" : ""} {Math.abs(change).toLocaleString("ko-KR", { maximumFractionDigits: 1 })}{s.unit === "%" ? "%p" : s.unit === "pt" ? "pt" : "%"}</span>}
+        {change !== null && <span className="font-bold">{change > 0 ? <TrendingUp className="mr-1 inline size-4 align-[-2px]" aria-label="증가" /> : change < 0 ? <TrendingDown className="mr-1 inline size-4 align-[-2px]" aria-label="감소" /> : null}{Math.abs(change).toLocaleString("ko-KR", { maximumFractionDigits: 1 })}{s.unit === "%" ? "%p" : s.unit === "pt" ? "pt" : "%"}</span>}
         <span className="text-[15px] font-semibold text-soft">{label(point.period)}</span>
       </p>
       <svg

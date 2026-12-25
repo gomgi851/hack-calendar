@@ -36,7 +36,7 @@
   --alert: #c21924;
   --heat-2: #ffc4bc;
   --heat-3: #fb8d83;
-  --mute: #c9c4cf;
+  --mute: #aba5b3;
   --day-1: #fff6f4;
   --day-2: #ffe7e3;
   --day-3: #ffd3cc;
@@ -53,8 +53,8 @@
   --red: #d92f36;
   --alert: #ff8a83;
   --heat-2: #5b2227;
-  --heat-3: #8d272d;
-  --mute: #57515e;
+  --heat-3: #a65654;
+  --mute: #77707f;
   --day-1: #251e22;
   --day-2: #352125;
   --day-3: #4a252a;
@@ -73,6 +73,9 @@
     word-break: keep-all;
     overflow-wrap: anywhere;
   }
+  ::selection { background: var(--ink); color: var(--paper); }
+  html { scrollbar-color: var(--mute) transparent; }
+  input { caret-color: var(--alert); }
   button, a, input { -webkit-tap-highlight-color: transparent; }
   button:not(:disabled) { cursor: pointer; }
   :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }

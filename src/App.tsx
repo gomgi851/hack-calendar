@@ -68,7 +68,25 @@ function Incidents({ onPage }: { onPage: (p: Page) => void }) {
         <Button variant="solid" onClick={() => { setFailed(false); setAttempt((n) => n + 1) }}>다시 불러오기</Button>
       </main>
     )
-  return data && <Calendar {...data} onPage={onPage} />
+  return data ? <Calendar {...data} onPage={onPage} /> : <Loading onPage={onPage} />
+}
+
+/** 불러오는 동안 같은 자리에 빈 칸을 깔아 화면이 튀지 않게 한다 */
+function Loading({ onPage }: { onPage: (p: Page) => void }) {
+  return (
+    <div className={cn(FRAME, "lg:h-dvh lg:min-h-[640px]")} aria-busy>
+      <TopBar page="incidents" onPage={onPage} q="" onSearch={() => {}} onHome={() => {}} />
+      <div aria-hidden className="grid flex-1 animate-pulse content-start gap-4 motion-reduce:animate-none lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-x-6 xl:grid-cols-[164px_minmax(0,960px)_minmax(340px,1fr)] 2xl:gap-x-12">
+        <div className="hidden flex-col gap-1.5 xl:flex">{Array.from({ length: 8 }, (_, i) => <span key={i} className="h-9 rounded-lg bg-paper" />)}</div>
+        <div className="flex flex-col gap-4">
+          <span className="h-11 w-52 rounded-lg bg-paper" />
+          <span className="h-24 rounded-lg bg-paper/60" />
+          <div className="grid auto-rows-[66px] grid-cols-7 gap-[3px] sm:auto-rows-[94px] sm:gap-1.5">{Array.from({ length: 35 }, (_, i) => <span key={i} className="rounded-lg bg-paper" />)}</div>
+        </div>
+        <span className="hidden h-[480px] rounded-xl bg-paper lg:block" />
+      </div>
+    </div>
+  )
 }
 
 function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsItem[]; onPage: (p: Page) => void }) {
