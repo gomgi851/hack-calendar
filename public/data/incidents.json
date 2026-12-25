@@ -983,6 +983,26 @@
     ]
   },
   {
+    "id": "2026-12-21-hm-korea",
+    "org": "H&M",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-12-21",
+    "occurredAt": "2026-12-07",
+    "title": "반품 서비스 업체 뚫려 고객 정보 유출",
+    "summary": "외부 반품 서비스가 공격받아 일부 고객의 이름·이메일·전화번호·우편주소·주문 정보가 조회됐다. 주민등록번호와 카드·결제 정보, 비밀번호는 포함되지 않았다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "H&M 한국법인, 외부 반품업체 공격으로 고객 정보 유출",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029467",
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-h1club",
     "org": "H1 클럽",
     "category": "commerce",
@@ -1161,6 +1181,29 @@
     ]
   },
   {
+    "id": "2026-12-20-mediage",
+    "org": "메디에이지",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-12-20",
+    "occurredAt": "2026-12-09",
+    "title": "검진 예약·문진 조회 기능 무단 접근",
+    "summary": "빼낸 인증 정보로 이름·생년월일과 과거병력·복용약물 등 문진 답변에 접근했다. 지금까지 확인된 유출은 1건이다.",
+    "affected": {
+      "count": 1,
+      "unit": "건"
+    },
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "메디에이지, 건강 문진 정보 유출···현재까지 1건 확인",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029396",
+        "publishedAt": "2026-12-20"
+      }
+    ]
+  },
+  {
     "id": "2026-12-19-archaeology",
     "org": "한국고고학회",
     "category": "education",
@@ -1325,6 +1368,46 @@
         "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
         "publisher": "보안뉴스",
         "url": "https://www.boannews.com/media/view.asp?idx=148111",
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-sartorius-korea-biotech",
+    "org": "싸토리우스코리아바이오텍",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-12-19",
+    "occurredAt": null,
+    "title": "거래처 담당자 연락처 유출",
+    "summary": "외부 불법 접근으로 거래처 담당자의 이름·소속·직책·연락처·이메일이 유출됐을 수 있다. 규모와 대상은 조사하고 있다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "싸토리우스코리아바이오텍, 거래처 담당자 정보 유출···추가 확인 중",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029387",
+        "publishedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-u1-univ",
+    "org": "유원대",
+    "category": "education",
+    "attack": "leak",
+    "date": "2026-12-19",
+    "occurredAt": "2026-11-24",
+    "title": "학습관리시스템 뚫려 학번·연락처 유출",
+    "summary": "시스템 취약점으로 들어온 외부인이 아이디·학번·이름·휴대전화번호 일부를 조회했다. 대학은 서버를 차단했고 기말고사 일부가 미뤄졌다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "유원대학교, 이름·교번·휴대전화 등 개인정보 유출···추가 조사 중",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029383",
         "publishedAt": "2026-12-19"
       }
     ]
@@ -1725,6 +1808,26 @@
     ]
   },
   {
+    "id": "2026-12-18-straumann-korea",
+    "org": "스트라우만",
+    "category": "medical",
+    "attack": "leak",
+    "date": "2026-12-18",
+    "occurredAt": null,
+    "title": "치과 교육 플랫폼 무단 접근, 유출 가능성",
+    "summary": "고객 교육 플랫폼 SKiLL에 무단 접근이 확인돼 이름과 이메일 계정이 유출됐을 수 있다. 제공업체가 플랫폼을 내렸다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "스트라우만 'SKiLL' 플랫폼 무단접근, 개인정보 유출 가능성",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029363",
+        "publishedAt": "2026-12-18"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-fanbox",
     "org": "팬박스",
     "category": "commerce",
@@ -1981,6 +2084,26 @@
         "title": "우리은행·SC제일은행도 뚫렸다…개인정보 1만4천건 유출(종합2보)",
         "publisher": "연합뉴스",
         "url": "https://www.yna.co.kr/view/AKR20261217100152002",
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-17-topcommerce",
+    "org": "레디몰",
+    "category": "commerce",
+    "attack": "intrusion",
+    "date": "2026-12-17",
+    "occurredAt": null,
+    "title": "쇼핑몰 시스템 파일 다운로드 정황",
+    "summary": "12월 10일 외부에서 비정상 접근해 시스템 파일을 내려받은 정황이 나왔다. 회원정보 유출 여부는 확인되지 않았고 조사하고 있다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "탑커머스, 스페셜오퍼·레디몰 회원정보 유출 가능성",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029282",
         "publishedAt": "2026-12-17"
       }
     ]
@@ -2463,6 +2586,46 @@
         "title": "日 스노우피크 해킹, 韓 회원 데이터 유출 우려",
         "publisher": "내외경제TV",
         "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029004",
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-shinbo",
+    "org": "신보",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-12-14",
+    "occurredAt": "2026-12-08",
+    "title": "전기공사업체 주민번호·계좌 유출 가능성",
+    "summary": "홈페이지와 업무 시스템에 외부 접근 정황이 나와 이름·주민등록번호·계좌번호·연락처가 유출됐을 수 있다. 같은 날 나우스넷도 침해를 알렸다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "신보·나우스넷 동시 공격, 주민번호·계좌번호 유출 가능성",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029000",
+        "publishedAt": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-nowsnet",
+    "org": "나우스넷",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-12-14",
+    "occurredAt": "2026-12-08",
+    "title": "통신공사업체 주민번호·계좌 유출 가능성",
+    "summary": "홈페이지와 업무 시스템에 외부 접근 정황이 나와 이름·주민등록번호·계좌번호·연락처가 유출됐을 수 있다. 같은 날 신보도 침해를 알렸다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "신보·나우스넷 동시 공격, 주민번호·계좌번호 유출 가능성",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029000",
         "publishedAt": "2026-12-14"
       }
     ]
@@ -4994,6 +5157,29 @@
     ]
   },
   {
+    "id": "2026-11-30-kofia",
+    "org": "금융투자협회",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-11-30",
+    "occurredAt": "2026-11-27",
+    "title": "회원사 업무시스템에서 담당자 16명 정보 유출",
+    "summary": "통계 제출용 업무관리시스템에서 이름·휴대전화번호·이메일·회사 전화번호가 유출됐다. 주민등록번호와 비밀번호는 포함되지 않았다.",
+    "affected": {
+      "count": 16,
+      "unit": "명"
+    },
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "금융투자협회에도 해킹 시도…16명 정보 유출",
+        "publisher": "머니투데이방송",
+        "url": "https://news.mtn.co.kr/article/2026113016181952464",
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-boram-leaders",
     "org": "보람상조리더스",
     "category": "other",
@@ -5967,7 +6153,7 @@
     "date": "2026-11-22",
     "occurredAt": null,
     "title": "한전ON·전자조달에서 152만 명 유출",
-    "summary": "주민등록번호와 계좌번호, 카드번호, 요금 정보 등이 유출됐다. 고객 65만 명과 조달 이용자 87만 명이다.",
+    "summary": "주민등록번호와 계좌번호, 카드번호, 요금 정보 등이 유출됐다. 고객 65만 명과 조달 이용자 87만 명이며, 비공개 군사자료 6건도 빠져나갔다.",
     "affected": {
       "count": 1520000,
       "unit": "명"
@@ -5979,6 +6165,12 @@
         "publisher": "세계일보",
         "url": "https://www.segye.com/newsView/20261122510361",
         "publishedAt": "2026-11-23"
+      },
+      {
+        "title": "한전 '152만명 정보유출'로 모자랐나 … 비공개 군사자료까지",
+        "publisher": "세이프타임즈",
+        "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248929",
+        "publishedAt": "2026-12-24"
       }
     ]
   },
@@ -11380,6 +11572,32 @@
     ]
   },
   {
+    "id": "2026-09-16-busan-mall-sms",
+    "org": "부산 복합쇼핑몰",
+    "category": "commerce",
+    "attack": "intrusion",
+    "date": "2026-09-16",
+    "occurredAt": "2026-09-12",
+    "title": "문자 발송 계정 뚫려 스미싱 26만 건 발송",
+    "summary": "문자 발송 대행업체 계정에 외부인이 접속해 가상자산 지갑 복구구문을 노린 스미싱 문자를 약 26만 명에게 보냈다. 경찰이 접속을 차단했고 접수된 피해는 없다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "부산서 쇼핑몰 문자계정 해킹, 스미싱 26만건 발송…경찰 수사",
+        "publisher": "네이트 뉴스",
+        "url": "https://news.nate.com/view/20260916n16529",
+        "publishedAt": "2026-09-16"
+      },
+      {
+        "title": "“가상자산 지갑 업데이트?”…부산서 26만 명에 스미싱 문자 발송",
+        "publisher": "미디어인뉴스",
+        "url": "https://www.mediainnews.com/news/articleView.html?idxno=47719",
+        "publishedAt": "2026-09-16"
+      }
+    ]
+  },
+  {
     "id": "2026-09-14-resume9",
     "org": "레쥬메나인",
     "category": "other",
@@ -11677,6 +11895,29 @@
         "publisher": "보안뉴스",
         "url": "https://www.boannews.com/news/articleView.html?idxno=145602",
         "publishedAt": "2026-09-02"
+      }
+    ]
+  },
+  {
+    "id": "2026-08-31-nrise",
+    "org": "엔라이즈",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-08-31",
+    "occurredAt": "2023-03-23",
+    "title": "본인인증 허점으로 데이팅 앱 계정 736개 유출",
+    "summary": "휴대전화번호 1만 6803개로 로그인을 시도해 736개 계정의 프로필 사진·생년월일·학력·직업 등을 빼냈다. 개인정보보호위원회 제재로 2023년 사고가 알려졌다.",
+    "affected": {
+      "count": 736,
+      "unit": "건"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "개인정보위, GS리테일에 과징금 128억원... \"166만명 개인정보 유출\"",
+        "publisher": "지디넷코리아",
+        "url": "https://zdnet.co.kr/view/?no=20260831091556",
+        "publishedAt": "2026-08-31"
       }
     ]
   },
@@ -12687,6 +12928,29 @@
     ]
   },
   {
+    "id": "2026-07-09-locknlock",
+    "org": "락앤락",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-07-09",
+    "occurredAt": null,
+    "title": "고객 약 130만 명 정보와 임직원 신분증 유출",
+    "summary": "메일 서버 취약점으로 침입해 고객 이름·휴대전화번호·주소와 임직원 주민등록증·운전면허증·통장 사본 등 1111건을 빼냈다. 개인정보보호위원회 제재로 2024년 사고가 알려졌다.",
+    "affected": {
+      "count": 1300000,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "\"서버 비밀번호 다 똑같았다\"…130만명 정보 털린 락앤락, 과징금 5억",
+        "publisher": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20260709_0003701726",
+        "publishedAt": "2026-07-09"
+      }
+    ]
+  },
+  {
     "id": "2026-07-08-ls-securities",
     "org": "LS증권",
     "category": "finance",
@@ -12763,6 +13027,29 @@
         "publisher": "뉴스저널리즘",
         "url": "https://www.ngetnews.com/news/articleView.html?idxno=551394",
         "publishedAt": "2026-07-09"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-05-shopping-card-phishing",
+    "org": "온라인 쇼핑몰 여러 곳",
+    "category": "commerce",
+    "attack": "leak",
+    "date": "2026-07-05",
+    "occurredAt": null,
+    "title": "가짜 결제창으로 카드정보 5707건 탈취 정황",
+    "summary": "공격자가 국내 쇼핑몰 결제 과정에 가짜 결제 화면을 심어 카드번호와 개인정보를 빼냈다. 카드사들이 재발급과 부정 결제 차단에 나섰다.",
+    "affected": {
+      "count": 5707,
+      "unit": "건"
+    },
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "\"쇼핑몰 결제창인 줄 알았는데\"…금감원, 쇼핑몰 카드정보 피싱 주의보",
+        "publisher": "아시아경제",
+        "url": "https://view.asiae.co.kr/article/2026070518351678253",
+        "publishedAt": "2026-07-05"
       }
     ]
   },
@@ -13120,6 +13407,35 @@
         "publisher": "매일경제",
         "url": "https://stock.mk.co.kr/news/view/1090158",
         "publishedAt": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-14-boram-group",
+    "org": "보람상조",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-05-14",
+    "occurredAt": null,
+    "title": "홈페이지 취약점으로 고객 2만 7882명 유출",
+    "summary": "SQL 인젝션 공격으로 홈페이지 회원과 온라인 상담 신청자의 이름·휴대전화번호·이메일이 유출됐다. 2024년 5월 신고된 사고로, 개인정보보호위원회 제재로 알려졌다.",
+    "affected": {
+      "count": 27882,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "보람상조 2만8000여명 개인정보 유출...과징금 5억4000만원",
+        "publisher": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2584630",
+        "publishedAt": "2026-05-14"
+      },
+      {
+        "title": "해킹에 보람상조 고객 개인정보 탈탈…5.4억원 과징금 제재",
+        "publisher": "디지털데일리",
+        "url": "https://www.ddaily.co.kr/page/view/2026051409201433769",
+        "publishedAt": "2026-05-14"
       }
     ]
   },
