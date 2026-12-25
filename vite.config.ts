@@ -22,6 +22,8 @@ const reloadOnData = (): Plugin => ({
   name: "reload-on-data",
   configureServer(server) {
     server.watcher.add("public/data")
+    // 서버가 뜬 뒤 생긴 파일은 다시 시작해야 찾을 수 있다
+    server.watcher.on("add", (file) => /public[\\/]data[\\/].+\.json$/.test(file) && server.restart())
     server.watcher.on("change", (file) => {
       if (/public[\\/]data[\\/].+\.json$/.test(file)) server.ws.send({ type: "full-reload" })
     })

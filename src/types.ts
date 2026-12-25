@@ -91,3 +91,78 @@ export interface NewsFile {
   updatedAt: string
   items: NewsItem[]
 }
+
+/** 동향 화면 네 곳이 함께 쓰는 주제 */
+export type Topic = "ai" | "vuln" | "malware" | "web" | "cloud" | "crypto" | "network" | "privacy" | "other"
+
+/** public/data/trends/projects.json : TrendFile<Project>, starsWeek 내림차순 */
+export interface Project {
+  /** owner/repo */
+  id: string
+  url: string
+  /** 한국어 한 줄, 60자 이내. 무엇을 하는 도구인지 */
+  summary: string
+  topic: Topic
+  stars: number
+  /** 최근 7일 동안 는 별. 기록이 7일이 안 되면 null */
+  starsWeek: number | null
+  language: string | null
+  license: string | null
+  /** YYYY-MM-DD */
+  createdAt: string
+  pushedAt: string
+}
+
+/** public/data/trends/papers.json : TrendFile<Paper>, publishedAt 내림차순 */
+export interface Paper {
+  /** arXiv 번호나 DOI */
+  id: string
+  url: string
+  title: string
+  /** 한국어 한 줄, 80자 이내. 무엇을 밝혔는지 */
+  summary: string
+  topic: Topic
+  authors: string[]
+  /** 학회·학술지. 예: "USENIX Security 2026". 확인되지 않으면 null */
+  venue: string | null
+  citations: number | null
+  /** 주목받는 까닭. 점수를 만든 근거만 */
+  signals: ("top-venue" | "award" | "cited" | "discussed")[]
+  publishedAt: string
+}
+
+/** public/data/trends/opinions.json : TrendFile<Opinion>, publishedAt 내림차순 */
+export interface Opinion {
+  id: string
+  url: string
+  title: string
+  /** 외국어 제목의 우리말 번역. 한국어 글이면 null */
+  titleKo: string | null
+  author: string | null
+  publisher: string
+  region: "kr" | "global"
+  topic: Topic
+  publishedAt: string
+}
+
+/** public/data/trends/jobs.json */
+export interface JobsFile {
+  updatedAt: string
+  /** 공식 통계나 공개 집계. 원문에서 확인한 값만 */
+  series: {
+    id: string
+    label: string
+    unit: string
+    region: "kr" | "global"
+    source: { publisher: string; title: string; url: string }
+    /** period 는 "2025" 나 "2026-03" */
+    points: { period: string; value: number }[]
+  }[]
+  /** 채용·인력 변화를 다룬 기사와 보고서 */
+  items: Opinion[]
+}
+
+export interface TrendFile<T> {
+  updatedAt: string
+  items: T[]
+}

@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "collect": "node scripts/collect.mjs",
-    "validate": "node scripts/validate.mjs",
+    "validate": "node scripts/validate.mjs && node scripts/trends/validate.mjs",
     "classify": "node scripts/rag/classify.mjs",
     "classify:eval": "node scripts/rag/eval.mjs"
   },

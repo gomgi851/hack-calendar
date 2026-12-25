@@ -1,24 +1,41 @@
-import { useEffect, useMemo, useRef, useState } from "react"
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react"
 import { DayPanel } from "@/components/DayPanel"
 import { Filters } from "@/components/Filters"
 import { ListView } from "@/components/ListView"
 import { MonthNav } from "@/components/MonthNav"
 import { MonthView } from "@/components/MonthView"
-import { TopBar } from "@/components/TopBar"
+import { CalendarTools, TopBar } from "@/components/TopBar"
 import { Button } from "@/components/ui/button"
 import { findIncident, groupBy, matches, newsDate, shiftMonth, todayKST } from "@/lib/calendar"
+import { load } from "@/lib/data"
 import { toCases } from "@/lib/severity"
 import { useAppState } from "@/lib/useAppState"
+import { usePage, type Page } from "@/lib/usePage"
 import { cn } from "@/lib/utils"
 import type { AssessmentFile, Case, Incident, NewsFile, NewsItem } from "@/types"
 
-const load = async <T,>(name: string): Promise<T> => {
-  const r = await fetch(`${import.meta.env.BASE_URL}data/${name}.json`, { cache: "no-cache" })
-  if (!r.ok) throw new Error(`${name} ${r.status}`)
-  return r.json()
-}
+const Trends = lazy(() => import("@/pages/Trends"))
+
+/** 화면 틀: 여백과 폭. 좁은 화면은 아래 탭 자리를 비운다 */
+const FRAME = "mx-auto flex min-h-dvh max-w-[1760px] flex-col gap-4 p-3 max-sm:pb-20 sm:p-5 xl:gap-6 xl:p-6 2xl:px-10"
 
 export default function App() {
+  const [page, go] = usePage()
+  if (page === "incidents") return <Incidents onPage={go} />
+  return <TrendFrame key={page} page={page} onPage={go} />
+}
+
+function TrendFrame({ page, onPage }: { page: Exclude<Page, "incidents">; onPage: (p: Page) => void }) {
+  const [q, setQ] = useState("")
+  return (
+    <div className={FRAME}>
+      <TopBar page={page} onPage={onPage} q={q} onSearch={setQ} onHome={() => onPage("incidents")} />
+      <Suspense><Trends page={page} q={q} /></Suspense>
+    </div>
+  )
+}
+
+function Incidents({ onPage }: { onPage: (p: Page) => void }) {
   const [data, setData] = useState<{ incidents: Case[]; news: NewsItem[] } | null>(null)
   const [failed, setFailed] = useState(false)
   const [attempt, setAttempt] = useState(0)
@@ -51,10 +68,10 @@ export default function App() {
         <Button variant="solid" onClick={() => { setFailed(false); setAttempt((n) => n + 1) }}>다시 불러오기</Button>
       </main>
     )
-  return data && <Calendar {...data} />
+  return data && <Calendar {...data} onPage={onPage} />
 }
 
-function Calendar({ incidents, news }: { incidents: Case[]; news: NewsItem[] }) {
+function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsItem[]; onPage: (p: Page) => void }) {
   const today = useMemo(todayKST, [])
   const thisMonth = today.slice(0, 7)
   const [s, set] = useAppState(incidents, today)
@@ -112,8 +129,10 @@ function Calendar({ incidents, news }: { incidents: Case[]; news: NewsItem[] }) 
   const goToday = () => set({ date: today, month: thisMonth, id: null, q: "", view: "month" })
 
   return (
-    <div className="mx-auto flex min-h-dvh max-w-[1760px] flex-col gap-4 p-3 sm:p-5 lg:h-dvh xl:gap-6 xl:p-6 2xl:px-10 lg:min-h-[640px]">
-      <TopBar view={view} onView={(v) => set({ view: v, q: "" })} q={s.q} onSearch={(v) => set({ q: v })} onHome={goToday} />
+    <div className={cn(FRAME, "lg:h-dvh lg:min-h-[640px]")}>
+      <TopBar page="incidents" onPage={onPage} q={s.q} onSearch={(v) => set({ q: v })} onHome={goToday}>
+        <CalendarTools view={view} onView={(v) => set({ view: v, q: "" })} />
+      </TopBar>
       {/* 좁을 때: 달, 필터, 달력, 그날 사고 순서. xl 부터 필터가 왼쪽 줄로 간다 */}
       <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] content-start gap-4 lg:content-stretch lg:gap-x-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:grid-rows-[auto_auto_minmax(0,1fr)] xl:grid-cols-[164px_minmax(0,960px)_minmax(340px,1fr)] xl:grid-rows-[auto_minmax(0,1fr)] xl:gap-x-6 xl:gap-y-5 2xl:gap-x-12">
         {view === "month" && (

@@ -1,0 +1,52 @@
+name: Collect trends
+on:
+  schedule:
+    - cron: '43 20 * * *' # 매일 05:43 KST
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: collect-trends
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - id: publish
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -uo pipefail
+          # 한 곳이 실패해도 나머지는 올린다
+          for name in projects papers opinions jobs; do
+            node "scripts/trends/$name.mjs" || echo "::warning::$name 수집 실패, 기존 자료 유지"
+          done
+          set -e
+          node scripts/trends/validate.mjs
+          git add -- public/data/trends scripts/trends/history
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update trends"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - if: steps.publish.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main

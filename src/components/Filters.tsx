@@ -22,20 +22,20 @@ const toggle = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x
 /** 넓은 화면은 왼쪽 세로줄, 좁은 화면은 달력 위 버튼 줄 */
 export function Filters(p: Props) {
   const attacks = ATTACKS.map((a) => (
-    <Item key={a.id} row icon={a.icon} label={a.label} count={p.attackCount.get(a.id) ?? 0} on={p.attacks.includes(a.id)} onClick={() => p.onAttacks(toggle(p.attacks, a.id))} />
+    <FilterItem key={a.id} row icon={a.icon} label={a.label} count={p.attackCount.get(a.id) ?? 0} on={p.attacks.includes(a.id)} onClick={() => p.onAttacks(toggle(p.attacks, a.id))} />
   ))
   return (
     <div className="flex flex-col gap-2 xl:gap-6 xl:overflow-y-auto">
       <div role="group" aria-label="분야" className="grid grid-cols-4 gap-1 md:grid-cols-8 xl:flex xl:flex-col xl:gap-0.5">
-        <Item icon={LayoutGrid} label="전체" count={p.total} on={!p.cats.length} onClick={() => p.onCats([])} />
+        <FilterItem icon={LayoutGrid} label="전체" count={p.total} on={!p.cats.length} onClick={() => p.onCats([])} />
         {CATEGORIES.map((c) => (
-          <Item key={c.id} icon={c.icon} label={c.label} count={p.catCount.get(c.id) ?? 0} on={p.cats.includes(c.id)} onClick={() => p.onCats(toggle(p.cats, c.id))} />
+          <FilterItem key={c.id} icon={c.icon} label={c.label} count={p.catCount.get(c.id) ?? 0} on={p.cats.includes(c.id)} onClick={() => p.onCats(toggle(p.cats, c.id))} />
         ))}
       </div>
       <div className="flex gap-1 xl:flex-col xl:gap-6">
         <div role="group" aria-label="심각도" className="grid flex-1 grid-cols-3 gap-1 xl:flex xl:flex-none xl:flex-col xl:gap-0.5">
           {SEVERITIES.map((l) => (
-            <Item key={l.id} row icon={l.icon} tag={TAG[l.id]} label={l.label} count={p.levelCount.get(l.id) ?? 0} on={p.levels.includes(l.id)} onClick={() => p.onLevels(toggle(p.levels, l.id))} />
+            <FilterItem key={l.id} row icon={l.icon} tag={TAG[l.id]} label={l.label} count={p.levelCount.get(l.id) ?? 0} on={p.levels.includes(l.id)} onClick={() => p.onLevels(toggle(p.levels, l.id))} />
           ))}
         </div>
         <div role="group" aria-label="공격 유형" className="hidden flex-col gap-0.5 xl:flex">{attacks}</div>
@@ -52,7 +52,8 @@ export function Filters(p: Props) {
   )
 }
 
-function Item({ icon: Icon, label, count, on, onClick, tag, row }: {
+/** 아이콘, 이름, 건수. row 는 한 줄로 눕힌 모양 */
+export function FilterItem({ icon: Icon, label, count, on, onClick, tag, row }: {
   icon: LucideIcon; label: string; count: number; on: boolean; onClick: () => void; tag?: string; row?: boolean
 }) {
   return (

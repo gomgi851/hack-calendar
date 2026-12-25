@@ -1,0 +1,33 @@
+import { BriefcaseBusiness, CalendarDays, FolderGit2, MessageSquareQuote, ScrollText, type LucideIcon } from "lucide-react"
+import { useCallback, useEffect, useState } from "react"
+
+export type Page = "incidents" | "projects" | "papers" | "opinions" | "jobs"
+export const PAGES: { id: Page; label: string; icon: LucideIcon }[] = [
+  { id: "incidents", label: "사고", icon: CalendarDays },
+  { id: "projects", label: "프로젝트", icon: FolderGit2 },
+  { id: "papers", label: "논문", icon: ScrollText },
+  { id: "opinions", label: "의견", icon: MessageSquareQuote },
+  { id: "jobs", label: "채용", icon: BriefcaseBusiness },
+]
+const read = (): Page => PAGES.find((p) => p.id === new URLSearchParams(location.search).get("p"))?.id ?? "incidents"
+
+/** 메뉴를 옮길 때 보던 주소를 기억해 두었다가 돌아오면 그대로 연다 */
+const last: Partial<Record<Page, string>> = {}
+
+export function usePage() {
+  const [page, setPage] = useState(read)
+  useEffect(() => {
+    const back = () => setPage(read())
+    addEventListener("popstate", back)
+    return () => removeEventListener("popstate", back)
+  }, [])
+  const go = useCallback((next: Page) => {
+    const now = read()
+    if (next === now) return
+    last[now] = location.search
+    history.pushState(null, "", last[next] || (next === "incidents" ? location.pathname : `?p=${next}`))
+    setPage(next)
+    scrollTo(0, 0)
+  }, [])
+  return [page, go] as const
+}

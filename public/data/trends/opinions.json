@@ -1,0 +1,247 @@
+{
+  "updatedAt": "2026-12-25T18:35:47+09:00",
+  "items": [
+    {
+      "id": "7bf84459bebff953ec43",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210471",
+      "title": "[김승주 교수 칼럼] 각국의 사이버 위기 대비 권고, 국가 붕괴가 아닌 일시적 마비에 대비하라는 것",
+      "titleKo": null,
+      "author": null,
+      "publisher": "데일리시큐",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2026-12-24T08:43:49+09:00"
+    },
+    {
+      "id": "7a619b0a60a58c76c111",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210464",
+      "title": "[서정택 교수 OT보안 칼럼] AI에게 공장 열쇠를 맡겼다, 자물쇠는 누가 채우나",
+      "titleKo": null,
+      "author": null,
+      "publisher": "데일리시큐",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2026-12-23T15:10:13+09:00"
+    },
+    {
+      "id": "233ca645f32cde83fef8",
+      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
+      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
+      "titleKo": "미 해외정보감시법 702조, 연장됐지만 여전히 영장 요건이 필요하다",
+      "author": "Matthew Guariglia, India McKinney, Maddie Daly",
+      "publisher": "EFF",
+      "region": "global",
+      "topic": "privacy",
+      "publishedAt": "2026-12-23T06:32:12+09:00"
+    },
+    {
+      "id": "ae30339ad43213fdabfc",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148175",
+      "title": "[기자수첩] 면접장마다 익숙한 얼굴, 끝나지 않는 ‘보안 젠가’",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2026-12-22T16:35:56+09:00"
+    },
+    {
+      "id": "37e2f338f80492a3c2dc",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148106",
+      "title": "[배종찬의 보안 빅데이터] 협력사 해킹되면 줄줄이 무너지는 ‘연결 함정’",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "cloud",
+      "publishedAt": "2026-12-18T17:20:00+09:00"
+    },
+    {
+      "id": "e7011a54762aec1ba115",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148094",
+      "title": "[이슈칼럼] AI 시대, 선제적 예방과 회복력 중심의 디지털 보호체계로 전환할 때",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2026-12-18T11:32:56+09:00"
+    },
+    {
+      "id": "584675bf0dfd84ba90a3",
+      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
+      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+      "titleKo": "오픈AI와 앤트로픽의 암호 연구 금지로 우리가 더 안전해지지는 않는다",
+      "author": "Jacob Hoffman-Andrews",
+      "publisher": "EFF",
+      "region": "global",
+      "topic": "crypto",
+      "publishedAt": "2026-12-17T05:20:49+09:00"
+    },
+    {
+      "id": "b5df29222b30fdf2b5dd",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148039",
+      "title": "[배종찬의 보안 빅데이터] 우리 아파트 공동현관 비밀번호는 안전한가",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "privacy",
+      "publishedAt": "2026-12-16T14:40:00+09:00"
+    },
+    {
+      "id": "f08e57f7cb621d143774",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148036",
+      "title": "[이슈칼럼] 2026년 사이버 위기의 ‘혹독한 청구서’",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2026-12-16T11:10:01+09:00"
+    },
+    {
+      "id": "ff418bb903c71a8504a5",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148020",
+      "title": "[전승재의 Law & Privacy] AI발 해킹 시대, 개인정보보호법이 예방의 성과를 읽어내려면",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2026-12-15T17:11:06+09:00"
+    },
+    {
+      "id": "f90269eeb6370fe50d7d",
+      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
+      "titleKo": "경찰은 왜 플록의 차량 번호판 인식 데이터를 조회했을까? “그냥요.”",
+      "author": "Rindala Alajaji, Dave Maass",
+      "publisher": "EFF",
+      "region": "global",
+      "topic": "privacy",
+      "publishedAt": "2026-12-15T07:01:02+09:00"
+    },
+    {
+      "id": "fb6aa35a15f35e56f339",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147964",
+      "title": "[이슈칼럼] 망분리로 돌아가면 안전해질까 - AI 공격 시대, 보호와 회복력의 결합",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2026-12-14T13:12:19+09:00"
+    },
+    {
+      "id": "c893b8c1d963bbed33c7",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147943",
+      "title": "[한국정보공학기술사 보안을 論하다–53] 당신의 개인정보는 얼마인가?",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "privacy",
+      "publishedAt": "2026-12-14T07:55:00+09:00"
+    },
+    {
+      "id": "f2b09be668af7cb1852e",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147879",
+      "title": "[배종찬의 보안 빅데이터] 해킹당한 내 개인정보는 과연 얼마짜리인가",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "privacy",
+      "publishedAt": "2026-12-12T10:39:00+09:00"
+    },
+    {
+      "id": "f2b660a44ba094481194",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s",
+      "title": "Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s",
+      "titleKo": "미 의회가 1980년대 영상 정보 보호법에서 배울 점",
+      "author": "Mario Trujillo",
+      "publisher": "EFF",
+      "region": "global",
+      "topic": "privacy",
+      "publishedAt": "2026-12-11T06:45:25+09:00"
+    },
+    {
+      "id": "17f237dd2c07529e39a3",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
+      "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2026-12-10T16:38:07+09:00"
+    },
+    {
+      "id": "91a3d2f10b4a661dc397",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147877",
+      "title": "[배종찬의 보안 빅데이터] LG에너지솔루션 ‘해킹 셧다운’의 뼈아픈 경고",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2026-12-09T10:29:59+09:00"
+    },
+    {
+      "id": "f5b54c566e91fcde9bdc",
+      "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+      "title": "What This Week's Cryptography News Means for You",
+      "titleKo": "이번 주 암호학 소식이 우리에게 미치는 영향",
+      "author": "Jacob Hoffman-Andrews, Erica Portnoy",
+      "publisher": "EFF",
+      "region": "global",
+      "topic": "crypto",
+      "publishedAt": "2026-12-04T05:38:31+09:00"
+    },
+    {
+      "id": "518c7440f89942ded725",
+      "url": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
+      "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
+      "titleKo": "정보 유출 사실을 알리기 어려운 이유와 피해 기업들과 주고받은 수백 통의 이메일에서 배운 점",
+      "author": "Troy Hunt",
+      "publisher": "Troy Hunt",
+      "region": "global",
+      "topic": "privacy",
+      "publishedAt": "2026-11-23T16:58:47+09:00"
+    },
+    {
+      "id": "e6a316b7a288ed6e6e89",
+      "url": "https://blog.mozilla.org/security/2026/11/10/open-research-stronger-privacy-making-firefox-users-harder-to-fingerprint/",
+      "title": "Open research, stronger privacy: Making Firefox users harder to fingerprint",
+      "titleKo": "공개 연구로 개인정보 보호 강화하기 — 파이어폭스 사용자를 브라우저 지문으로 식별하기 어렵게 만드는 법",
+      "author": "Tom Ritter, Frederik Braun and Christoph Kerschbaumer",
+      "publisher": "Mozilla Security Blog",
+      "region": "global",
+      "topic": "privacy",
+      "publishedAt": "2026-11-11T03:36:02+09:00"
+    },
+    {
+      "id": "7e75b9009b3b0ccbcfcd",
+      "url": "https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems",
+      "title": "Design Tenets for Agent Identity Management Systems",
+      "titleKo": "에이전트 신원 관리 시스템의 설계 원칙",
+      "author": "Harold Booth, Bill Fisher, Ryan Galluzzo, Tom Clancy",
+      "publisher": "NIST",
+      "region": "global",
+      "topic": "ai",
+      "publishedAt": "2026-10-27T21:00:00+09:00"
+    },
+    {
+      "id": "8821d073fe28a9ca6f3b",
+      "url": "https://www.nist.gov/blogs/cybersecurity-insights/back-future-why-agentic-ai-needs-strong-identity-foundation",
+      "title": "Back to the Future: Why Agentic AI Needs a Strong Identity Foundation",
+      "titleKo": "미래로 돌아가다 — 자율형 AI에 탄탄한 신원 관리 체계가 필요한 이유",
+      "author": "Bill Fisher, Ryan Galluzzo",
+      "publisher": "NIST",
+      "region": "global",
+      "topic": "ai",
+      "publishedAt": "2026-08-27T21:00:00+09:00"
+    }
+  ]
+}

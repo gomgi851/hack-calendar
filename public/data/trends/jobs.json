@@ -1,0 +1,190 @@
+{
+  "updatedAt": "2026-12-25T18:33:04+09:00",
+  "series": [
+    {
+      "id": "kr-information",
+      "label": "국내 정보보안 종사자",
+      "unit": "명",
+      "region": "kr",
+      "source": {
+        "publisher": "과학기술정보통신부·KISIA",
+        "title": "2025년 정보보호산업 실태조사 결과",
+        "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291919"
+      },
+      "points": [
+        {
+          "period": "2023",
+          "value": 23947
+        },
+        {
+          "period": "2024",
+          "value": 23987
+        },
+        {
+          "period": "2025",
+          "value": 27288
+        }
+      ]
+    },
+    {
+      "id": "kr-physical",
+      "label": "국내 물리보안 종사자",
+      "unit": "명",
+      "region": "kr",
+      "source": {
+        "publisher": "과학기술정보통신부·KISIA",
+        "title": "2025년 정보보호산업 실태조사 결과",
+        "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291919"
+      },
+      "points": [
+        {
+          "period": "2023",
+          "value": 36361
+        },
+        {
+          "period": "2024",
+          "value": 42380
+        },
+        {
+          "period": "2025",
+          "value": 42097
+        }
+      ]
+    },
+    {
+      "id": "uk-core",
+      "label": "영국 보안 전담 직무 공고",
+      "unit": "건",
+      "region": "global",
+      "source": {
+        "publisher": "영국 과학혁신기술부(DSIT)",
+        "title": "Cyber security skills in the UK labour market 2026",
+        "url": "https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2026/cyber-security-skills-in-the-uk-labour-market-2026"
+      },
+      "points": [
+        {
+          "period": "2023",
+          "value": 48492
+        },
+        {
+          "period": "2024",
+          "value": 32671
+        },
+        {
+          "period": "2025",
+          "value": 34932
+        }
+      ]
+    },
+    {
+      "id": "uk-automation",
+      "label": "영국 보안 공고 중 자동화 기술 요구",
+      "unit": "%",
+      "region": "global",
+      "source": {
+        "publisher": "영국 과학혁신기술부(DSIT)",
+        "title": "Cyber security skills in the UK labour market 2026",
+        "url": "https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2026/cyber-security-skills-in-the-uk-labour-market-2026"
+      },
+      "points": [
+        {
+          "period": "2023",
+          "value": 9
+        },
+        {
+          "period": "2024",
+          "value": 11
+        },
+        {
+          "period": "2025",
+          "value": 15
+        }
+      ]
+    },
+    {
+      "id": "uk-pay",
+      "label": "영국 보안 공고 중 급여 미표시",
+      "unit": "%",
+      "region": "global",
+      "source": {
+        "publisher": "영국 과학혁신기술부(DSIT)",
+        "title": "Cyber security skills in the UK labour market 2026",
+        "url": "https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2026/cyber-security-skills-in-the-uk-labour-market-2026"
+      },
+      "points": [
+        {
+          "period": "2023",
+          "value": 70
+        },
+        {
+          "period": "2024",
+          "value": 75
+        },
+        {
+          "period": "2025",
+          "value": 76
+        }
+      ]
+    },
+    {
+      "id": "uk-agency",
+      "label": "영국 보안 공고 중 채용 대행사 비율",
+      "unit": "%",
+      "region": "global",
+      "source": {
+        "publisher": "영국 과학혁신기술부(DSIT)",
+        "title": "Cyber security skills in the UK labour market 2026",
+        "url": "https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2026/cyber-security-skills-in-the-uk-labour-market-2026"
+      },
+      "points": [
+        {
+          "period": "2023",
+          "value": 42
+        },
+        {
+          "period": "2024",
+          "value": 33
+        },
+        {
+          "period": "2025",
+          "value": 26
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "19b2a293016db3ed7b40",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148202",
+      "title": "전산·보안 예산 빠진 ‘2차 공공기관 지방이전’, IDC·관제·인력 쟁점",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "network",
+      "publishedAt": "2026-12-23T17:13:49+09:00"
+    },
+    {
+      "id": "ae30339ad43213fdabfc",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148175",
+      "title": "[기자수첩] 면접장마다 익숙한 얼굴, 끝나지 않는 ‘보안 젠가’",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2026-12-22T16:35:56+09:00"
+    },
+    {
+      "id": "9bd1a30719840bf3a1da",
+      "url": "https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2026",
+      "title": "Cyber security skills in the UK labour market 2026",
+      "titleKo": "2026년 영국 노동시장의 사이버보안 역량",
+      "author": null,
+      "publisher": "GOV.UK",
+      "region": "global",
+      "topic": "other",
+      "publishedAt": "2026-09-29T17:30:03+09:00"
+    }
+  ]
+}
