@@ -221,6 +221,16 @@ export interface JobsFile {
     /** period 는 "2025" 나 "2026-03" */
     points: { period: string; value: number }[]
   }[]
+  /** KOSIS 직종 134(네트워크·정보보안 전문가) 공식 반기 수급 요약 */
+  occupation?: {
+    period: string
+    label: string
+    openings: number
+    hired: number
+    unfilled: number
+    planned: number
+    sourceUrl: string
+  }
   /** 실시간 국내 보안 채용 공고 */
   postings?: JobPosting[]
   /** 채용·인력 변화를 다룬 기사와 보고서 */

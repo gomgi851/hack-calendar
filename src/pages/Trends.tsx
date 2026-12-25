@@ -334,8 +334,21 @@ function Jobs({ q }: { q: string }) {
       ]}
       before={
         !activeJob && !picked[0] && charts.length > 0 && (
-          <section className="flex flex-col gap-3">
-            <h2 className="text-2xl font-black tracking-tight"><span className="mr-1.5 text-base font-bold text-soft">2026</span>월별 보안 채용 추이</h2>
+          <section className="flex flex-col gap-4">
+            <h2 className="text-2xl font-black tracking-tight"><span className="mr-1.5 text-base font-bold text-soft">2026</span>월별 보안·IT 채용 추이</h2>
+            {data?.occupation && regionFilter !== "global" && (
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-2 rounded-xl bg-paper px-5 py-3.5 text-[15px]">
+                <a href={data.occupation.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex items-center font-extrabold hover:underline">
+                  {data.occupation.label}
+                  <span className="ml-2 text-sm font-semibold text-soft">{data.occupation.period} · KOSIS</span>
+                  <Out />
+                </a>
+                <span className="font-semibold">구인 <b className="font-extrabold">{data.occupation.openings.toLocaleString("ko-KR")}명</b></span>
+                <span className="font-semibold">채용 <b className="font-extrabold">{data.occupation.hired.toLocaleString("ko-KR")}명</b></span>
+                <span className="font-semibold">미충원 <b className="font-extrabold text-alert">{data.occupation.unfilled.toLocaleString("ko-KR")}명</b></span>
+                <span className="font-semibold">채용계획 <b className="font-extrabold">{data.occupation.planned.toLocaleString("ko-KR")}명</b></span>
+              </div>
+            )}
             <div className="grid gap-4 md:grid-cols-2 2xl:grid-cols-3">
               {charts.map((s) => <Chart key={s.id} series={s} />)}
             </div>

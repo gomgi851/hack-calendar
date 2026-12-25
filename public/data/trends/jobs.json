@@ -1,6 +1,165 @@
 {
-  "updatedAt": "2026-12-25T19:22:00+09:00",
+  "updatedAt": "2026-12-25T19:32:06+09:00",
   "series": [
+    {
+      "id": "kr-kosis-si-vac",
+      "label": "국내 SI·보안·시스템관리 빈일자리",
+      "unit": "명",
+      "region": "kr",
+      "source": {
+        "publisher": "KOSIS 고용노동부",
+        "title": "사업체노동력조사 산업별 빈일자리·입직자 (DT_118N_MON066)",
+        "url": "https://kosis.kr/statHtml/statHtml.do?orgId=118&tblId=DT_118N_MON066"
+      },
+      "points": [
+        {
+          "period": "2026-01",
+          "value": 766
+        },
+        {
+          "period": "2026-02",
+          "value": 963
+        },
+        {
+          "period": "2026-03",
+          "value": 582
+        },
+        {
+          "period": "2026-04",
+          "value": 615
+        },
+        {
+          "period": "2026-05",
+          "value": 737
+        },
+        {
+          "period": "2026-06",
+          "value": 778
+        },
+        {
+          "period": "2026-07",
+          "value": 675
+        },
+        {
+          "period": "2026-08",
+          "value": 834
+        },
+        {
+          "period": "2026-09",
+          "value": 973
+        },
+        {
+          "period": "2026-10",
+          "value": 981
+        }
+      ]
+    },
+    {
+      "id": "kr-kosis-it-vac",
+      "label": "국내 정보통신업 전체 빈일자리",
+      "unit": "명",
+      "region": "kr",
+      "source": {
+        "publisher": "KOSIS 고용노동부",
+        "title": "사업체노동력조사 산업별 빈일자리·입직자 (DT_118N_MON066)",
+        "url": "https://kosis.kr/statHtml/statHtml.do?orgId=118&tblId=DT_118N_MON066"
+      },
+      "points": [
+        {
+          "period": "2026-01",
+          "value": 4540
+        },
+        {
+          "period": "2026-02",
+          "value": 5803
+        },
+        {
+          "period": "2026-03",
+          "value": 5746
+        },
+        {
+          "period": "2026-04",
+          "value": 5227
+        },
+        {
+          "period": "2026-05",
+          "value": 4779
+        },
+        {
+          "period": "2026-06",
+          "value": 4725
+        },
+        {
+          "period": "2026-07",
+          "value": 4532
+        },
+        {
+          "period": "2026-08",
+          "value": 4611
+        },
+        {
+          "period": "2026-09",
+          "value": 4769
+        },
+        {
+          "period": "2026-10",
+          "value": 4864
+        }
+      ]
+    },
+    {
+      "id": "kr-kosis-it-hire",
+      "label": "국내 정보통신업 신규 채용(입직)",
+      "unit": "명",
+      "region": "kr",
+      "source": {
+        "publisher": "KOSIS 고용노동부",
+        "title": "사업체노동력조사 산업별 빈일자리·입직자 (DT_118N_MON066)",
+        "url": "https://kosis.kr/statHtml/statHtml.do?orgId=118&tblId=DT_118N_MON066"
+      },
+      "points": [
+        {
+          "period": "2026-01",
+          "value": 20229
+        },
+        {
+          "period": "2026-02",
+          "value": 17194
+        },
+        {
+          "period": "2026-03",
+          "value": 22167
+        },
+        {
+          "period": "2026-04",
+          "value": 23969
+        },
+        {
+          "period": "2026-05",
+          "value": 15207
+        },
+        {
+          "period": "2026-06",
+          "value": 16115
+        },
+        {
+          "period": "2026-07",
+          "value": 19391
+        },
+        {
+          "period": "2026-08",
+          "value": 17163
+        },
+        {
+          "period": "2026-09",
+          "value": 17717
+        },
+        {
+          "period": "2026-10",
+          "value": 15538
+        }
+      ]
+    },
     {
       "id": "kr-alio-sec",
       "label": "국내 공공기관 IT 보안 공고",
@@ -403,6 +562,15 @@
       "publishedAt": "2026-09-29T17:30:03+09:00"
     }
   ],
+  "occupation": {
+    "period": "2026년 상반기",
+    "label": "네트워크·정보보안 전문가 (직종 134)",
+    "openings": 1934,
+    "hired": 1775,
+    "unfilled": 159,
+    "planned": 861,
+    "sourceUrl": "https://kosis.kr/statHtml/statHtml.do?orgId=118&tblId=DT_118N_DEN062"
+  },
   "postings": [
     {
       "id": "jumpit-55925068",
@@ -1234,12 +1402,12 @@
       "topic": "other"
     },
     {
-      "id": "jumpit-55686475",
-      "title": "TA(Techical Achitect) 경력(6~8)",
+      "id": "jumpit-55686454",
+      "title": "TA(Techical Achitect) 경력(9~11)",
       "company": "엘아이지시스템",
-      "url": "https://jumpit.saramin.co.kr/position/55686475",
+      "url": "https://jumpit.saramin.co.kr/position/55686454",
       "source": "점핏",
-      "career": "경력 6~8년",
+      "career": "경력 9~11년",
       "experience": "experienced",
       "location": "서울",
       "deadline": "2026-12-27",
@@ -1251,12 +1419,12 @@
       "topic": "other"
     },
     {
-      "id": "jumpit-55686454",
-      "title": "TA(Techical Achitect) 경력(9~11)",
+      "id": "jumpit-55686475",
+      "title": "TA(Techical Achitect) 경력(6~8)",
       "company": "엘아이지시스템",
-      "url": "https://jumpit.saramin.co.kr/position/55686454",
+      "url": "https://jumpit.saramin.co.kr/position/55686475",
       "source": "점핏",
-      "career": "경력 9~11년",
+      "career": "경력 6~8년",
       "experience": "experienced",
       "location": "서울",
       "deadline": "2026-12-27",
@@ -1321,22 +1489,6 @@
       "topic": "privacy"
     },
     {
-      "id": "jumpit-55665604",
-      "title": "PIA자격/개인정보보호컨설팅(1~3년)",
-      "company": "대진정보통신",
-      "url": "https://jumpit.saramin.co.kr/position/55665604",
-      "source": "점핏",
-      "career": "경력 1~3년",
-      "experience": "experienced",
-      "location": "서울 관악구",
-      "deadline": "2026-12-26",
-      "skills": [
-        "ISMS",
-        "CPPG"
-      ],
-      "topic": "privacy"
-    },
-    {
       "id": "jumpit-55672361",
       "title": "통합보안관리 엔지니어(신입)",
       "company": "이너버스",
@@ -1355,6 +1507,22 @@
         "vmware"
       ],
       "topic": "cloud"
+    },
+    {
+      "id": "jumpit-55665604",
+      "title": "PIA자격/개인정보보호컨설팅(1~3년)",
+      "company": "대진정보통신",
+      "url": "https://jumpit.saramin.co.kr/position/55665604",
+      "source": "점핏",
+      "career": "경력 1~3년",
+      "experience": "experienced",
+      "location": "서울 관악구",
+      "deadline": "2026-12-26",
+      "skills": [
+        "ISMS",
+        "CPPG"
+      ],
+      "topic": "privacy"
     },
     {
       "id": "jumpit-55666367",

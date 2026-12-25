@@ -87,7 +87,7 @@ export function validate(name, data, now = Date.now()) {
     }
   }
   at = "jobs.series"
-  check(Array.isArray(data.series) && data.series.length >= 4 && data.series.length <= 8, "개수")
+  check(Array.isArray(data.series) && data.series.length >= 4 && data.series.length <= 12, "개수")
   for (const s of data.series) {
     check(text(s?.id) && !ids.has(s.id), "id")
     ids.add(s.id)

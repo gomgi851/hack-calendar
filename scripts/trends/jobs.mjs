@@ -22,6 +22,11 @@ const indeed = {
   title: "Indeed Job Postings Tracker by Sector (2020.02=100)",
   url: "https://github.com/hiring-lab/job_postings_tracker",
 }
+const kosis = {
+  publisher: "KOSIS 고용노동부",
+  title: "사업체노동력조사 산업별 빈일자리·입직자 (DT_118N_MON066)",
+  url: "https://kosis.kr/statHtml/statHtml.do?orgId=118&tblId=DT_118N_MON066",
+}
 
 function monthly2026(id, label, unit, region, source, values) {
   return {
@@ -30,14 +35,17 @@ function monthly2026(id, label, unit, region, source, values) {
   }
 }
 
-// 2026년 1~12월 월별 보안 채용 추이 (수집 시 실시간 갱신, 실패 시 검증된 기준값 유지)
+// 2026년 월별 보안·IT 채용 추이 (수집 시 KOSIS·잡알리오·Indeed 실시간 갱신, 실패 시 검증된 기준값 유지)
 export const series = [
+  monthly2026("kr-kosis-si-vac", "국내 SI·보안·시스템관리 빈일자리", "명", "kr", kosis, [766, 963, 582, 615, 737, 778, 675, 834, 973, 981]),
+  monthly2026("kr-kosis-it-vac", "국내 정보통신업 전체 빈일자리", "명", "kr", kosis, [4540, 5803, 5746, 5227, 4779, 4725, 4532, 4611, 4769, 4864]),
+  monthly2026("kr-kosis-it-hire", "국내 정보통신업 신규 채용(입직)", "명", "kr", kosis, [20229, 17194, 22167, 23969, 15207, 16115, 19391, 17163, 17717, 15538]),
   monthly2026("kr-alio-sec", "국내 공공기관 IT 보안 공고", "건", "kr", alio, [12, 10, 11, 12, 11, 4, 14, 5, 12, 9, 11, 6]),
   monthly2026("kr-alio-share", "공공기관 IT 채용 중 보안 비중", "%", "kr", alio, [12.9, 10.1, 8.5, 12.1, 12.1, 7.4, 12.8, 6.7, 11.4, 11.1, 14.1, 12.2]),
   monthly2026("kr-alio-infosec", "국내 공공기관 정보보호 전담 공고", "건", "kr", alio, [8, 4, 7, 3, 3, 2, 2, 2, 6, 6, 6, 6]),
   monthly2026("kr-incidents-2026", "국내 해킹 사고 (월별 비교)", "건", "kr", cal, [15, 15, 18, 13, 6, 12, 21, 27, 47, 95, 176, 226]),
-  monthly2026("us-it-infra", "미국 IT 인프라·운영 채용 지수", "pt", "global", indeed, [65.7, 70.0, 72.3, 70.1, 70.8, 72.7, 73.6, 71.7, 71.0, 71.4, 72.2, 71.4]),
-  monthly2026("us-it-systems", "미국 IT 시스템·솔루션 채용 지수", "pt", "global", indeed, [69.1, 75.1, 75.5, 77.6, 77.7, 81.1, 75.5, 76.1, 79.9, 79.4, 80.9, 77.8]),
+  monthly2026("us-it-infra", "미국 IT 인프라·운영 채용 지수", "pt", "global", indeed, [65.0, 69.2, 71.5, 69.4, 70.1, 72.0, 72.9, 71.0, 70.3, 70.7, 71.4, 72.9]),
+  monthly2026("us-it-systems", "미국 IT 시스템·솔루션 채용 지수", "pt", "global", indeed, [68.3, 74.2, 74.6, 76.7, 76.8, 80.2, 74.6, 75.2, 79.0, 78.5, 79.9, 79.3]),
 ]
 
 export function reports(data) {
@@ -441,21 +449,105 @@ export function dedupePostings(list) {
   return out
 }
 
+export async function fetchKosisMonthly2026(apiKey = process.env.KOSIS_API_KEY, fetchFn = fetch) {
+  if (!apiKey) return null
+  const query = async (params) => {
+    const url = "https://kosis.kr/openapi/Param/statisticsParameterData.do?" + new URLSearchParams({
+      method: "getList", apiKey, format: "json", jsonVD: "Y", ...params,
+    })
+    const res = await fetchFn(url, { headers: { "User-Agent": "hack-calendar" }, signal: AbortSignal.timeout(15000) })
+    if (!res.ok) throw Error(`KOSIS HTTP ${res.status}`)
+    const data = await res.json()
+    if (!Array.isArray(data)) throw Error("KOSIS 응답 형식 오류")
+    return data
+  }
+
+  const [monRows, occRows] = await Promise.all([
+    query({
+      orgId: "118",
+      tblId: "DT_118N_MON066",
+      objL1: "260225INDUSTRY_11SJ+260225INDUSTRY_11SJ62",
+      objL2: "13102732820SIZES.0",
+      itmId: "16118MF_5+16118MF_8",
+      prdSe: "M",
+      startPrdDe: "202601",
+      endPrdDe: "202612",
+    }),
+    query({
+      orgId: "118",
+      tblId: "DT_118N_DEN062",
+      objL1: "15118REG2012_00",
+      objL2: "13102110322SIZES.00",
+      objL3: "keco2026_134",
+      itmId: "13103110322DD_2+13103110322DD_3+13103110322DD_4+13103110322DD_7",
+      prdSe: "H",
+      startPrdDe: "202601",
+      endPrdDe: "202602",
+    }).catch(() => []),
+  ])
+
+  const collectPts = (indCode, itmId) => monRows
+    .filter(r => r.C1 === indCode && r.ITM_ID === itmId && /^\d{6}$/.test(String(r.PRD_DE || "")))
+    .map(r => ({ period: `${r.PRD_DE.slice(0, 4)}-${r.PRD_DE.slice(4, 6)}`, value: Number(r.DT) }))
+    .filter(p => Number.isFinite(p.value))
+    .sort((a, b) => a.period.localeCompare(b.period))
+
+  const siVac = collectPts("260225INDUSTRY_11SJ62", "16118MF_5")
+  const itVac = collectPts("260225INDUSTRY_11SJ", "16118MF_5")
+  const itHire = collectPts("260225INDUSTRY_11SJ", "16118MF_8")
+  if (siVac.length < 3 || itVac.length < 3 || itHire.length < 3) throw Error("KOSIS 2026 월별 데이터 부족")
+
+  const kosisSeries = [
+    { id: "kr-kosis-si-vac", label: "국내 SI·보안·시스템관리 빈일자리", unit: "명", region: "kr", source: kosis, points: siVac },
+    { id: "kr-kosis-it-vac", label: "국내 정보통신업 전체 빈일자리", unit: "명", region: "kr", source: kosis, points: itVac },
+    { id: "kr-kosis-it-hire", label: "국내 정보통신업 신규 채용(입직)", unit: "명", region: "kr", source: kosis, points: itHire },
+  ]
+
+  // 직종 134 (네트워크 시스템 개발자 및 정보보안 전문가) 최신 반기 요약
+  let occupation = null
+  if (occRows.length) {
+    const latest = [...new Set(occRows.map(r => r.PRD_DE))].sort().at(-1)
+    const inLatest = occRows.filter(r => r.PRD_DE === latest)
+    const val = (id) => {
+      const n = Number(inLatest.find(r => r.ITM_ID === id)?.DT)
+      return Number.isFinite(n) ? n : null
+    }
+    const openings = val("13103110322DD_2")
+    const hired = val("13103110322DD_3")
+    const unfilled = val("13103110322DD_4")
+    const planned = val("13103110322DD_7")
+    if (openings !== null && hired !== null) {
+      occupation = {
+        period: `${latest.slice(0, 4)}년 ${latest.endsWith("01") ? "상반기" : "하반기"}`,
+        label: "네트워크·정보보안 전문가 (직종 134)",
+        openings,
+        hired,
+        unfilled: unfilled ?? 0,
+        planned: planned ?? 0,
+        sourceUrl: "https://kosis.kr/statHtml/statHtml.do?orgId=118&tblId=DT_118N_DEN062",
+      }
+    }
+  }
+  return { kosisSeries, occupation }
+}
+
 export async function collectJobs(options = {}) {
   const fetchFn = options.fetch ?? fetch
   const nowMs = options.nowMs ?? Date.now()
   const today = kstDate(nowMs)
 
-  // 1) 2026년 1~12월 월별 보안 채용 추이 집계 (잡알리오 + 해킹 달력 + Indeed Hiring Lab)
-  const [alioRes, indeedRes, incSeries] = await Promise.all([
+  // 1) 2026년 1~12월 월별 보안·IT 채용 추이 집계 (KOSIS + 잡알리오 + 해킹 달력 + Indeed Hiring Lab)
+  const [kosisRes, alioRes, indeedRes, incSeries] = await Promise.all([
+    fetchKosisMonthly2026(process.env.KOSIS_API_KEY, fetchFn).catch((e) => { console.warn("KOSIS 월별 집계 실패:", e.message); return null }),
     fetchAlioMonthly2026(nowMs, fetchFn).catch((e) => { console.warn("잡알리오 월별 집계 실패:", e.message); return null }),
     fetchIndeedMonthly2026(fetchFn).catch((e) => { console.warn("Indeed 월별 집계 실패:", e.message); return null }),
     buildIncidentMonthly2026(nowMs),
   ])
   const liveSeries = [
-    ...(alioRes ?? series.slice(0, 3)),
+    ...(kosisRes?.kosisSeries ?? series.slice(0, 3)),
+    ...(alioRes ?? series.slice(3, 6)),
     incSeries,
-    ...(indeedRes ?? series.slice(4, 6)),
+    ...(indeedRes ?? series.slice(7, 9)),
   ]
 
   // 2) 관련 기사·보고서 + 월별 추이 저장
@@ -486,6 +578,7 @@ export async function collectJobs(options = {}) {
 
   const current = await readJson(OUT_FILE, { updatedAt: kstIso(nowMs), series: liveSeries, items: [] })
   const postings = ok > 0 ? dedupePostings(raw).slice(0, 1000) : (current.postings ?? [])
+  const occupation = kosisRes?.occupation ?? current.occupation ?? null
 
   if (ok > 0 && postings.length > 0) {
     const hist = await readJson(HISTORY_FILE, {})
@@ -493,8 +586,8 @@ export async function collectJobs(options = {}) {
     await writeJsonAtomic(HISTORY_FILE, hist)
   }
 
-  const next = { ...current, updatedAt: kstIso(nowMs), series: liveSeries, postings }
-  if (JSON.stringify([current.series, current.postings]) !== JSON.stringify([liveSeries, postings])) {
+  const next = { ...current, updatedAt: kstIso(nowMs), series: liveSeries, ...(occupation ? { occupation } : {}), postings }
+  if (JSON.stringify([current.series, current.occupation, current.postings]) !== JSON.stringify([liveSeries, occupation, postings])) {
     await writeJsonAtomic(OUT_FILE, next)
     console.log(`jobs 2026 월별 추이(${liveSeries.length}개) + 실시간 공고(${postings.length}건) 저장`)
   }
