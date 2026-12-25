@@ -11489,8 +11489,127 @@
         "by": "gemini-decision-2"
       }
     },
-    "010dbd201783fd03aab2": {
-      "hash": "d73f21f58a570566",
+    "9c1a21fc2ead70473a49": {
+      "hash": "27ab6ce335bfd04e",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "similar": [
+          "2026-12-25-customs",
+          "2026-10-30-douzone-209236-14",
+          "2026-06-29-kfia"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "7f2528617d9c1a29db76": {
+      "hash": "d896b8b51fad1d47",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "ransomware",
+        "reasons": [
+          "general-ransomware"
+        ],
+        "similar": [
+          "2026-06-29-doosan-bobcat",
+          "2026-06-17-comico",
+          "2026-11-22-ds209659"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "2a58591e330efc56a68a": {
+      "hash": "4344866528b55ae0",
+      "assessment": {
+        "severity": "minor",
+        "category": "other",
+        "attack": "intrusion",
+        "reasons": [
+          "general-small-contact"
+        ],
+        "similar": [
+          "2025-12-24-kcsa",
+          "2025-11-22-wins-technet",
+          "2026-10-18-smart-a10"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "56702ad5d4cf19467410": {
+      "hash": "fee026f6ed26c656",
+      "assessment": {
+        "severity": "caution",
+        "category": "education",
+        "attack": "leak",
+        "reasons": [
+          "general-sensitive"
+        ],
+        "similar": [
+          "2026-12-25-jungwon",
+          "2026-12-09-kdu-student",
+          "2026-11-13-douzone-147248-41"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "10add479e928743758d8": {
+      "hash": "fbd9decd734f4446",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "similar": [
+          "2026-11-02-hybe",
+          "2026-12-10-lotte-on",
+          "2026-10-31-bn146908"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "cac2a770f4e828626b34": {
+      "hash": "e34857fc098dd5d8",
+      "assessment": {
+        "severity": "caution",
+        "category": "government",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "similar": [
+          "2026-12-25-customs",
+          "2026-11-14-ds209524",
+          "2026-07-20-knda"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "7b891ab2f06f98355f06": {
+      "hash": "42804ca7a9f0c21a",
+      "assessment": {
+        "severity": "major",
+        "category": "government",
+        "attack": "leak",
+        "reasons": [
+          "strict-scale-10k"
+        ],
+        "similar": [
+          "2026-12-25-customs",
+          "2026-11-23-douzone-147443-54",
+          "2026-09-29-gov24-kids"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "3979b2a84bd8387c062d": {
+      "hash": "4054a4f9df0c14be",
       "assessment": {
         "severity": "major",
         "category": "government",
@@ -11501,24 +11620,24 @@
         "similar": [
           "2026-12-25-customs",
           "2026-12-14-k-eta",
-          "2026-05-24-vol-1365"
+          "2025-06-07-nrf"
         ],
         "by": "gemini-decision-2"
       }
     },
-    "40185a09f5556db8253d": {
-      "hash": "784aed770f66c9f9",
+    "817e82d2e9b6473eb849": {
+      "hash": "d4bf26b2052dcb9a",
       "assessment": {
-        "severity": "minor",
-        "category": "education",
-        "attack": "intrusion",
+        "severity": "caution",
+        "category": "other",
+        "attack": "leak",
         "reasons": [
-          "general-unknown-plain"
+          "general-scale-10k"
         ],
         "similar": [
-          "2026-12-25-yonsei-2",
-          "2026-12-09-ksa-school",
-          "2026-09-18-think-hwangso"
+          "2026-12-25-customs",
+          "2026-10-30-douzone-209207-4",
+          "2026-11-14-yellow-umbrella"
         ],
         "by": "gemini-decision-2"
       }
@@ -11540,20 +11659,36 @@
         "by": "gemini-decision-2"
       }
     },
-    "30ff74450bdc9676bb45": {
-      "hash": "d093407203f4019a",
+    "6b56f6d6f088c9eacbcb": {
+      "hash": "4ab6475584cb8998",
       "assessment": {
         "severity": "caution",
-        "category": "commerce",
+        "category": "education",
         "attack": "ransomware",
         "reasons": [
-          "general-ransomware",
-          "claimed-cap"
+          "general-ransomware"
         ],
         "similar": [
-          "2026-12-24-career-net",
-          "2025-09-21-asset-managers",
-          "2025-06-09-yes24"
+          "2025-12-28-inha",
+          "2026-12-25-yonsei-2",
+          "2025-09-23-uwayapply"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "3111791a34bd86b02704": {
+      "hash": "a8c125f99a927e63",
+      "assessment": {
+        "severity": "major",
+        "category": "education",
+        "attack": "ransomware",
+        "reasons": [
+          "general-ransom-down"
+        ],
+        "similar": [
+          "2025-12-28-inha",
+          "2026-01-12-kyowon",
+          "2026-12-25-yonsei-2"
         ],
         "by": "gemini-decision-2"
       }
@@ -11575,6 +11710,40 @@
         "by": "gemini-decision-2"
       }
     },
+    "42aeb485bad011d4fdb7": {
+      "hash": "0bb74fa22199276a",
+      "assessment": {
+        "severity": "caution",
+        "category": "education",
+        "attack": "ransomware",
+        "reasons": [
+          "general-ransomware"
+        ],
+        "similar": [
+          "2026-12-25-yonsei-2",
+          "2025-12-28-inha",
+          "2026-01-12-kyowon"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "7e7ec10f5eb87c3b1b86": {
+      "hash": "67cefde37ef5551a",
+      "assessment": {
+        "severity": "minor",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-small-contact"
+        ],
+        "similar": [
+          "2026-10-13-malgnsoft",
+          "2026-06-29-kfia",
+          "2026-10-30-douzone-209236-14"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "2b87dd4797920ae2f29c": {
       "hash": "5dc9638d4baf21e7",
       "assessment": {
@@ -11588,6 +11757,23 @@
           "2025-09-21-asset-managers",
           "2026-12-18-dongsung-pharm",
           "2026-12-24-career-net"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "01f104087a9085b56941": {
+      "hash": "62c2c312be70236c",
+      "assessment": {
+        "severity": "major",
+        "category": "finance",
+        "attack": "leak",
+        "reasons": [
+          "strict-account-card"
+        ],
+        "similar": [
+          "2026-10-28-bn146826",
+          "2026-12-23-koces",
+          "2026-09-06-koem-payments"
         ],
         "by": "gemini-decision-2"
       }
@@ -11609,6 +11795,23 @@
         "by": "gemini-decision-2"
       }
     },
+    "94c78c93616d809560c0": {
+      "hash": "94ba25f774e6d3f6",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "ransomware",
+        "reasons": [
+          "general-ransomware"
+        ],
+        "similar": [
+          "2026-11-10-bn147152",
+          "2026-11-25-ds209775",
+          "2026-03-23-kiswire"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "8b7f30a1108ea2fe424f": {
       "hash": "535c398d7a577537",
       "assessment": {
@@ -11622,41 +11825,6 @@
           "2026-12-17-qanda",
           "2026-10-22-yonsei",
           "2026-11-19-jj-univ"
-        ],
-        "by": "gemini-decision-2"
-      }
-    },
-    "626ebadd68d630c34772": {
-      "hash": "0c84996fcf4b1390",
-      "assessment": {
-        "severity": "major",
-        "category": "finance",
-        "attack": "leak",
-        "reasons": [
-          "strict-scale-10k",
-          "strict-rrn"
-        ],
-        "similar": [
-          "2026-12-24-kfb",
-          "2026-10-03-hyundai-capital",
-          "2026-11-27-suhyup-bank"
-        ],
-        "by": "gemini-decision-2"
-      }
-    },
-    "a6dd348bcd1bb308827d": {
-      "hash": "4c23fa8d5a94a7a6",
-      "assessment": {
-        "severity": "major",
-        "category": "finance",
-        "attack": "leak",
-        "reasons": [
-          "strict-scale-10k"
-        ],
-        "similar": [
-          "2026-12-24-kfb",
-          "2025-09-02-lotte-card",
-          "2026-10-03-hyundai-capital"
         ],
         "by": "gemini-decision-2"
       }
@@ -11678,6 +11846,57 @@
         "by": "gemini-decision-2"
       }
     },
+    "6430fa921ef2b01da51b": {
+      "hash": "54bbac6e116eb2d1",
+      "assessment": {
+        "severity": "major",
+        "category": "finance",
+        "attack": "leak",
+        "reasons": [
+          "strict-scale-10k"
+        ],
+        "similar": [
+          "2026-12-24-kfb",
+          "2025-09-02-lotte-card",
+          "2026-10-03-hyundai-capital"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "27f6e6b2f4e705e3895a": {
+      "hash": "0fce252b491a16ea",
+      "assessment": {
+        "severity": "major",
+        "category": "government",
+        "attack": "leak",
+        "reasons": [
+          "strict-scale-10k"
+        ],
+        "similar": [
+          "2026-11-22-kepco",
+          "2026-12-10-court",
+          "2025-09-22-motie-contest"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "a30dd4b75e33f702ca51": {
+      "hash": "2593deacf5ff6102",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "similar": [
+          "2026-12-10-samsung-vdi",
+          "2025-05-09-mastern",
+          "2025-09-27-bizplay"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "477afdb64e3a1909228b": {
       "hash": "5746df50f15ce8ef",
       "assessment": {
@@ -11691,6 +11910,23 @@
           "2026-12-23-homeplus",
           "2026-11-23-kurly",
           "2026-12-10-lotte-on"
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "af45a93a554972cd2202": {
+      "hash": "a4a587efcd1c752e",
+      "assessment": {
+        "severity": "caution",
+        "category": "education",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "similar": [
+          "2026-12-17-qanda",
+          "2026-10-22-yonsei",
+          "2026-11-19-jj-univ"
         ],
         "by": "gemini-decision-2"
       }
@@ -11712,20 +11948,19 @@
         "by": "gemini-decision-2"
       }
     },
-    "e8a14c3156b4c8536aab": {
-      "hash": "8f5d2e654e6b1c5b",
+    "21bcd7c0c1bba51d3ae0": {
+      "hash": "955226365350f540",
       "assessment": {
-        "severity": "major",
-        "category": "finance",
+        "severity": "caution",
+        "category": "other",
         "attack": "leak",
         "reasons": [
-          "strict-medical",
-          "strict-account-card"
+          "general-scale-10k"
         ],
         "similar": [
-          "2026-12-24-snuh",
-          "2025-09-02-lotte-card",
-          "2026-12-14-hanmi"
+          "2026-03-11-i-scream-media",
+          "2026-12-01-nh-sec",
+          "2025-05-13-dior"
         ],
         "by": "gemini-decision-2"
       }

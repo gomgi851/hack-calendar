@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T17:42:05+09:00",
+  "updatedAt": "2026-12-25T18:55:53+09:00",
   "items": [
+    {
+      "id": "9c1a21fc2ead70473a49",
+      "title": "세관신고 웹 뚫렸다…86만 명 개인정보 유출 추정 [자막뉴스]",
+      "publisher": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909808&plink=RSSLINK&cooper=RSSREADER",
+      "publishedAt": "2026-12-25T18:13:34+09:00",
+      "category": null
+    },
+    {
+      "id": "7f2528617d9c1a29db76",
+      "title": "43억 뜯어낸 랜섬웨어 조직원…국제 공조로 7년 만에 송환",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524181",
+      "publishedAt": "2026-12-25T18:10:00+09:00",
+      "category": null
+    },
+    {
+      "id": "2a58591e330efc56a68a",
+      "title": "박세준 대표 \"해킹 신고 100건이라면, 실제 피해는 1000건 이상\"",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122524171",
+      "publishedAt": "2026-12-25T17:56:50+09:00",
+      "category": null
+    },
     {
       "id": "20b30ce4989f7c503875",
       "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
@@ -10,20 +34,52 @@
       "category": "other"
     },
     {
-      "id": "010dbd201783fd03aab2",
-      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
-      "publisher": "보안뉴스",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148243",
-      "publishedAt": "2026-12-25T15:27:49+09:00",
+      "id": "56702ad5d4cf19467410",
+      "title": "중원대학교, 학사 DB 샜나···주민번호·계좌·비밀번호 유출 추정",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029735",
+      "publishedAt": "2026-12-25T17:10:30+09:00",
+      "category": "education"
+    },
+    {
+      "id": "10add479e928743758d8",
+      "title": "‘韓 주민번호’ 격 日 마이넘버 30만명 개인정보 유출",
+      "publisher": "국민일보",
+      "url": "https://www.kmib.co.kr/article/20261225500239",
+      "publishedAt": "2026-12-25T16:27:54+09:00",
+      "category": null
+    },
+    {
+      "id": "cac2a770f4e828626b34",
+      "title": "‘세관신고 웹 해킹’ 관세청 “긴급대응팀 구성…재발 방지 집중”",
+      "publisher": "국민일보",
+      "url": "https://www.kmib.co.kr/article/20261225500225",
+      "publishedAt": "2026-12-25T16:14:56+09:00",
       "category": "government"
     },
     {
-      "id": "40185a09f5556db8253d",
-      "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
-      "publisher": "보안뉴스",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148242",
-      "publishedAt": "2026-12-25T15:01:53+09:00",
-      "category": "education"
+      "id": "7b891ab2f06f98355f06",
+      "title": "AI 해킹에 뚫린 관세청⋯여행자 86만명 개인정보 유출 추정",
+      "publisher": "국민일보",
+      "url": "https://www.kmib.co.kr/article/20261225500216",
+      "publishedAt": "2026-12-25T15:37:25+09:00",
+      "category": "government"
+    },
+    {
+      "id": "3979b2a84bd8387c062d",
+      "title": "[속보]관세청도 AI 해킹에 당했다…86만명 세관신고 정보 등 유출",
+      "publisher": "동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261225/135266474/1",
+      "publishedAt": "2026-12-25T14:47:00+09:00",
+      "category": "government"
+    },
+    {
+      "id": "817e82d2e9b6473eb849",
+      "title": "여행자 세관신고 웹 해킹…\"86만명 정보 노출 추정\"",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01597366645682128",
+      "publishedAt": "2026-12-25T14:39:09+09:00",
+      "category": null
     },
     {
       "id": "fa59518e25511e3dd806",
@@ -34,27 +90,35 @@
       "category": "education"
     },
     {
-      "id": "56e5c75fc77daa76ea95",
-      "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출",
-      "publisher": "보안뉴스",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148241",
-      "publishedAt": "2026-12-25T11:46:55+09:00",
-      "category": "medical"
+      "id": "6b56f6d6f088c9eacbcb",
+      "title": "국내 대학·기업 해킹한 '클롭 랜섬웨어' 조직원 7년 만에 송환",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261224_0003923697",
+      "publishedAt": "2026-12-25T10:30:00+09:00",
+      "category": null
     },
     {
-      "id": "30ff74450bdc9676bb45",
-      "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
-      "publisher": "데일리시큐",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
-      "publishedAt": "2026-12-25T03:05:41+09:00",
-      "category": "commerce"
+      "id": "3111791a34bd86b02704",
+      "title": "국내 대학·기업 전산망 마비시킨 랜섬웨어 조직원…7년여 추적 끝 국내 송환",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612250249353822",
+      "publishedAt": "2026-12-25T10:30:00+09:00",
+      "category": null
     },
     {
-      "id": "d1438417e969a0e40990",
+      "id": "0996204899a6c2d0ad02",
+      "title": "[디깅노트] LG CNS·NHN이 던진 침해사고 과징금 감경의 숙제",
+      "publisher": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682055",
+      "publishedAt": "2026-12-25T07:00:00+09:00",
+      "category": null
+    },
+    {
+      "id": "fa152704b68897bd097b",
       "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
       "publisher": "데일리시큐",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210493",
-      "publishedAt": "2026-12-25T02:53:53+09:00",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210492",
+      "publishedAt": "2026-12-25T02:51:41+09:00",
       "category": "other"
     },
     {
@@ -66,12 +130,44 @@
       "category": "education"
     },
     {
-      "id": "b2fa3930e062fec2880b",
-      "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
-      "publisher": "데일리시큐",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
-      "publishedAt": "2026-12-25T00:13:04+09:00",
+      "id": "2d1e2ca47d1bb7d6b7fd",
+      "title": "퓨쳐스콜레, 라이브클래스 9월 이어 또 뚫려",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029730",
+      "publishedAt": "2026-12-25T00:39:56+09:00",
+      "category": null
+    },
+    {
+      "id": "ddbdf19f274d16562104",
+      "title": "웅진그룹, 계열사 이어 지주사까지 뚫려···임직원 성명·사번 유출",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029727",
+      "publishedAt": "2026-12-24T23:02:51+09:00",
+      "category": null
+    },
+    {
+      "id": "42aeb485bad011d4fdb7",
+      "title": "연세대 서버 해킹 신고 접수…경찰, 랜섬웨어 공격 여부 수사",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261224_0003923818",
+      "publishedAt": "2026-12-24T22:53:48+09:00",
+      "category": "education"
+    },
+    {
+      "id": "3def678efd5beba73971",
+      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224170700002",
+      "publishedAt": "2026-12-24T20:15:55+09:00",
       "category": "medical"
+    },
+    {
+      "id": "7e7ec10f5eb87c3b1b86",
+      "title": "[Leaders] [단독] 삼성전자, 개인정보 1600건 유출… 개보위 조사 착수",
+      "publisher": "IT조선",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004123",
+      "publishedAt": "2026-12-24T18:00:19+09:00",
+      "category": "other"
     },
     {
       "id": "2b87dd4797920ae2f29c",
@@ -82,12 +178,28 @@
       "category": "commerce"
     },
     {
+      "id": "01f104087a9085b56941",
+      "title": "디지서트, 이번엔 결제카드 정보 탈취 당해",
+      "publisher": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67401",
+      "publishedAt": "2026-12-24T17:04:27+09:00",
+      "category": null
+    },
+    {
       "id": "bd865776f4e6c1f37b50",
       "title": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산",
       "publisher": "데일리시큐",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
       "publishedAt": "2026-12-24T16:14:18+09:00",
       "category": "medical"
+    },
+    {
+      "id": "94c78c93616d809560c0",
+      "title": "본그룹 \"랜섬웨어 공격 관련 개인정보 유출 없음 확인\"",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224109900030",
+      "publishedAt": "2026-12-24T14:54:59+09:00",
+      "category": null
     },
     {
       "id": "2da88eb28cb426dd4101",
@@ -106,20 +218,12 @@
       "category": "education"
     },
     {
-      "id": "626ebadd68d630c34772",
-      "title": "은행연합회 해킹…대출모집인 5만9천여 명 개인정보 유출, 주민등록번호까지",
-      "publisher": "데일리시큐",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210473",
-      "publishedAt": "2026-12-24T13:18:50+09:00",
-      "category": "finance"
-    },
-    {
-      "id": "a6dd348bcd1bb308827d",
-      "title": "은행연합회도 뚫려... 대출모집인 5만9000명 개인정보 유출",
-      "publisher": "보안뉴스",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148227",
-      "publishedAt": "2026-12-24T11:30:36+09:00",
-      "category": "finance"
+      "id": "d2f6fc8ab3a29e2cbf1c",
+      "title": "KT클라우드 비즈오피스 해킹…2000여 고객사 '비상'",
+      "publisher": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67371",
+      "publishedAt": "2026-12-24T11:34:41+09:00",
+      "category": "telecom"
     },
     {
       "id": "bab9bcf40128038241c9",
@@ -130,12 +234,52 @@
       "category": "commerce"
     },
     {
+      "id": "6430fa921ef2b01da51b",
+      "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224070500002",
+      "publishedAt": "2026-12-24T11:11:20+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "27f6e6b2f4e705e3895a",
+      "title": "개인정보 152만 건 털린 한전, 비공개 군사자료까지 유출",
+      "publisher": "아이티데일리",
+      "url": "https://www.itdaily.kr/news/articleView.html?idxno=243914",
+      "publishedAt": "2026-12-24T11:04:02+09:00",
+      "category": "government"
+    },
+    {
+      "id": "a30dd4b75e33f702ca51",
+      "title": "토스증권 보안기술팀, 해킹방어 대회 상금 600만원 전액 기부",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261224_0003922642",
+      "publishedAt": "2026-12-24T10:40:11+09:00",
+      "category": "finance"
+    },
+    {
       "id": "477afdb64e3a1909228b",
       "title": "홈플러스, 8700명 임직원 개인정보 유출",
       "publisher": "보안뉴스",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148221",
       "publishedAt": "2026-12-24T10:16:13+09:00",
       "category": "commerce"
+    },
+    {
+      "id": "43511650307efae06a01",
+      "title": "리벨리온, 외부 비인가 접근에 고객 정보 유출",
+      "publisher": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67362",
+      "publishedAt": "2026-12-24T10:01:19+09:00",
+      "category": null
+    },
+    {
+      "id": "af45a93a554972cd2202",
+      "title": "AI 학습 플랫폼 콴다, 11.5만명 추가 정보 유출⋯피해 규모 13배로",
+      "publisher": "아이뉴스24",
+      "url": "https://www.inews24.com/view/9991647",
+      "publishedAt": "2026-12-24T08:52:15+09:00",
+      "category": "education"
     },
     {
       "id": "a4ff8f1170a3f6b820d5",
@@ -146,12 +290,12 @@
       "category": "finance"
     },
     {
-      "id": "e8a14c3156b4c8536aab",
-      "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
-      "publisher": "데일리시큐",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
-      "publishedAt": "2026-12-23T19:56:26+09:00",
-      "category": "finance"
+      "id": "21bcd7c0c1bba51d3ae0",
+      "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148206",
+      "publishedAt": "2026-12-23T17:15:37+09:00",
+      "category": null
     },
     {
       "id": "d14da05b690b67925e72",
