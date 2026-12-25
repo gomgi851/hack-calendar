@@ -5,13 +5,10 @@ import { affectedLabel } from "@/lib/calendar"
 import { attack, category, STATUS } from "@/lib/meta"
 import { severityOf, TAG } from "@/lib/severity"
 import { cn } from "@/lib/utils"
-import { Button } from "./ui/button"
 
 export function IncidentItem({ incident: i, open, onToggle, onIncident }: {
   incident: Case; open: boolean; onToggle: () => void; onIncident: (i: Case) => void
 }) {
-  const c = category(i.category)
-  const a = attack(i.attack)
   const level = severityOf(i.severity)
   return (
     <article id={`i-${i.id}`} className="border-b last:border-b-0">
@@ -29,35 +26,36 @@ export function IncidentItem({ incident: i, open, onToggle, onIncident }: {
         </button>
       </h3>
       {open && (
-        <div className="px-4 pb-4 sm:pl-17">
-          {i.reasons.length > 0 && (
-            <ul aria-label={`${level.label} 판단 근거`} className="mb-2 flex flex-wrap gap-1">
-              {i.reasons.map((r) => <li key={r.label} title={r.text} className={cn("rounded-md px-2 py-0.5 text-sm font-bold", TAG[level.id])}>{r.label}</li>)}
-            </ul>
-          )}
+        <div className="px-4 pb-4">
           <p className="leading-relaxed">{i.summary}</p>
-          <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-semibold text-soft">
-            <span className="flex items-center gap-1.5"><c.icon className="size-4" aria-hidden />{c.label}</span>
-            <span className="flex items-center gap-1.5"><a.icon className="size-4" aria-hidden />{a.label}</span>
-            <span>{STATUS[i.status]}</span>
-            {i.occurredAt && i.occurredAt !== i.date && <span>침해 {i.occurredAt.replaceAll("-", ".")}</span>}
-          </div>
-          <div className="mt-3 flex flex-wrap gap-1.5">
-            {i.sources.map((s) => (
-              <Button key={s.url} variant="line" asChild className="h-10 px-3 text-sm"><a href={s.url} target="_blank" rel="noreferrer" title={s.title}>{s.publisher}<ExternalLink className="size-4" aria-hidden /></a></Button>
-            ))}
-            <ShareButton incident={i} />
-          </div>
-          {i.similar.length > 0 && (
-            <div className="mt-3 flex flex-wrap items-center gap-1.5 text-sm">
-              <span className="font-semibold text-soft">비슷한 사고</span>
-              {i.similar.map((s) => <Button key={s.id} variant="shade" onClick={() => onIncident(s)} title={s.title} className="h-9 px-2.5 text-sm">{s.org}</Button>)}
-            </div>
-          )}
+          <dl className="mt-3 grid grid-cols-[4.75rem_minmax(0,1fr)_2.75rem_minmax(0,1fr)] gap-y-2 border-t pt-3 text-[15px] leading-6">
+            {i.reasons.length > 0 && <Fact label="판단" wide>{i.reasons.map((r) => <span key={r.label} title={r.text} className="block">{r.label}</span>)}</Fact>}
+            <Fact label="분야">{category(i.category).label}</Fact>
+            <Fact label="공격">{attack(i.attack).label}</Fact>
+            <Fact label="상태">{STATUS[i.status]}</Fact>
+            <Fact label="침해">{i.occurredAt ? `${Number(i.occurredAt.slice(5, 7))}월 ${Number(i.occurredAt.slice(8))}일` : "미상"}</Fact>
+            <Fact label="출처" wide>
+              {i.sources.map((s) => (
+                <a key={s.url} href={s.url} target="_blank" rel="noreferrer" title={s.title} className={cn(LINK, "mr-4")}>{s.publisher}<ExternalLink className="size-3.5" aria-hidden /></a>
+              ))}
+              <ShareButton incident={i} />
+            </Fact>
+            {i.similar.length > 0 && (
+              <Fact label="비슷한 사고" wide>
+                {i.similar.map((s) => <button key={s.id} type="button" onClick={() => onIncident(s)} title={s.title} className={cn(LINK, "mr-4")}>{s.org}</button>)}
+              </Fact>
+            )}
+          </dl>
         </div>
       )}
     </article>
   )
+}
+
+const LINK = "inline-flex items-center gap-1 font-semibold underline decoration-line decoration-2 underline-offset-4 hover:decoration-ink"
+
+function Fact({ label, wide, children }: { label: string; wide?: boolean; children: React.ReactNode }) {
+  return <><dt className="text-soft">{label}</dt><dd className={cn("font-semibold", wide && "col-span-3")}>{children}</dd></>
 }
 
 function ShareButton({ incident: i }: { incident: Case }) {
@@ -74,8 +72,8 @@ function ShareButton({ incident: i }: { incident: Case }) {
     } catch { /* 공유 취소 */ }
   }
   return (
-    <Button variant="line" onClick={share} className="h-10 px-3 text-sm">
-      {done ? <><Check className="size-4" />복사됨</> : <><Share2 className="size-4" />공유</>}
-    </Button>
+    <button type="button" onClick={share} className={cn(LINK, "float-right")}>
+      {done ? <><Check className="size-3.5" />복사됨</> : <><Share2 className="size-3.5" />공유</>}
+    </button>
   )
 }

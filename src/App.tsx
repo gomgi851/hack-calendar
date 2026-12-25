@@ -77,7 +77,8 @@ function Calendar({ incidents, news }: { incidents: Case[]; news: NewsItem[] }) 
   const firstMonth = incidents.at(-1)?.date.slice(0, 7) ?? thisMonth
 
   const view = q ? "list" : s.view
-  const dayNews = (newsByDay.get(s.date) ?? []).filter((n) => !s.cats.length || (n.category && s.cats.includes(n.category)))
+  const dayNews = (newsByDay.get(s.date) ?? []).filter((n) =>
+    !s.attacks.length && (!s.cats.length || (n.category && s.cats.includes(n.category))) && (!s.levels.length || (n.severity && s.levels.includes(n.severity))))
 
   const pickDate = (date: string) => {
     const month = date.slice(0, 7)
@@ -100,10 +101,10 @@ function Calendar({ incidents, news }: { incidents: Case[]; news: NewsItem[] }) 
   const goToday = () => set({ date: today, month: thisMonth, id: null, q: "", view: "month" })
 
   return (
-    <div className="mx-auto flex min-h-dvh max-w-[1680px] flex-col gap-3 p-2.5 sm:p-4 lg:h-dvh lg:min-h-[640px]">
+    <div className="mx-auto flex min-h-dvh max-w-[2560px] flex-col gap-3 p-2.5 sm:p-4 lg:h-dvh lg:min-h-[640px]">
       <TopBar view={view} onView={(v) => set({ view: v, q: "" })} q={s.q} onSearch={(v) => set({ q: v })} onHome={goToday} />
       {/* 좁을 때: 달, 필터, 달력, 그날 사고 순서. xl 부터 필터가 왼쪽 줄로 간다 */}
-      <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] content-start gap-3 lg:content-stretch lg:grid-cols-[minmax(0,1fr)_minmax(320px,27%)] lg:grid-rows-[auto_auto_minmax(0,1fr)] xl:grid-cols-[180px_minmax(0,1fr)_minmax(340px,27%)] xl:grid-rows-[auto_minmax(0,1fr)] xl:gap-x-4">
+      <div className="grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] content-start gap-3 lg:content-stretch lg:grid-cols-[minmax(0,1fr)_320px] lg:grid-rows-[auto_auto_minmax(0,1fr)] xl:grid-cols-[164px_minmax(0,1fr)_clamp(320px,25%,520px)] xl:grid-rows-[auto_minmax(0,1fr)] xl:gap-x-4">
         {view === "month" && (
           <div className="xl:col-start-2 xl:row-start-1">
             <MonthNav month={s.month} first={firstMonth} last={thisMonth} byMonth={byMonth} onStep={(n) => goMonth(shiftMonth(s.month, n))} onMonth={goMonth} onToday={goToday} />

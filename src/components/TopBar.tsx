@@ -26,7 +26,7 @@ export function TopBar({ view, onView, q, onSearch, onHome }: {
 
   return (
     <header className="flex flex-wrap items-center gap-2 sm:flex-nowrap">
-      <h1 className="mr-auto sm:mr-2 xl:w-[188px]">
+      <h1 className="mr-auto sm:mr-2 xl:w-[164px]">
         <button type="button" onClick={onHome} className="rounded-md text-xl font-black tracking-tight">해킹 달력</button>
       </h1>
       <label className="relative order-last w-full min-w-0 sm:order-none sm:w-auto sm:flex-1 xl:max-w-md">
