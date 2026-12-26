@@ -1,6 +1,79 @@
 {
-  "updatedAt": "2026-12-26T13:15:56.674Z",
+  "updatedAt": "2026-12-26T17:23:40.796Z",
   "items": {
+    "2026-12-27-fleetune": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [],
+      "playbooks": [
+        "general-intrusion",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-20-juno",
+        "2026-12-19-haezum",
+        "2026-12-21-hankyung"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-20-juno",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-19-haezum",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-21-hankyung",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-zikida": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "클라우드·DB 권한/설정 침해",
+      "facts": [],
+      "playbooks": [
+        "cloud-db-misconfig",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348",
+        "kisa-fd3a47d657d9"
+      ],
+      "similar": [
+        "2026-09-09-mewpot",
+        "2026-12-07-dhl-survey",
+        "2026-12-24-twc"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-09-09-mewpot",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-07-dhl-survey",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-24-twc",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
     "2026-12-25-customs": {
       "severity": "major",
       "category": "government",
@@ -170,7 +243,7 @@
     "2026-12-25-naver-cloud": {
       "severity": "minor",
       "category": "other",
-      "attack": "intrusion",
+      "attack": "leak",
       "reasons": [
         "general-unknown-plain"
       ],
@@ -183,25 +256,64 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-48af1e162579",
-        "kisa-ad0d96b7ca44"
+        "kisa-48af1e162579"
       ],
       "similar": [
-        "2026-12-11-lge",
-        "2026-12-07-lgcns",
-        "2025-10-23-lguplus"
+        "2026-12-24-twc",
+        "2026-12-04-nate",
+        "2026-12-09-emro"
       ],
       "similarMeta": [
         {
-          "id": "2026-12-11-lge",
+          "id": "2026-12-24-twc",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-07-lgcns",
+          "id": "2026-12-04-nate",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2025-10-23-lguplus",
+          "id": "2026-12-09-emro",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-25-sorisaem": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "vector": "랜섬웨어 침해",
+      "facts": [
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "ransomware-outage",
+        "ransomware-extortion"
+      ],
+      "advisories": [
+        "kisa-30582b1c5b25",
+        "kisa-03f1968fe4be"
+      ],
+      "similar": [
+        "2026-12-04-hwasun",
+        "2025-01-06-hitejinro",
+        "2026-09-23-boryung-cordblood"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-04-hwasun",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2025-01-06-hitejinro",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-09-23-boryung-cordblood",
           "why": "같은 공격 유형"
         }
       ],
@@ -730,6 +842,202 @@
         {
           "id": "2026-12-06-lg-ensol",
           "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-24-gist": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 329명",
+        "암호화 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-6ba3c58750b2"
+      ],
+      "similar": [
+        "2026-07-07-sconn",
+        "2026-11-12-multicampus",
+        "2026-11-14-ds209544"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-07-07-sconn",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-12-multicampus",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-14-ds209544",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-24-dktechin": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-03f1968fe4be"
+      ],
+      "similar": [
+        "2026-11-13-kakaowork",
+        "2026-12-16-getsmart",
+        "2026-12-01-amanda"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-13-kakaowork",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-16-getsmart",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-01-amanda",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-24-hilokal": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [],
+      "playbooks": [
+        "general-intrusion",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-11-14-dooray",
+        "2026-12-04-stair",
+        "2026-09-18-ninehire"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-14-dooray",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-04-stair",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-09-18-ninehire",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-24-inje-paik": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 계좌·카드·금융정보"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "crypto-theft"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-12-23-ish",
+        "2026-12-23-seoulpaik",
+        "2026-12-23-koces"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-23-ish",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-23-seoulpaik",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-23-koces",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-24-channelj": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "웹 취약점·웹쉘/SQLi 침입",
+      "facts": [
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "web-sqli-webshell",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-90165b8bb5f3",
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-11-25-ds209732",
+        "2026-11-05-ds209351",
+        "2026-09-23-seolhaeone"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-25-ds209732",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-05-ds209351",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-09-23-seolhaeone",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -1907,6 +2215,45 @@
         {
           "id": "2026-11-26-ds209824",
           "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-21-jeonbuk-agencies": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "finance-gov-strict",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-90165b8bb5f3"
+      ],
+      "similar": [
+        "2026-11-14-ds209524",
+        "2026-11-16-mois-mail",
+        "2026-11-02-douzone-209275-22"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-14-ds209524",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-16-mois-mail",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2026-11-02-douzone-209275-22",
+          "why": "같은 분야"
         }
       ],
       "by": "gemini-decision-2"
