@@ -19,6 +19,7 @@ const HINT: Record<Page, string> = {
   papers: "논문 검색",
   opinions: "의견 검색",
   jobs: "채용·기업·기술 검색",
+  summary: "",
 }
 
 export function TopBar({ page, onPage, q, onSearch, onHome, filter, children }: {
@@ -44,7 +45,7 @@ export function TopBar({ page, onPage, q, onSearch, onHome, filter, children }: 
   }, [])
 
   return (
-    <header className="flex flex-wrap items-center gap-x-2 gap-y-4 lg:flex-nowrap">
+    <header className="flex min-h-11 flex-wrap items-center gap-x-2 gap-y-4 lg:flex-nowrap">
       <h1 className="mr-auto text-xl font-black tracking-tight sm:mr-3 xl:mr-0 xl:w-[172px] 2xl:w-[204px]">
         <button type="button" onClick={onHome} className="rounded-md">해킹 달력</button>
       </h1>
@@ -52,11 +53,12 @@ export function TopBar({ page, onPage, q, onSearch, onHome, filter, children }: 
       {/* 떠 있는 메뉴 둘레로 글이 비치지 않게 바탕색으로 흐린다 */}
       <div aria-hidden className="pointer-events-none fixed inset-x-0 bottom-0 z-40 h-[calc(6.5rem+env(safe-area-inset-bottom))] bg-linear-to-t from-desk from-45% to-transparent sm:hidden" />
       <nav aria-label="메뉴" className="z-40 flex max-sm:fixed max-sm:inset-x-4 max-sm:bottom-[max(0.75rem,env(safe-area-inset-bottom))] max-sm:rounded-3xl max-sm:border max-sm:bg-paper max-sm:px-1 max-sm:shadow-[0_8px_24px_rgb(0_0_0/0.18)] sm:mr-auto sm:gap-0.5 lg:mr-4">
-        {/* 휴대폰은 네 개만: 프로젝트·논문·의견을 '동향'으로 묶는다 */}
+        {/* 휴대폰은 다섯 개만: 프로젝트·논문·의견을 '동향'으로 묶는다 */}
         <PhoneTab id="incidents" page={page} onPage={onPage} />
         <PhoneTab id="advisories" page={page} onPage={onPage} />
         <button type="button" aria-current={trends ? "page" : undefined} onClick={() => !trends && onPage("projects")} className={cn(TAB, trends ? "text-alert" : "text-soft")}><Newspaper className="size-6" aria-hidden />동향</button>
         <PhoneTab id="jobs" page={page} onPage={onPage} />
+        <PhoneTab id="summary" page={page} onPage={onPage} />
         {PAGES.map((p) => (
           <button
             key={p.id} type="button" aria-current={p.id === page ? "page" : undefined} onClick={() => onPage(p.id)}
@@ -69,7 +71,7 @@ export function TopBar({ page, onPage, q, onSearch, onHome, filter, children }: 
           </button>
         ))}
       </nav>
-      <label className={cn("relative order-last w-full min-w-0 lg:order-none lg:w-auto lg:flex-1 xl:max-w-md", !searching && !q && "max-sm:hidden")}>
+      {HINT[page] && <label className={cn("relative order-last w-full min-w-0 lg:order-none lg:w-auto lg:flex-1 xl:max-w-md", !searching && !q && "max-sm:hidden")}>
         <Search className="pointer-events-none absolute top-1/2 left-3 size-[18px] -translate-y-1/2 text-soft" aria-hidden />
         <input
           ref={input}
@@ -86,12 +88,12 @@ export function TopBar({ page, onPage, q, onSearch, onHome, filter, children }: 
             <X className="size-[18px]" />
           </button>
         )}
-      </label>
+      </label>}
       <div className="flex items-center gap-2 lg:ml-auto">
-        <Button size="icon" aria-label={searching || q ? "검색 닫기" : "검색"} className="sm:hidden" onClick={() => {
+        {HINT[page] && <Button size="icon" aria-label={searching || q ? "검색 닫기" : "검색"} className="sm:hidden" onClick={() => {
           if (searching || q) { onSearch(""); setSearching(false) }
           else { flushSync(() => setSearching(true)); input.current?.focus() }
-        }}>{searching || q ? <X className="size-6" /> : <Search className="size-6" />}</Button>
+        }}>{searching || q ? <X className="size-6" /> : <Search className="size-6" />}</Button>}
         {filter}
         <div className="flex items-center gap-2 max-sm:hidden">{children}<ThemeButton /></div>
       </div>

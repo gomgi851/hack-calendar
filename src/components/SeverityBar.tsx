@@ -2,7 +2,7 @@ import type { Case } from "@/types"
 import { SEVERITIES, type Severity } from "@/lib/severity"
 import { cn } from "@/lib/utils"
 
-const FILL: Record<Severity, string> = { major: "bg-red", caution: "bg-heat-3", minor: "bg-mute" }
+export const FILL: Record<Severity, string> = { major: "bg-red", caution: "bg-heat-3", minor: "bg-mute" }
 
 /** 심각도 비율로 쌓은 세로 막대. 높이는 max 에 견준 건수다 */
 export function SeverityBar({ items, max }: { items: Case[]; max: number }) {

@@ -12,13 +12,14 @@ import { findIncident, groupBy, matches, newsDate, shiftMonth, todayKST } from "
 import { load } from "@/lib/data"
 import { ATTACKS, CATEGORIES } from "@/lib/meta"
 import { SEVERITIES, TAG, toCases } from "@/lib/severity"
-import { useAppState } from "@/lib/useAppState"
-import { PAGES, TREND_PAGES, usePage, type Page } from "@/lib/usePage"
+import { saveCats, useAppState } from "@/lib/useAppState"
+import { PAGES, TREND_PAGES, usePage, type Page, type TrendPage } from "@/lib/usePage"
 import { swipe } from "@/lib/swipe"
 import { usePhone } from "@/lib/usePhone"
 import { cn } from "@/lib/utils"
 import type { AssessmentFile, Case, Incident, NewsFile, NewsItem } from "@/types"
 
+const Summary = lazy(() => import("@/pages/Summary"))
 const Trends = lazy(() => import("@/pages/Trends"))
 
 /** 화면 틀: 여백과 폭. 좁은 화면은 아래 탭 자리를 비운다 */
@@ -27,10 +28,22 @@ const FRAME = "mx-auto flex min-h-dvh max-w-[1760px] flex-col gap-4 p-5 max-sm:g
 export default function App() {
   const [page, go] = usePage()
   if (page === "incidents") return <Incidents onPage={go} />
+  if (page === "summary") return <SummaryFrame onPage={go} />
   return <TrendFrame key={page} page={page} onPage={go} />
 }
 
-function TrendFrame({ page, onPage }: { page: Exclude<Page, "incidents">; onPage: (p: Page) => void }) {
+function SummaryFrame({ onPage }: { onPage: (p: Page, search?: string) => void }) {
+  const { data, failed, retry } = useIncidents()
+  if (failed) return <Failed retry={retry} />
+  return (
+    <div className={FRAME} aria-busy={!data}>
+      <TopBar page="summary" onPage={onPage} q="" onSearch={() => {}} onHome={() => onPage("incidents")} />
+      <Suspense>{data && <Summary cases={data.incidents} onOpen={(search) => onPage("incidents", search)} />}</Suspense>
+    </div>
+  )
+}
+
+function TrendFrame({ page, onPage }: { page: TrendPage; onPage: (p: Page) => void }) {
   const [q, setQ] = useState("")
   const [filter, setFilter] = useState<HTMLElement | null>(null)
   return (
@@ -48,7 +61,7 @@ function PhoneTrendTabs({ page, onPage }: { page: Page; onPage: (p: Page) => voi
   return <Segments label="동향" value={page} onChange={onPage} className="sm:hidden" items={PAGES.filter((p) => TREND_PAGES.includes(p.id))} />
 }
 
-function Incidents({ onPage }: { onPage: (p: Page) => void }) {
+function useIncidents() {
   const [data, setData] = useState<{ incidents: Case[]; news: NewsItem[] } | null>(null)
   const [failed, setFailed] = useState(false)
   const [attempt, setAttempt] = useState(0)
@@ -74,13 +87,21 @@ function Incidents({ onPage }: { onPage: (p: Page) => void }) {
     return () => { live = false }
   }, [attempt])
 
-  if (failed)
-    return (
-      <main className="grid h-dvh place-content-center justify-items-center gap-3">
-        <p className="font-semibold">사고 목록을 불러오지 못했습니다</p>
-        <Button variant="solid" onClick={() => { setFailed(false); setAttempt((n) => n + 1) }}>다시 불러오기</Button>
-      </main>
-    )
+  return { data, failed, retry: () => { setFailed(false); setAttempt((n) => n + 1) } }
+}
+
+function Failed({ retry }: { retry: () => void }) {
+  return (
+    <main className="grid h-dvh place-content-center justify-items-center gap-3">
+      <p className="font-semibold">사고 목록을 불러오지 못했습니다</p>
+      <Button variant="solid" onClick={retry}>다시 불러오기</Button>
+    </main>
+  )
+}
+
+function Incidents({ onPage }: { onPage: (p: Page) => void }) {
+  const { data, failed, retry } = useIncidents()
+  if (failed) return <Failed retry={retry} />
   return data ? <Calendar {...data} onPage={onPage} /> : <Loading onPage={onPage} />
 }
 
@@ -158,6 +179,7 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
   }
   const prev = shown.find((i) => i.date < s.date)?.date
   const next = shown.findLast((i) => i.date > s.date)?.date
+  const setCats = (cats: Case["category"][]) => { saveCats(cats); set({ cats }) }
   const goIncident = (i: Case) => {
     const visible = shown.some((x) => x.id === i.id)
     set({ id: i.id, date: i.date, month: i.date.slice(0, 7), view: "month", q: "", ...(visible ? {} : { cats: [], attacks: [], levels: [] }) })
@@ -168,9 +190,9 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
   return (
     <div className={cn(FRAME, "lg:h-dvh lg:min-h-[640px]")}>
       <TopBar page="incidents" onPage={onPage} q={s.q} onSearch={(v) => set({ q: v })} onHome={goHome} filter={
-        <FilterSheet total={shown.length} onReset={() => set({ cats: [], attacks: [], levels: [] })} groups={[
+        <FilterSheet total={shown.length} onReset={() => { setCats([]); set({ attacks: [], levels: [] }) }} groups={[
           { label: "심각도", items: SEVERITIES.map((l) => ({ ...l, tag: TAG[l.id], count: levelCount.get(l.id) ?? 0, on: s.levels.includes(l.id), toggle: () => set({ levels: toggle(s.levels, l.id) }) })) },
-          { label: "분야", items: CATEGORIES.map((c) => ({ ...c, count: catCount.get(c.id) ?? 0, on: s.cats.includes(c.id), toggle: () => set({ cats: toggle(s.cats, c.id) }) })) },
+          { label: "분야", items: CATEGORIES.map((c) => ({ ...c, count: catCount.get(c.id) ?? 0, on: s.cats.includes(c.id), toggle: () => setCats(toggle(s.cats, c.id)) })) },
           // 넓은 화면에서 만든 주소로 들어와 이미 켜져 있을 때만 끌 수 있게 보인다
           ...(s.attacks.length ? [{ label: "공격 유형", items: ATTACKS.filter((x) => s.attacks.includes(x.id)).map((x) => ({ ...x, count: attackCount.get(x.id) ?? 0, on: true, toggle: () => set({ attacks: toggle(s.attacks, x.id) }) })) }] : []),
         ]} />
@@ -187,7 +209,7 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
         <div className={cn("min-h-0 max-sm:hidden xl:col-span-1 xl:col-start-1 xl:row-span-2 xl:row-start-1", view === "list" && "lg:col-span-2")}>
           <Filters
             cats={s.cats} attacks={s.attacks} levels={s.levels} catCount={catCount} attackCount={attackCount} levelCount={levelCount} total={total}
-            onCats={(cats) => set({ cats })} onAttacks={(attacks) => set({ attacks })} onLevels={(levels) => set({ levels })}
+            onCats={setCats} onAttacks={(attacks) => set({ attacks })} onLevels={(levels) => set({ levels })}
           />
         </div>
         {view === "month" ? (
@@ -218,7 +240,7 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
               openId={s.id}
               onOpen={(i, open) => set({ id: open ? i.id : null, date: i.date, month: i.date.slice(0, 7) })}
               onIncident={goIncident}
-              onReset={() => set({ q: "", cats: [], attacks: [], levels: [] })}
+              onReset={() => { setCats([]); set({ q: "", attacks: [], levels: [] }) }}
             />
           </main>
         )}

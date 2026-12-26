@@ -17,6 +17,15 @@ export interface AppState {
   q: string
 }
 
+const SAVED = "cats"
+/** 직접 고른 분야만 기억한다. 받은 링크의 분야는 남기지 않는다 */
+export function saveCats(cats: CategoryId[]) {
+  try { localStorage.setItem(SAVED, cats.join(",")) } catch { /* 저장 불가 환경 */ }
+}
+function savedCats() {
+  try { return localStorage.getItem(SAVED)?.split(",") ?? [] } catch { return [] }
+}
+
 function read(incidents: Incident[], today: string): AppState {
   const p = new URLSearchParams(location.search)
   const id = p.get("id")
@@ -26,12 +35,14 @@ function read(incidents: Incident[], today: string): AppState {
   const date = hit?.date ?? (valid ? d : (incidents[0]?.date ?? today))
   const v = p.get("v")
   const list = (name: string) => p.get(name)?.split(",") ?? []
+  // 특정 사고나 분야를 가리키는 주소가 아니면 지난번에 고른 분야로 연다
+  const cats = p.has("c") || hit ? list("c") : savedCats()
   return {
     view: v === "list" ? v : "month",
     month: date.slice(0, 7),
     date,
     id: hit?.id ?? null,
-    cats: CATEGORIES.map((c) => c.id).filter((c) => list("c").includes(c)),
+    cats: CATEGORIES.map((c) => c.id).filter((c) => cats.includes(c)),
     attacks: ATTACKS.map((a) => a.id).filter((a) => list("a").includes(a)),
     levels: SEVERITIES.map((l) => l.id).filter((l) => list("s").includes(l)),
     q: p.get("q") ?? "",

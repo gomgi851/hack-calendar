@@ -1,5 +1,5 @@
 import {
-  AlertTriangle, BookOpen, BriefcaseBusiness, Building2, ExternalLink, Flame, Globe2, GraduationCap,
+  AlertTriangle, BookOpen, BriefcaseBusiness, Building2, ChevronDown, ExternalLink, Flame, Globe2, GraduationCap,
   LayoutGrid, MapPin, MessagesSquare, Quote, ShieldAlert, Sparkles, Sprout, Star, Trophy, UserCheck, UserPlus,
   type LucideIcon,
 } from "lucide-react"
@@ -17,7 +17,7 @@ import { TOPICS, topic } from "@/lib/topics"
 import { usePhone } from "@/lib/usePhone"
 import { cn } from "@/lib/utils"
 import type { Advisory, JobPosting, JobsFile, Opinion, Paper, Project, Topic, TrendFile } from "@/types"
-import type { Page } from "@/lib/usePage"
+import type { TrendPage } from "@/lib/usePage"
 
 /** 주소에 남는 버튼 상태 */
 function useParam<T extends string>(name: string, values: readonly T[]) {
@@ -108,7 +108,7 @@ function Title({ children: text }: { children: string }) {
   return <>{text.slice(0, at)}<span className={cn(text.length - at < 16 && "whitespace-nowrap")}>{text.slice(at)}<span className="max-sm:hidden"><Out /></span></span></>
 }
 /** "0-day" 같은 말이 줄 끝에서 갈라지지 않게 한다 */
-const glue = (text: string) => text.replace(/(\d)-(?=[a-z])/gi, "$1-\u2060")
+const glue = (text: string) => text.replace(/(\d|\b[a-z])-(?=[a-z])/gi, "$1-\u2060")
 
 const ADV_FILTERS = [
   { id: "kr", label: "국내 KISA", icon: MapPin, match: (a: Advisory) => a.region === "kr" },
@@ -126,6 +126,36 @@ const ADV_KIND: Record<Advisory["kind"], string> = {
 
 const advKind = (a: Advisory) => (a.kind === "notice" && /업데이트|패치|취약점/.test(a.title) ? "패치 권고" : ADV_KIND[a.kind])
 
+/** 같은 날 같은 제품에 나온 공지를 한 줄로 */
+const byProduct = (list: Advisory[]) =>
+  [...groupBy(list, (a) => (a.product ? `${a.publishedAt} ${productName(a)}` : a.id)).values()].map((group) => ({ ...group[0], group }))
+
+function ProductRow({ of: group, today }: { of: Advisory[]; today: string }) {
+  // 가장 먼저 닥치는 기한
+  const due = group.flatMap((a) => a.dueDate ?? []).sort()
+  const soon = due.find((d) => d >= today) ?? due[0]
+  return (
+    <details className="group/p">
+      <summary className="flex cursor-pointer list-none items-center gap-3 rounded-xl px-5 py-4 -outline-offset-3 hover:bg-shade max-sm:px-0 max-sm:py-5 [&::-webkit-details-marker]:hidden">
+        <span className="min-w-0 flex-1 text-[17px] leading-snug font-extrabold text-pretty">{productName(group[0])}<span className="ml-2 text-[15px] font-bold whitespace-nowrap text-soft">{group.length}건</span></span>
+        {soon && <span className={cn("shrink-0 text-sm font-bold", soon >= today ? "text-alert" : "text-soft")}>{shortDay(soon)}까지</span>}
+        <ChevronDown className="size-5 shrink-0 text-soft transition-transform group-open/p:rotate-180" aria-hidden />
+      </summary>
+      <ul className="px-5 pb-3 max-sm:px-0">
+        {group.map((a) => (
+          <li key={a.id}>
+            <a href={a.url} target="_blank" rel="noreferrer" className="flex min-h-11 items-center gap-3 rounded-lg py-1.5 text-[15px] leading-snug hover:bg-shade">
+              <span className="min-w-0 flex-1">{vulnType(a)}<span className="block text-[13px] text-soft">{a.cve}</span></span>
+              {a.dueDate !== soon && a.dueDate && <span className="shrink-0 text-sm font-semibold text-soft">{shortDay(a.dueDate)}까지</span>}
+              <ExternalLink className="size-4 shrink-0 text-soft" aria-hidden />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )
+}
+
 function Advisories({ q }: { q: string }) {
   const { data, failed, retry } = useFile<TrendFile<Advisory>>("advisories")
   const today = todayKST()
@@ -142,8 +172,8 @@ function Advisories({ q }: { q: string }) {
         on: filter === f.id, toggle: () => setFilter(filter === f.id ? null : f.id),
       }))}
       render={(list) => (
-        <Days list={list}>
-            {(a) => (
+        <Days list={byProduct(list)}>
+            {(a) => a.group.length > 1 ? <ProductRow of={a.group} today={today} /> : (
                 <a href={a.url} target="_blank" rel="noreferrer" className={cn(ROW, "max-sm:grid-cols-[minmax(0,1fr)_auto] lg:grid-cols-[minmax(0,1fr)_auto]")}>
                   <span className="min-w-0">
                     <span className="flex flex-wrap items-center gap-2 max-sm:hidden">
@@ -444,7 +474,7 @@ function Occupation({ of: o }: { of: NonNullable<JobsFile["occupation"]> }) {
   )
 }
 
-export default function Trends({ page, q, filterSlot }: { page: Exclude<Page, "incidents">; q: string; filterSlot: HTMLElement | null }) {
+export default function Trends({ page, q, filterSlot }: { page: TrendPage; q: string; filterSlot: HTMLElement | null }) {
   const View = { advisories: Advisories, projects: Projects, papers: Papers, opinions: Opinions, jobs: Jobs }[page]
   return <FilterSlot value={filterSlot}><View key={page} q={q} /></FilterSlot>
 }
