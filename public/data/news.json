@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-26T08:00:03+09:00",
+  "updatedAt": "2026-12-26T15:00:41+09:00",
   "items": [
+    {
+      "id": "d083e31e7c7908eaa9d1",
+      "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210497",
+      "publishedAt": "2026-12-26T10:39:48+09:00",
+      "category": null
+    },
     {
       "id": "8faa234da2a70eaa4378",
       "title": "또 곳곳 해킹 피해…연세대·관세청도 뚫렸다",
@@ -83,7 +91,7 @@
     },
     {
       "id": "20b30ce4989f7c503875",
-      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+      "title": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수",
       "publisher": "데일리시큐",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
       "publishedAt": "2026-12-25T17:26:33+09:00",
@@ -120,6 +128,14 @@
       "url": "https://www.kmib.co.kr/article/20261225500239",
       "publishedAt": "2026-12-25T16:27:54+09:00",
       "category": null
+    },
+    {
+      "id": "4cb48823992aad5c9903",
+      "title": "관세청·한전·한국은행까지…공공부문 개인정보 유출 확산",
+      "publisher": "데이터넷",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301652",
+      "publishedAt": "2026-12-25T16:15:09+09:00",
+      "category": "government"
     },
     {
       "id": "cac2a770f4e828626b34",

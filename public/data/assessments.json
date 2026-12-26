@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:00:09.661Z",
+  "updatedAt": "2026-12-26T06:00:47.779Z",
   "items": {
     "2026-12-25-customs": {
       "severity": "major",
@@ -30265,6 +30265,45 @@
       ],
       "by": "gemini-decision-2"
     },
+    "d083e31e7c7908eaa9d1": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 329명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-09-17-kakaogames",
+        "2026-11-18-ds209788",
+        "2026-09-23-gabia"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-09-17-kakaogames",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-18-ds209788",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-09-23-gabia",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
     "20786aa105bc87a298a3": {
       "severity": "caution",
       "category": "other",
@@ -30578,6 +30617,44 @@
         },
         {
           "id": "2026-10-31-bn146908",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "4cb48823992aad5c9903": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [],
+      "playbooks": [
+        "finance-gov-strict",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-11-13-douzone-147248-46",
+        "2026-12-25-customs",
+        "2026-11-23-douzone-147443-54"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-13-douzone-147248-46",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-25-customs",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-23-douzone-147443-54",
           "why": "같은 분야·공격"
         }
       ],
