@@ -32898,6 +32898,93 @@
         "by": "gemini-decision-2"
       }
     },
+    "652543c3b962bda82293": {
+      "hash": "df154f707d54d3b5",
+      "assessment": {
+        "severity": "major",
+        "category": "finance",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-rrn",
+          "strict-account-card"
+        ],
+        "vector": "민감정보 포함 유출",
+        "facts": [
+          "민감정보 유출: 주민등록번호, 계좌·카드·금융정보"
+        ],
+        "playbooks": [
+          "sensitive-pii-leak",
+          "finance-gov-strict"
+        ],
+        "advisories": [
+          "kisa-48af1e162579"
+        ],
+        "similar": [
+          "2026-12-10-samsung-vdi",
+          "2026-07-20-knda",
+          "2026-12-14-daol"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-10-samsung-vdi",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-07-20-knda",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-12-14-daol",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "d5ef7348a5bf48dc8626": {
+      "hash": "25a19c03e98ccf2a",
+      "assessment": {
+        "severity": "major",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-10k-sensitive"
+        ],
+        "vector": "민감정보 포함 유출",
+        "facts": [
+          "확인 규모: 43만 명",
+          "민감정보 유출: 주민등록번호"
+        ],
+        "playbooks": [
+          "sensitive-pii-leak",
+          "web-sqli-webshell"
+        ],
+        "advisories": [
+          "kisa-ad0d96b7ca44",
+          "kisa-12372ce7ba0c"
+        ],
+        "similar": [
+          "2026-06-29-kfia",
+          "2026-10-03-yegaram",
+          "2025-03-08-incruit"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-06-29-kfia",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-10-03-yegaram",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2025-03-08-incruit",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "30a19b66686e3140a7b3": {
       "hash": "9e21f0da1ce3a2ee",
       "assessment": {
