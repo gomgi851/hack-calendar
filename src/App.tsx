@@ -21,7 +21,7 @@ import type { AssessmentFile, Case, Incident, NewsFile, NewsItem } from "@/types
 const Trends = lazy(() => import("@/pages/Trends"))
 
 /** 화면 틀: 여백과 폭. 좁은 화면은 아래 탭 자리를 비운다 */
-const FRAME = "mx-auto flex min-h-dvh max-w-[1760px] flex-col gap-4 p-5 max-sm:gap-6 max-sm:pt-3 max-sm:pb-28 xl:gap-6 xl:p-6 2xl:px-10"
+const FRAME = "mx-auto flex min-h-dvh max-w-[1760px] flex-col gap-4 p-5 max-sm:gap-6 max-sm:pt-3 max-sm:pb-[calc(7rem+env(safe-area-inset-bottom))] xl:gap-6 xl:p-6 2xl:px-10"
 
 export default function App() {
   const [page, go] = usePage()

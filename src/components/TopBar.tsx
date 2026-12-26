@@ -49,7 +49,9 @@ export function TopBar({ page, onPage, q, onSearch, onHome, filter, children }: 
         <button type="button" onClick={onHome} className="rounded-md">해킹 달력</button>
       </h1>
       {/* 좁은 화면에서는 아래쪽 탭이 된다 */}
-      <nav aria-label="메뉴" className="z-40 flex max-sm:fixed max-sm:inset-x-0 max-sm:bottom-0 max-sm:border-t max-sm:bg-paper max-sm:pb-[env(safe-area-inset-bottom)] sm:mr-auto sm:gap-0.5 lg:mr-4">
+      {/* 떠 있는 메뉴 둘레로 글이 비치지 않게 바탕색으로 흐린다 */}
+      <div aria-hidden className="pointer-events-none fixed inset-x-0 bottom-0 z-40 h-[calc(6.5rem+env(safe-area-inset-bottom))] bg-linear-to-t from-desk from-45% to-transparent sm:hidden" />
+      <nav aria-label="메뉴" className="z-40 flex max-sm:fixed max-sm:inset-x-4 max-sm:bottom-[max(0.75rem,env(safe-area-inset-bottom))] max-sm:rounded-3xl max-sm:border max-sm:bg-paper max-sm:px-1 max-sm:shadow-[0_8px_24px_rgb(0_0_0/0.18)] sm:mr-auto sm:gap-0.5 lg:mr-4">
         {/* 휴대폰은 네 개만: 프로젝트·논문·의견을 '동향'으로 묶는다 */}
         <PhoneTab id="incidents" page={page} onPage={onPage} />
         <PhoneTab id="advisories" page={page} onPage={onPage} />
