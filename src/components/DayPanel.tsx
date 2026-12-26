@@ -21,14 +21,15 @@ export function DayPanel({ date, incidents, followed, news, openId, prev, next, 
     // 날짜가 바뀔 때만 움직인다. 검색 결과나 '비슷한 사고'로 왔으면 그 사고가 보이게 한다
     const box = scroller.current
     const el = openId && document.getElementById(`i-${openId}`)
-    box?.scrollTo(0, el ? el.offsetTop - box.offsetTop : 0)
+    if (phone) { if (el) el.scrollIntoView() }
+    else box?.scrollTo(0, el ? el.offsetTop - box.offsetTop : 0)
   }, [date])
   return (
     <div className="flex min-h-0 flex-1 flex-col">
-      <div className="flex items-center border-b py-2 pr-2 pl-5 max-sm:border-0 max-sm:px-0 max-sm:-mr-2.5">
+      <div className="flex items-center border-b py-2 pr-2 pl-5 max-sm:sticky max-sm:top-0 max-sm:z-20 max-sm:-mx-5 max-sm:border-0 max-sm:bg-desk max-sm:py-1">
         <h2 className="mr-auto text-lg font-extrabold tracking-tight max-sm:text-xl">{dayLabel(date)}<span className="ml-2 text-alert">{incidents.length}건</span></h2>
-        <Button size="icon" className="max-sm:hidden" disabled={!prev} onClick={() => prev && onDate(prev)} aria-label="이전 사고 날짜" title="이전 사고 날짜"><ChevronLeft className="size-6" /></Button>
-        <Button size="icon" className="max-sm:hidden" disabled={!next} onClick={() => next && onDate(next)} aria-label="다음 사고 날짜" title="다음 사고 날짜"><ChevronRight className="size-6" /></Button>
+        <Button size="icon" disabled={!prev} onClick={() => prev && onDate(prev)} aria-label="이전 사고 날짜" title="이전 사고 날짜"><ChevronLeft className="size-6" /></Button>
+        <Button size="icon" disabled={!next} onClick={() => next && onDate(next)} aria-label="다음 사고 날짜" title="다음 사고 날짜"><ChevronRight className="size-6" /></Button>
       </div>
       <ScrollArea viewportRef={scroller} className="flex-1">
         <More key={date} items={incidents} first={phone ? 5 : incidents.length} all={incidents.findIndex((i) => i.id === openId) > 4} unit="건">
@@ -43,7 +44,7 @@ export function DayPanel({ date, incidents, followed, news, openId, prev, next, 
                 <li key={i.id}>
                   <button type="button" onClick={() => onIncident(i)} className="flex w-full items-start gap-3 rounded-lg px-2 py-2.5 text-left text-[15px] leading-snug hover:bg-shade">
                     <SeverityBadge level={i.severity} />
-                    <span className="flex-1"><b className="mr-1.5 font-extrabold">{i.org}</b>{i.title}</span>
+                    <span className="flex-1"><b className="mr-1.5 font-extrabold max-sm:mr-0 max-sm:mb-1 max-sm:block max-sm:text-base max-sm:leading-[22px]">{i.org}</b>{i.title}</span>
                     <span className="flex shrink-0 items-center text-sm font-semibold max-sm:hidden">{shortDay(i.date)}<ChevronRight className="size-4 text-soft" aria-hidden /></span>
                   </button>
                 </li>

@@ -26,6 +26,15 @@ export function IncidentItem({ incident: i, wide, open, onToggle, onIncident }: 
               </ul>
             </Block>
           )
+  const steps = playbook && (
+    <>
+      <p className="font-bold">{playbook.title}</p>
+      <p className="mt-0.5 text-sm font-semibold text-alert">{playbook.report}</p>
+      <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-[15px] leading-snug marker:text-soft">
+        {playbook.steps.map((step) => <li key={step}>{step}</li>)}
+      </ol>
+    </>
+  )
   const more = (
     <>
           {similar.length > 0 && (
@@ -33,22 +42,18 @@ export function IncidentItem({ incident: i, wide, open, onToggle, onIncident }: 
               <div className="flex flex-wrap gap-1.5">
                 {similar.map((s) => (
                   <button key={s.id} type="button" onClick={() => onIncident(s)} title={[s.title, i.similarWhy[s.id]].filter(Boolean).join(", ")} className={cn(CHIP, "h-9 hover:brightness-95 dark:hover:brightness-125")}>
-                    {s.org}<ChevronRight className="-mr-1 size-4 text-soft" aria-hidden />
+                    {s.org}{s.org === i.org && ` ${shortDay(s.date)}`}<ChevronRight className="-mr-1 size-4 text-soft" aria-hidden />
                   </button>
                 ))}
               </div>
             </Block>
           )}
 
-          <div className="mt-5 flex flex-col gap-1.5">
+          <div className="mt-5 flex flex-col gap-1.5 max-sm:mt-0">
             {playbook && (
-              <Fold icon={ShieldCheck} title="대응 방법">
-                <p className="font-bold">{playbook.title}</p>
-                <p className="mt-0.5 text-sm font-semibold text-alert">{playbook.report}</p>
-                <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-[15px] leading-snug marker:text-soft">
-                  {playbook.steps.map((step) => <li key={step}>{step}</li>)}
-                </ol>
-              </Fold>
+              // 휴대폰은 이미 '자세히' 안이라 한 번 더 접지 않는다
+              phone ? <Block title="대응 방법">{steps}</Block>
+                : <Fold icon={ShieldCheck} title="대응 방법">{steps}</Fold>
             )}
             {i.advisories.length > 0 && (
               <Fold className="max-sm:hidden" icon={BellRing} title="관련 공지" count={i.advisories.length}>
@@ -68,7 +73,7 @@ export function IncidentItem({ incident: i, wide, open, onToggle, onIncident }: 
     </>
   )
   return (
-    <article id={`i-${i.id}`}>
+    <article id={`i-${i.id}`} className="scroll-mt-14">
       <h3>
         <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full items-start gap-3 px-5 py-4 text-left -outline-offset-3 hover:bg-shade max-sm:rounded-lg max-sm:px-0">
           <span className="min-w-0 flex-1">

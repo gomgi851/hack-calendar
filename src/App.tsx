@@ -14,6 +14,7 @@ import { ATTACKS, CATEGORIES } from "@/lib/meta"
 import { SEVERITIES, TAG, toCases } from "@/lib/severity"
 import { useAppState } from "@/lib/useAppState"
 import { PAGES, TREND_PAGES, usePage, type Page } from "@/lib/usePage"
+import { swipe } from "@/lib/swipe"
 import { usePhone } from "@/lib/usePhone"
 import { cn } from "@/lib/utils"
 import type { AssessmentFile, Case, Incident, NewsFile, NewsItem } from "@/types"
@@ -146,7 +147,8 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
     // 좁은 화면에서는 사고 목록이 달력 아래에 있다
     requestAnimationFrame(() => {
       const top = panel.current?.getBoundingClientRect().top ?? 0
-      if (top > innerHeight * 0.75) panel.current?.scrollIntoView({ block: "end", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })
+      if (top < 0) panel.current?.scrollIntoView()
+      else if (top > innerHeight * 0.75) panel.current?.scrollIntoView({ block: "end", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })
     })
   }
   /** 달을 옮기면 그 달의 가장 최근 사고 날짜를 연다 */
@@ -154,6 +156,8 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
     if (month < firstMonth || month > thisMonth) return
     set({ month, date: byMonth.get(month)?.[0].date ?? (month === thisMonth ? today : `${month}-01`), id: null })
   }
+  const prev = shown.find((i) => i.date < s.date)?.date
+  const next = shown.findLast((i) => i.date > s.date)?.date
   const goIncident = (i: Case) => {
     const visible = shown.some((x) => x.id === i.id)
     set({ id: i.id, date: i.date, month: i.date.slice(0, 7), view: "month", q: "", ...(visible ? {} : { cats: [], attacks: [], levels: [] }) })
@@ -188,18 +192,18 @@ function Calendar({ incidents, news, onPage }: { incidents: Case[]; news: NewsIt
         </div>
         {view === "month" ? (
           <>
-            <main className="flex min-h-0 flex-col lg:overflow-y-auto xl:col-start-2 xl:row-start-2">
+            <main {...(phone && swipe(() => goMonth(shiftMonth(s.month, -1)), () => goMonth(shiftMonth(s.month, 1))))} className="flex min-h-0 touch-pan-y touch-pinch-zoom flex-col lg:overflow-y-auto xl:col-start-2 xl:row-start-2">
               <MonthView month={s.month} date={s.date} today={today} byDay={byDay} onDate={pickDate} />
             </main>
-            <aside ref={panel} aria-label="선택한 날" className="min-h-0 overflow-hidden rounded-xl bg-paper max-sm:mt-2 max-sm:overflow-visible max-sm:bg-transparent lg:flex lg:max-h-full lg:min-h-[480px] lg:flex-col lg:self-start lg:col-start-2 lg:row-span-3 lg:row-start-1 xl:col-start-3 xl:row-span-2">
+            <aside ref={panel} {...(phone && swipe(() => prev && pickDate(prev), () => next && pickDate(next)))} aria-label="선택한 날" className="min-h-0 touch-pan-y touch-pinch-zoom overflow-hidden rounded-xl bg-paper max-sm:mt-2 max-sm:overflow-visible max-sm:bg-transparent lg:flex lg:max-h-full lg:min-h-[480px] lg:flex-col lg:self-start lg:col-start-2 lg:row-span-3 lg:row-start-1 xl:col-start-3 xl:row-span-2">
               <DayPanel
                 date={s.date}
                 incidents={byDay.get(s.date) ?? []}
                 followed={followed}
                 news={dayNews}
                 openId={s.id}
-                prev={shown.find((i) => i.date < s.date)?.date}
-                next={shown.findLast((i) => i.date > s.date)?.date}
+                prev={prev}
+                next={next}
                 onOpen={(id) => set({ id })}
                 onIncident={goIncident}
                 onDate={pickDate}
