@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-26T15:00:41+09:00",
+  "updatedAt": "2026-12-26T22:15:49+09:00",
   "items": [
+    {
+      "id": "30a19b66686e3140a7b3",
+      "title": "주식교육 플랫폼 ‘나주다 스쿨’ 해킹…회원 7,017명 개인정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210503",
+      "publishedAt": "2026-12-26T18:07:00+09:00",
+      "category": null
+    },
+    {
+      "id": "187707ad7db3e030b882",
+      "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210500",
+      "publishedAt": "2026-12-26T17:54:23+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "3c27f3735863a5e07b49",
+      "title": "GIST AI 플랫폼 해킹... 회원 329명 개인정보 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148249",
+      "publishedAt": "2026-12-26T15:10:12+09:00",
+      "category": null
+    },
     {
       "id": "d083e31e7c7908eaa9d1",
       "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",

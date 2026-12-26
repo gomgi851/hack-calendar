@@ -32524,6 +32524,131 @@
         "by": "gemini-decision-2"
       }
     },
+    "30a19b66686e3140a7b3": {
+      "hash": "9e21f0da1ce3a2ee",
+      "assessment": {
+        "severity": "minor",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-small-contact"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 7,017명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "web-sqli-webshell"
+        ],
+        "advisories": [
+          "kisa-78b3e2a2c348"
+        ],
+        "similar": [
+          "2026-12-22-najuda",
+          "2026-12-03-cashwalk",
+          "2026-08-07-dpk-bluewave"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-22-najuda",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-12-03-cashwalk",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-08-07-dpk-bluewave",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "187707ad7db3e030b882": {
+      "hash": "b84290a114b94aed",
+      "assessment": {
+        "severity": "caution",
+        "category": "commerce",
+        "attack": "leak",
+        "reasons": [
+          "general-sensitive"
+        ],
+        "vector": "민감정보 포함 유출",
+        "facts": [
+          "민감정보 유출: 비밀번호·인증서"
+        ],
+        "playbooks": [
+          "sensitive-pii-leak",
+          "general-intrusion"
+        ],
+        "advisories": [
+          "kisa-78b3e2a2c348",
+          "kisa-12372ce7ba0c"
+        ],
+        "similar": [
+          "2026-11-13-kakaowork",
+          "2026-12-17-makeshop",
+          "2026-12-17-fanbox"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-11-13-kakaowork",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-12-17-makeshop",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-17-fanbox",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "3c27f3735863a5e07b49": {
+      "hash": "5bf59e2c2f9f6989",
+      "assessment": {
+        "severity": "minor",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-small-contact"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 329명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "web-sqli-webshell"
+        ],
+        "advisories": [],
+        "similar": [
+          "2026-09-17-kakaogames",
+          "2026-09-09-mewpot",
+          "2025-03-08-incruit"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-09-17-kakaogames",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-09-09-mewpot",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2025-03-08-incruit",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "d083e31e7c7908eaa9d1": {
       "hash": "5afaaf0cab3cafa7",
       "assessment": {
