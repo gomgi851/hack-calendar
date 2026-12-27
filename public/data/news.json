@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-27T08:43:51+09:00",
+  "updatedAt": "2026-12-27T14:53:06+09:00",
   "items": [
+    {
+      "id": "9746edc5ecf1195f0b90",
+      "title": "토스, 임직원 4500여명 휴대번호 및 사진 등 개인정보 유출",
+      "publisher": "조선일보",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/27/MEZGMMTBMZRWCYZXG43DAMZWMQ/",
+      "publishedAt": "2026-12-27T14:41:14+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "be54b271e9eb12742298",
+      "title": "보안 솔루션 업체 해킹에 토스도 '불똥'…임직원 개인정보 유출",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261227_0003924805",
+      "publishedAt": "2026-12-27T14:35:49+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "2c9a86ad65b5931bf3fb",
+      "title": "한은, 내년 예금토큰 실거래 50만명으로 확대…AI 사이버공격 대응도 강화",
+      "publisher": "블록미디어",
+      "url": "https://www.blockmedia.co.kr/archives/1183976?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-27T13:30:15+09:00",
+      "category": null
+    },
+    {
+      "id": "0485a66ca95a318409cf",
+      "title": "해킹 위협 고조에…삼성SDS, 보안 특화 서비스 확대",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01538326645682784",
+      "publishedAt": "2026-12-27T13:23:13+09:00",
+      "category": null
+    },
+    {
+      "id": "ec5fa6f9c832e7b54f85",
+      "title": "연세대서 계좌번호 등 개인정보 유출 사고…수사 의뢰",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261227026000004",
+      "publishedAt": "2026-12-27T11:32:38+09:00",
+      "category": "education"
+    },
+    {
+      "id": "2ed06769b199b65eda81",
+      "title": "하이로컬 해킹, 내부 백업 파일 탈취…회원 메시지·비밀번호·페이팔 계정 정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210518",
+      "publishedAt": "2026-12-27T11:22:53+09:00",
+      "category": null
+    },
+    {
+      "id": "f3890f849b5e25f2f199",
+      "title": "[단독] 24일 해킹당한 연세대, 다크웹 피해 명단에 등장…옵소프트 “420GB 데이터 탈취” 주장",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210515",
+      "publishedAt": "2026-12-27T09:35:45+09:00",
+      "category": "education"
+    },
+    {
+      "id": "0b40eedb4d98cf39ed2b",
+      "title": "오리온, 외부 공격에 개인정보 2440건 유출…주민번호 포함",
+      "publisher": "지디넷코리아",
+      "url": "https://zdnet.co.kr/view/?no=20261227090927",
+      "publishedAt": "2026-12-27T09:19:04+09:00",
+      "category": null
+    },
     {
       "id": "6d0dd3eccd5009584932",
       "title": "코인베이스, 입금 처리 버그로 해킹...회사 자금 일부 도난 당해",
@@ -58,12 +122,28 @@
       "category": null
     },
     {
+      "id": "4661012e983f3b7036ae",
+      "title": "[현장] 추석 빈 사무실서 찰칵, 들키자 아령으로 USB 박살…구멍 뚫린 LG 보안망",
+      "publisher": "메디컬투데이",
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633785",
+      "publishedAt": "2026-12-26T12:46:27+09:00",
+      "category": null
+    },
+    {
       "id": "d083e31e7c7908eaa9d1",
       "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
       "publisher": "데일리시큐",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210497",
       "publishedAt": "2026-12-26T10:39:48+09:00",
       "category": null
+    },
+    {
+      "id": "56d334efa05a391e833f",
+      "title": "[IT큐레이션] ‘크리스마스의 악몽’ 네이버클라우드 공공 클라우드 해킹과 국방 AI의 씁쓸함",
+      "publisher": "이코노믹리뷰",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=762282",
+      "publishedAt": "2026-12-26T09:31:50+09:00",
+      "category": "other"
     },
     {
       "id": "8faa234da2a70eaa4378",
