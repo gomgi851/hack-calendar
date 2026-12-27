@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:27:49.382Z",
+  "updatedAt": "2026-12-27T18:54:45.277Z",
   "items": {
     "2026-12-27-fleetune": {
       "severity": "minor",
@@ -30608,6 +30608,158 @@
         {
           "id": "2025-11-19-seah-besteel",
           "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "33b81f716d8c1c184f08": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 주민등록번호, 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "credential-stuffing"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348",
+        "kisa-d8398868b630"
+      ],
+      "similar": [
+        "2026-12-20-creekandriver",
+        "2026-11-08-sm-ent",
+        "2026-11-08-dream-maker"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-20-creekandriver",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-08-sm-ent",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-08-dream-maker",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "4a4edffa8e575353ea75": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 21명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "crypto-theft"
+      ],
+      "advisories": [
+        "kisa-90165b8bb5f3",
+        "kisa-182d6867f146"
+      ],
+      "similar": [
+        "2026-12-16-smilegate",
+        "2026-12-16-viver",
+        "2025-04-11-tmoney"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-16-smilegate",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-16-viver",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2025-04-11-tmoney",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "f7d14a1c0c16e7d23ce6": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "theft",
+      "reasons": [
+        "general-theft"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [],
+      "playbooks": [
+        "supply-chain-vendor",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-03-saltware",
+        "2025-05-07-cj-olivenetworks",
+        "2026-12-02-opsnow"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-03-saltware",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2025-05-07-cj-olivenetworks",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-02-opsnow",
+          "why": "같은 분야"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "5568de932f7c79a3868d": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [],
+      "playbooks": [
+        "finance-gov-strict",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2025-05-26-kblife",
+        "2026-10-31-douzone-209212-8",
+        "2026-11-06-ds209348"
+      ],
+      "similarMeta": [
+        {
+          "id": "2025-05-26-kblife",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-10-31-douzone-209212-8",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-06-ds209348",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
