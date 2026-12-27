@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-28T03:54:43+09:00",
+  "updatedAt": "2026-12-28T08:58:53+09:00",
   "items": [
+    {
+      "id": "d3a4a77af3f01431e802",
+      "title": "카드 보안코드까지 털렸다…넥시·로저스 연말 해킹 피해",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01889286645683112",
+      "publishedAt": "2026-12-28T07:59:31+09:00",
+      "category": null
+    },
+    {
+      "id": "dda1222735d3b0e7d0f5",
+      "title": "미스트랄AI도 사이버 공격 못 피했다…샌드박스 일부 피해",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01830246645683112",
+      "publishedAt": "2026-12-28T07:20:59+09:00",
+      "category": null
+    },
+    {
+      "id": "4deb64f7cca1427798ce",
+      "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+      "publishedAt": "2026-12-28T06:29:20+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "80c763dc6092bef41b96",
+      "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210533",
+      "publishedAt": "2026-12-28T06:04:53+09:00",
+      "category": null
+    },
+    {
+      "id": "f4c5fd894a1580cef17c",
+      "title": "예가람저축銀, 해킹 피해 고객에 금리 혜택 검토...금융권 보상책 고심",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612252144172336",
+      "publishedAt": "2026-12-28T05:00:00+09:00",
+      "category": "finance"
+    },
     {
       "id": "1f417fac9ec9631d273a",
       "title": "블루칩스, 기프트코인 1년 넘게 3차례 뚫려···거래내역·매장 비밀키까지 샜다",
