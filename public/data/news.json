@@ -1,6 +1,190 @@
 {
-  "updatedAt": "2026-12-27T14:53:06+09:00",
+  "updatedAt": "2026-12-27T22:27:33+09:00",
   "items": [
+    {
+      "id": "18209dc51947a44b0200",
+      "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
+      "publishedAt": "2026-12-27T22:04:42+09:00",
+      "category": null
+    },
+    {
+      "id": "9fcdb08775e3febdfb0c",
+      "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210529",
+      "publishedAt": "2026-12-27T21:55:38+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "191a3056f8e503693380",
+      "title": "주민번호에 월급 내역까지 털렸다…투썸플레이스 임직원 개인정보 유출",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/living/2026/12/27/2026122721320255027",
+      "publishedAt": "2026-12-27T21:50:05+09:00",
+      "category": null
+    },
+    {
+      "id": "7f8297bdafb1256dd0ae",
+      "title": "토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출",
+      "publisher": "지디넷코리아",
+      "url": "https://zdnet.co.kr/view/?no=20261227204816",
+      "publishedAt": "2026-12-27T21:02:03+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "e54007ec8b72c8e4ea4c",
+      "title": "투썸플레이스, 전·현직 임직원 개인정보 유출…LG CNS 시스템 뚫려",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01902406645682784",
+      "publishedAt": "2026-12-27T20:53:00+09:00",
+      "category": null
+    },
+    {
+      "id": "9f93ffe9a59e803636da",
+      "title": "토스, 외부 업체 해킹에 사내 시스템 뚫려…임직원 정보 유출",
+      "publisher": "디지털투데이",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725523",
+      "publishedAt": "2026-12-27T20:49:08+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "60719b3f94f3c8c2ad13",
+      "title": "토스 계열사ㆍ제휴사 임직원 4500여 명 개인정보 유출",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2665543",
+      "publishedAt": "2026-12-27T20:44:00+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "69ad810f47c334ad45bd",
+      "title": "삼성, 반도체 협력사 해킹에 1600여건 털렸다…개인정보위 조사 착수",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261227_0003924981",
+      "publishedAt": "2026-12-27T20:39:08+09:00",
+      "category": null
+    },
+    {
+      "id": "eaaf7bb6f8c441757c40",
+      "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
+      "publishedAt": "2026-12-27T20:26:45+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "b3944c290a2c15b97a17",
+      "title": "토스, 해킹 당했다…임직원 개인정보 유출",
+      "publisher": "블록미디어",
+      "url": "https://www.blockmedia.co.kr/archives/1184014?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-27T19:53:33+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "0a70a6084613d41ebdc4",
+      "title": "토스, 임직원 4507명 정보 유출…공격 종료 7시간 뒤에야 파악",
+      "publisher": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67411",
+      "publishedAt": "2026-12-27T19:44:24+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "2ae4433ed186bed3fccb",
+      "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+      "publishedAt": "2026-12-27T19:32:42+09:00",
+      "category": null
+    },
+    {
+      "id": "7d8c2bd1431da379e08b",
+      "title": "[단독] 투썸 임직원 주민번호 등 유출…위탁사 LG CNS 뚫렸다",
+      "publisher": "매일경제",
+      "url": "https://www.mk.co.kr/news/business/12243792",
+      "publishedAt": "2026-12-27T19:29:30+09:00",
+      "category": null
+    },
+    {
+      "id": "4aacad476be68687afca",
+      "title": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210526",
+      "publishedAt": "2026-12-27T19:20:42+09:00",
+      "category": null
+    },
+    {
+      "id": "621ac27b8f4017264bc4",
+      "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261227055700017",
+      "publishedAt": "2026-12-27T19:01:34+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "54dec568a7fa1fdb61b9",
+      "title": "토스, 임직원 개인정보 유출… 외부업체 해킹 여파",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612271806521008",
+      "publishedAt": "2026-12-27T18:06:53+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "36d36dcdbb8a5c802436",
+      "title": "AI에 입력한 미공개 연구정보 유출 의혹…서울대 교수 “앤스로픽 신뢰 훼손”",
+      "publisher": "동아일보",
+      "url": "https://www.donga.com/news/It/article/all/20261227/135271179/1",
+      "publishedAt": "2026-12-27T17:44:00+09:00",
+      "category": "education"
+    },
+    {
+      "id": "ef0bd62c4f4868048422",
+      "title": "네이버클라우드, 해킹 공격자 형사 고소…200여개 기관 '영향권'",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/tech/2026/12/27/2026122717253178891",
+      "publishedAt": "2026-12-27T17:37:51+09:00",
+      "category": "other"
+    },
+    {
+      "id": "932aad685894012e43e8",
+      "title": "\"토스도 개인정보 유출\"…외부 보안업체 뚫려 임직원 정보 노출",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01833526645682784",
+      "publishedAt": "2026-12-27T17:31:11+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "cdd711c099ca25a8ac4b",
+      "title": "삼성전자 협력사 해킹에 개인정보 1625건 유출",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612271721011758",
+      "publishedAt": "2026-12-27T17:24:38+09:00",
+      "category": "other"
+    },
+    {
+      "id": "f8b8823a3526f1476c73",
+      "title": "토스 임직원 4500여명 정보 유출",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122741101",
+      "publishedAt": "2026-12-27T17:18:32+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "6511e8f8443cccaa0efe",
+      "title": "토스 임직원 4507명 정보 유출…보안솔루션 해킹에 2차 피해",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/finance/2026/12/27/2026122717092310376",
+      "publishedAt": "2026-12-27T17:16:49+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "e5b88e2f6f643996ca2e",
+      "title": "레디스, 개발 시스템에서 노출된 인증정보로 무단 접속 확인",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210520",
+      "publishedAt": "2026-12-27T15:59:50+09:00",
+      "category": null
+    },
     {
       "id": "9746edc5ecf1195f0b90",
       "title": "토스, 임직원 4500여명 휴대번호 및 사진 등 개인정보 유출",
@@ -16,6 +200,30 @@
       "url": "https://www.newsis.com/view/NISX20261227_0003924805",
       "publishedAt": "2026-12-27T14:35:49+09:00",
       "category": "finance"
+    },
+    {
+      "id": "4abdea398915e1e051e4",
+      "title": "토스, 美 보안업체 해킹에 불똥… 임직원 4500여명 정보 유출",
+      "publisher": "IT조선",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004227",
+      "publishedAt": "2026-12-27T14:20:19+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "2e0fc37191ccd06f2886",
+      "title": "토스, 임직원 4500여명 정보 유출…보안 맡은 美 업체가 털렸다",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/202612273869i",
+      "publishedAt": "2026-12-27T13:36:42+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "511d824aac3ba80d9132",
+      "title": "이메일 발송 창구가 뚫렸다... 피델리티인터내셔널 고객 정보 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148218",
+      "publishedAt": "2026-12-27T13:35:00+09:00",
+      "category": null
     },
     {
       "id": "2c9a86ad65b5931bf3fb",
@@ -71,6 +279,14 @@
       "publisher": "디지털투데이",
       "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725504",
       "publishedAt": "2026-12-27T08:05:20+09:00",
+      "category": null
+    },
+    {
+      "id": "15b3222b47ba9f1233c3",
+      "title": "중수청, 공소청 등 5개 국가 핵심 기반 해킹사건 수사 착수",
+      "publisher": "대전일보",
+      "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2323380",
+      "publishedAt": "2026-12-27T07:59:00+09:00",
       "category": null
     },
     {
