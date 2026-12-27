@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:08:37+09:00",
+  "updatedAt": "2026-12-27T08:59:55+09:00",
   "items": [
     {
       "id": "2612.40244",
@@ -567,7 +567,7 @@
         "Christian Schroeder de Witt"
       ],
       "venue": null,
-      "citations": 5,
+      "citations": 6,
       "signals": [
         "discussed"
       ],
@@ -632,7 +632,7 @@
         "Michael Ilie"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 345,
+      "citations": 348,
       "signals": [
         "top-venue",
         "cited"
@@ -674,7 +674,7 @@
         "Jianting Ning"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 141,
+      "citations": 142,
       "signals": [
         "top-venue",
         "cited"
@@ -740,7 +740,7 @@
         "Florian Tramèr"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 50,
+      "citations": 51,
       "signals": [
         "top-venue",
         "cited"
@@ -977,7 +977,7 @@
         "Cecile Paris"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 90,
+      "citations": 91,
       "signals": [
         "top-venue",
         "cited"
@@ -1061,7 +1061,7 @@
         "Cristina Nita-Rotaru"
       ],
       "venue": "NDSS 2026",
-      "citations": 115,
+      "citations": 116,
       "signals": [
         "top-venue",
         "cited"
@@ -1105,7 +1105,7 @@
         "Lichao Sun"
       ],
       "venue": "NDSS 2026",
-      "citations": 278,
+      "citations": 279,
       "signals": [
         "top-venue",
         "cited"
@@ -1147,7 +1147,7 @@
         "Alina Oprea"
       ],
       "venue": "NDSS 2026",
-      "citations": 130,
+      "citations": 131,
       "signals": [
         "top-venue",
         "cited"
