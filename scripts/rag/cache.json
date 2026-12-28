@@ -32898,6 +32898,759 @@
         "by": "gemini-decision-2"
       }
     },
+    "80eba6f57984fa34a965": {
+      "hash": "2a4887f67a04d740",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [],
+        "playbooks": [
+          "finance-gov-strict",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-ad0d96b7ca44",
+          "kisa-48af1e162579"
+        ],
+        "similar": [
+          "2026-10-02-busan-bank",
+          "2026-12-10-samsung-vdi",
+          "2026-12-14-daol"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-10-02-busan-bank",
+            "why": "같은 분야"
+          },
+          {
+            "id": "2026-12-10-samsung-vdi",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-14-daol",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "eab20f46682e01298cb9": {
+      "hash": "c2b30bcd20f70870",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "ransomware",
+        "reasons": [
+          "general-ransomware"
+        ],
+        "vector": "랜섬웨어 침해",
+        "facts": [
+          "확인 규모: 1,123건"
+        ],
+        "playbooks": [
+          "ransomware-outage",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-2702154cdc63",
+          "kev-cve-2026-142748"
+        ],
+        "similar": [
+          "2026-11-10-bn147152",
+          "2026-11-25-ds209775",
+          "2026-12-06-lg-ensol"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-11-10-bn147152",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-25-ds209775",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-06-lg-ensol",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "f1b630de73a2eb624e88": {
+      "hash": "e5379c45b4e4d99c",
+      "assessment": {
+        "severity": "caution",
+        "category": "commerce",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 4.8만 명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "sensitive-pii-leak"
+        ],
+        "advisories": [
+          "kisa-ad0d96b7ca44",
+          "kisa-03f1968fe4be"
+        ],
+        "similar": [
+          "2026-12-11-cu",
+          "2026-12-23-homeplus",
+          "2026-11-23-kurly"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-11-cu",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-23-homeplus",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-23-kurly",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "5325215d0d5e61f7c9f2": {
+      "hash": "a5aa2e17b8dbffa6",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "leak",
+        "reasons": [
+          "strict-small-leak"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [
+          "확인 규모: 857명"
+        ],
+        "playbooks": [
+          "finance-gov-strict",
+          "general-intrusion"
+        ],
+        "advisories": [
+          "kisa-78b3e2a2c348"
+        ],
+        "similar": [
+          "2026-12-01-nh-sec",
+          "2026-10-28-daishin",
+          "2026-11-25-kis-savings"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-01-nh-sec",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-10-28-daishin",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-25-kis-savings",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "a8b7bb607df898002e63": {
+      "hash": "32898361d622e904",
+      "assessment": {
+        "severity": "minor",
+        "category": "other",
+        "attack": "intrusion",
+        "reasons": [
+          "general-unknown-plain"
+        ],
+        "vector": "서버·내부망 침입",
+        "facts": [
+          "서비스·업무 중단 또는 긴급 차단 확인"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "cloud-db-misconfig"
+        ],
+        "advisories": [],
+        "similar": [
+          "2026-12-14-daol",
+          "2026-01-14-newstapa",
+          "2026-05-11-soomgo"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-14-daol",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-01-14-newstapa",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-05-11-soomgo",
+            "why": "같은 공격 유형"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "b41b523152cc80c5acbb": {
+      "hash": "afd666b80dde06a8",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [
+          "서비스·업무 중단 또는 긴급 차단 확인"
+        ],
+        "playbooks": [
+          "finance-gov-strict",
+          "crypto-theft"
+        ],
+        "advisories": [
+          "kisa-78b3e2a2c348"
+        ],
+        "similar": [
+          "2026-12-10-samsung-vdi",
+          "2026-12-14-daol",
+          "2026-10-16-gopax"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-10-samsung-vdi",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-14-daol",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-10-16-gopax",
+            "why": "같은 분야"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "7c3d936688c9d4ca2e3c": {
+      "hash": "ef7429901faf7de6",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [],
+        "playbooks": [
+          "finance-gov-strict",
+          "network-vpn-edge"
+        ],
+        "advisories": [],
+        "similar": [
+          "2026-12-10-samsung-vdi",
+          "2026-12-14-daol",
+          "2025-05-09-mastern"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-10-samsung-vdi",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-14-daol",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2025-05-09-mastern",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "734f0fe6faf76445e705": {
+      "hash": "cd0aad7994a64bf4",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "ransomware",
+        "reasons": [
+          "general-ransomware"
+        ],
+        "vector": "랜섬웨어 침해",
+        "facts": [],
+        "playbooks": [
+          "ransomware-outage",
+          "ransomware-extortion"
+        ],
+        "advisories": [
+          "kisa-2702154cdc63",
+          "kisa-01f20aee3495"
+        ],
+        "similar": [
+          "2025-11-18-lges",
+          "2026-11-06-panax",
+          "2026-11-06-woosung"
+        ],
+        "similarMeta": [
+          {
+            "id": "2025-11-18-lges",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-06-panax",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-06-woosung",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "e97be448c706b39da24e": {
+      "hash": "84024f5165fed7d3",
+      "assessment": {
+        "severity": "major",
+        "category": "finance",
+        "attack": "leak",
+        "reasons": [
+          "strict-scale-10k",
+          "strict-account-card"
+        ],
+        "vector": "민감정보 포함 유출",
+        "facts": [
+          "확인 규모: 35.5만 건",
+          "민감정보 유출: 계좌·카드·금융정보"
+        ],
+        "playbooks": [
+          "sensitive-pii-leak",
+          "finance-gov-strict"
+        ],
+        "advisories": [
+          "kisa-03f1968fe4be",
+          "kisa-78b3e2a2c348"
+        ],
+        "similar": [
+          "2026-12-25-ksnet",
+          "2026-12-23-koces",
+          "2026-12-24-knet"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-25-ksnet",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-23-koces",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-24-knet",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "e30aeba20691b3417b11": {
+      "hash": "b516152539ed6a80",
+      "assessment": {
+        "severity": "major",
+        "category": "education",
+        "attack": "ransomware",
+        "reasons": [
+          "general-scale-1m"
+        ],
+        "vector": "랜섬웨어 침해",
+        "facts": [
+          "확인 규모: 361만 건"
+        ],
+        "playbooks": [
+          "ransomware-outage",
+          "ransomware-extortion"
+        ],
+        "advisories": [
+          "kisa-30582b1c5b25",
+          "kisa-01f20aee3495"
+        ],
+        "similar": [
+          "2026-12-25-yonsei-2",
+          "2026-10-22-yonsei",
+          "2025-12-28-inha"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-25-yonsei-2",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-10-22-yonsei",
+            "why": "같은 분야"
+          },
+          {
+            "id": "2025-12-28-inha",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "f665d562fa2285b33b43": {
+      "hash": "3578e7c28c4a9397",
+      "assessment": {
+        "severity": "caution",
+        "category": "government",
+        "attack": "leak",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [],
+        "playbooks": [
+          "finance-gov-strict",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-ad0d96b7ca44",
+          "kisa-78b3e2a2c348"
+        ],
+        "similar": [
+          "2026-12-18-mois-ai-lab",
+          "2026-09-29-gov24-kids",
+          "2026-11-11-douzone-209512-29"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-18-mois-ai-lab",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-09-29-gov24-kids",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-11-douzone-209512-29",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "24daca4ff7ab500f3bc4": {
+      "hash": "7aaec5ca72c1ad88",
+      "assessment": {
+        "severity": "caution",
+        "category": "commerce",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 4만 명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-12372ce7ba0c"
+        ],
+        "similar": [
+          "2026-12-11-cu",
+          "2026-12-10-lotte-on",
+          "2026-12-11-kia-shop"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-11-cu",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-10-lotte-on",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-11-kia-shop",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "198e6981ac57a54153e8": {
+      "hash": "3a1fa50b059b1bcc",
+      "assessment": {
+        "severity": "caution",
+        "category": "commerce",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 4.8만 명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-03f1968fe4be"
+        ],
+        "similar": [
+          "2026-12-11-cu",
+          "2026-12-23-watcha",
+          "2026-09-07-hwahae"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-11-cu",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-23-watcha",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-09-07-hwahae",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "445772e7bdc340fa8086": {
+      "hash": "bfead6cf1e1cbdc9",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "leak",
+        "reasons": [
+          "strict-small-leak"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [
+          "확인 규모: 4,507명"
+        ],
+        "playbooks": [
+          "finance-gov-strict",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-78b3e2a2c348",
+          "kisa-6ba3c58750b2"
+        ],
+        "similar": [
+          "2026-11-10-bn147183",
+          "2026-11-12-ds209490",
+          "2026-10-03-yegaram"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-11-10-bn147183",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-12-ds209490",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-10-03-yegaram",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "686d21d18b9796944bcd": {
+      "hash": "770ea75df47b971d",
+      "assessment": {
+        "severity": "caution",
+        "category": "commerce",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 4.8만 명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-12372ce7ba0c"
+        ],
+        "similar": [
+          "2026-12-11-cu",
+          "2026-12-23-homeplus",
+          "2026-09-07-hwahae"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-11-cu",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-23-homeplus",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-09-07-hwahae",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "912ecc70027b55e0471b": {
+      "hash": "accd6ba14707ec8d",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [],
+        "playbooks": [
+          "finance-gov-strict",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-48af1e162579",
+          "kisa-332a60124508"
+        ],
+        "similar": [
+          "2026-12-10-samsung-vdi",
+          "2026-12-11-lge",
+          "2026-11-14-hannam"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-10-samsung-vdi",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-11-lge",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-11-14-hannam",
+            "why": "같은 공격 유형"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "ab11093801aee6705fe7": {
+      "hash": "3925a742d0376e9d",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-small-leak"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [
+          "확인 규모: 8건"
+        ],
+        "playbooks": [
+          "finance-gov-strict",
+          "crypto-theft"
+        ],
+        "advisories": [
+          "kisa-48af1e162579"
+        ],
+        "similar": [
+          "2026-12-10-samsung-vdi",
+          "2026-10-16-gopax",
+          "2026-12-14-daol"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-10-samsung-vdi",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-10-16-gopax",
+            "why": "같은 분야"
+          },
+          {
+            "id": "2026-12-14-daol",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "a777e05c6c827503d81c": {
+      "hash": "29181abf62176da0",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [
+          "확인 규모: 4만 원"
+        ],
+        "playbooks": [
+          "finance-gov-strict",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-332a60124508"
+        ],
+        "similar": [
+          "2026-12-10-samsung-vdi",
+          "2025-05-09-mastern",
+          "2026-11-28-ds209798"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-10-samsung-vdi",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2025-05-09-mastern",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-28-ds209798",
+            "why": "같은 분야"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "d3a4a77af3f01431e802": {
       "hash": "b71c36aa4bbfcfc3",
       "assessment": {

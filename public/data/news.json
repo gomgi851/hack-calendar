@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-28T08:58:53+09:00",
+  "updatedAt": "2026-12-28T15:47:03+09:00",
   "items": [
+    {
+      "id": "d83335404ccb233beb04",
+      "title": "이랜드몰, 고객 개인정보 유출 정황…챗봇에 비인가 접속 확인",
+      "publisher": "동아일보",
+      "url": "https://www.donga.com/news/Society/article/all/20261228/135276835/1",
+      "publishedAt": "2026-12-28T15:20:58+09:00",
+      "category": null
+    },
+    {
+      "id": "80eba6f57984fa34a965",
+      "title": "[자막뉴스] 성탄절 연휴 덮친 'AI 해킹' 공포…아시아 곳곳 은행도 정부도 뚫렸다",
+      "publisher": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912268&plink=RSSLINK&cooper=RSSREADER",
+      "publishedAt": "2026-12-28T15:06:17+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "037fdb78889ed73ba52d",
+      "title": "지니언스 “내년 AI 자율형 해킹 확산…산업시설 피해 우려”",
+      "publisher": "조선일보",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/28/GQ4WGM3BMRRGIZRZGRSTIZJWG4/",
+      "publishedAt": "2026-12-28T15:01:30+09:00",
+      "category": null
+    },
+    {
+      "id": "eab20f46682e01298cb9",
+      "title": "11월 랜섬웨어 1123건 '사상 최대'…AI가 키운 사이버 공격 속도",
+      "publisher": "디지털투데이",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725682",
+      "publishedAt": "2026-12-28T14:53:35+09:00",
+      "category": null
+    },
+    {
+      "id": "0abb50f0f6da8b23a2a5",
+      "title": "GC녹십자도 사이버 공격 피해…일부 내부 업무 문서 유출",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228105700017",
+      "publishedAt": "2026-12-28T14:50:42+09:00",
+      "category": null
+    },
+    {
+      "id": "f1b630de73a2eb624e88",
+      "title": "CU 점주·근무자 4만 8천 명 개인정보 유출…이달 들어 두 번째",
+      "publisher": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912670&plink=RSSLINK&cooper=RSSREADER",
+      "publishedAt": "2026-12-28T14:47:01+09:00",
+      "category": null
+    },
+    {
+      "id": "5325215d0d5e61f7c9f2",
+      "title": "교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148280",
+      "publishedAt": "2026-12-28T14:41:13+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "46b9d8db4ee4991021fa",
+      "title": "프렌들리AI도 해킹 피해...고객 정보 유출, 긴급 차단 조치",
+      "publisher": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218923",
+      "publishedAt": "2026-12-28T14:27:58+09:00",
+      "category": null
+    },
+    {
+      "id": "a8b7bb607df898002e63",
+      "title": "'해킹 협박'에 멈췄던 고팍스…52일 만에 거래 재개",
+      "publisher": "테크M",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158719",
+      "publishedAt": "2026-12-28T14:01:24+09:00",
+      "category": null
+    },
+    {
+      "id": "c247be34414ff1dc0fe5",
+      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148265",
+      "publishedAt": "2026-12-28T14:00:00+09:00",
+      "category": null
+    },
+    {
+      "id": "b41b523152cc80c5acbb",
+      "title": "‘해킹 협박’ 고팍스, 한 달여 만에 가상자산 입출금 재개…매매는 아직",
+      "publisher": "블록미디어",
+      "url": "https://www.blockmedia.co.kr/archives/1184140?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-28T13:40:32+09:00",
+      "category": null
+    },
+    {
+      "id": "7c3d936688c9d4ca2e3c",
+      "title": "토스도 해킹 피해…토스뱅크 등 인터넷은행 3사 보안 괜찮나",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261228_0003925793",
+      "publishedAt": "2026-12-28T13:34:02+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "734f0fe6faf76445e705",
+      "title": "랜섬웨어 인크랜섬, “GC녹십자 내부 문서 1.72TB 탈취” 주장",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148270",
+      "publishedAt": "2026-12-28T13:24:43+09:00",
+      "category": null
+    },
+    {
+      "id": "4e6f8d806c409588e1fa",
+      "title": "크리스마스 밤 노렸다…“한곳만 수억원 털려” 中 결제업체 50여곳 AI 해킹에 당해",
+      "publisher": "전자신문",
+      "url": "https://www.etnews.com/20261228000247",
+      "publishedAt": "2026-12-28T13:23:36+09:00",
+      "category": null
+    },
+    {
+      "id": "e97be448c706b39da24e",
+      "title": "한국결제네트웍스 해킹…카드번호·유효기간 포함 거래정보 35만4537건 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210544",
+      "publishedAt": "2026-12-28T13:15:56+09:00",
+      "category": null
+    },
+    {
+      "id": "e30aeba20691b3417b11",
+      "title": "랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148267",
+      "publishedAt": "2026-12-28T13:12:30+09:00",
+      "category": "education"
+    },
+    {
+      "id": "f665d562fa2285b33b43",
+      "title": "파기확인서 받고도 개인정보 유출...정부, 수탁사 감독 기준 손본다",
+      "publisher": "테크M",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158714",
+      "publishedAt": "2026-12-28T12:48:44+09:00",
+      "category": "government"
+    },
+    {
+      "id": "24daca4ff7ab500f3bc4",
+      "title": "CU, 고객센터 이어 점포 관리 앱도 해킹…4만여명 개인정보 유출",
+      "publisher": "아이뉴스24",
+      "url": "https://www.inews24.com/view/9992464",
+      "publishedAt": "2026-12-28T11:38:15+09:00",
+      "category": null
+    },
+    {
+      "id": "198e6981ac57a54153e8",
+      "title": "한 달 새 두 번 뚫린 CU…점주 등 4만8469명 정보 유출",
+      "publisher": "시사저널",
+      "url": "https://www.sisajournal.com/news/articleView.html?idxno=398881",
+      "publishedAt": "2026-12-28T11:28:28+09:00",
+      "category": null
+    },
+    {
+      "id": "445772e7bdc340fa8086",
+      "title": "토스 4507명 개인정보 유출…보안 업체에 준 '접근 키'가 화근",
+      "publisher": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682503",
+      "publishedAt": "2026-12-28T11:25:31+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "686d21d18b9796944bcd",
+      "title": "CU 또 개인정보 유출…이번엔 점주·근무자 등 4만8000여명",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612281050441988",
+      "publishedAt": "2026-12-28T11:15:24+09:00",
+      "category": null
+    },
+    {
+      "id": "b2ca18a8e38a590b2504",
+      "title": "웹젠 ‘뮤 온라인’·‘썬 클래식’ 해킹…이벤트 웹서버가 뚫렸다",
+      "publisher": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67430",
+      "publishedAt": "2026-12-28T10:42:46+09:00",
+      "category": null
+    },
+    {
+      "id": "912ecc70027b55e0471b",
+      "title": "금융보안원, AI 위협 대응 조직 확대…침해사고 조사·보안평가 분리",
+      "publisher": "데이터넷",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301680",
+      "publishedAt": "2026-12-28T10:23:56+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "ab11093801aee6705fe7",
+      "title": "가상자산 거래소 4곳에 해킹 협박 8건…고팍스 서비스 재개 시점 미정",
+      "publisher": "메디컬투데이",
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633881",
+      "publishedAt": "2026-12-28T10:20:21+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "a777e05c6c827503d81c",
+      "title": "단돈 4만원에 금융기관 25곳 노렸다…해킹 의사결정까지 AI가 한다",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261228_0003925365",
+      "publishedAt": "2026-12-28T10:09:51+09:00",
+      "category": "finance"
+    },
     {
       "id": "d3a4a77af3f01431e802",
       "title": "카드 보안코드까지 털렸다…넥시·로저스 연말 해킹 피해",
@@ -163,11 +363,11 @@
     },
     {
       "id": "eaaf7bb6f8c441757c40",
-      "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
+      "title": "[단독] 주요 온라인 숙박 예약 플랫폼 연계 관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성, 피해 범위 조사중",
       "publisher": "데일리시큐",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
       "publishedAt": "2026-12-27T20:26:45+09:00",
-      "category": "commerce"
+      "category": null
     },
     {
       "id": "b3944c290a2c15b97a17",
