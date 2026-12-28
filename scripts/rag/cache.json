@@ -32898,6 +32898,130 @@
         "by": "gemini-decision-2"
       }
     },
+    "222038f358ae3852ec39": {
+      "hash": "f2dd9a74663de6ad",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 14만 명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "sensitive-pii-leak"
+        ],
+        "advisories": [],
+        "similar": [
+          "2026-08-07-dpk-bluewave",
+          "2026-12-10-lotte-on",
+          "2026-12-09-seoul-health"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-08-07-dpk-bluewave",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-10-lotte-on",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-12-09-seoul-health",
+            "why": "같은 공격 유형"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "a196bde860a7b69b2057": {
+      "hash": "d6315d35eb369e14",
+      "assessment": {
+        "severity": "minor",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-small-contact"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 168건"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-182d6867f146"
+        ],
+        "similar": [
+          "2026-11-30-creverse",
+          "2026-07-09-ubase",
+          "2025-12-17-circle-chart"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-11-30-creverse",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-07-09-ubase",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2025-12-17-circle-chart",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "a2d56d375bb77a542fc4": {
+      "hash": "ba7ad18134be1e01",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [
+          "확인 규모: 4만 원"
+        ],
+        "playbooks": [
+          "finance-gov-strict",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-03f1968fe4be"
+        ],
+        "similar": [
+          "2026-12-10-samsung-vdi",
+          "2026-09-06-koem-payments",
+          "2026-12-14-daol"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-10-samsung-vdi",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-09-06-koem-payments",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-14-daol",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "80eba6f57984fa34a965": {
       "hash": "2a4887f67a04d740",
       "assessment": {

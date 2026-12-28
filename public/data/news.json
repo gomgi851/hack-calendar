@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-28T15:47:03+09:00",
+  "updatedAt": "2026-12-29T04:09:10+09:00",
   "items": [
+    {
+      "id": "17051860358782b0c418",
+      "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210574",
+      "publishedAt": "2026-12-29T01:40:17+09:00",
+      "category": null
+    },
+    {
+      "id": "1472b3a73a25ac2b1668",
+      "title": "콜센터 솔루션 기업 매트릭스클라우드 해킹…금융·공공기관 등 고객사 추가 피해 우려",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210573",
+      "publishedAt": "2026-12-29T00:19:03+09:00",
+      "category": "other"
+    },
+    {
+      "id": "1850bdcd5fc9c243c95d",
+      "title": "홈플러스 직원 5종 정보 샜다···노조, 유출 인원·원인 공개 요구",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029833",
+      "publishedAt": "2026-12-28T23:12:24+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "bf893f5978230d8eb1d4",
+      "title": "의사들 개인정보도 털렸다…해킹 사흘 만에 알아챈 의협",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/society/2026/12/28/2026122821485269005",
+      "publishedAt": "2026-12-28T22:20:13+09:00",
+      "category": null
+    },
+    {
+      "id": "222038f358ae3852ec39",
+      "title": "'회원 14만명' 의협 털렸다…의사 개인정보 유출",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261228_0003926595",
+      "publishedAt": "2026-12-28T19:47:18+09:00",
+      "category": null
+    },
+    {
+      "id": "edd50e2199999f1c2b16",
+      "title": "카카오클라우드 내부 시스템 뚫렸다…관리자 계정 탈취 정황",
+      "publisher": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67479",
+      "publishedAt": "2026-12-28T19:20:47+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "46e1a776e9d27af353df",
+      "title": "네이버·NHN·LG CNS 잇단 해킹…'고객의 고객'까지 뚫렸다",
+      "publisher": "블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682584",
+      "publishedAt": "2026-12-28T18:23:37+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "6f438c8227d7830052d9",
+      "title": "K-클라우드 해킹 확산…카카오클라우드, 개인정보 유출",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261228_0003926480",
+      "publishedAt": "2026-12-28T17:41:37+09:00",
+      "category": "other"
+    },
+    {
+      "id": "a196bde860a7b69b2057",
+      "title": "동원F&B 콜센터 대행업체 서버 해킹…전화번호 5천168개 유출",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228142200030",
+      "publishedAt": "2026-12-28T17:27:24+09:00",
+      "category": null
+    },
+    {
+      "id": "a2d56d375bb77a542fc4",
+      "title": "단돈 4만원에… 전세계 금융 시스템 25개 뚫린다",
+      "publisher": "IT조선",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004283",
+      "publishedAt": "2026-12-28T16:24:44+09:00",
+      "category": "finance"
+    },
     {
       "id": "d83335404ccb233beb04",
       "title": "이랜드몰, 고객 개인정보 유출 정황…챗봇에 비인가 접속 확인",
