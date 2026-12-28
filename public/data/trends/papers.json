@@ -1,344 +1,6 @@
 {
-  "updatedAt": "2026-12-27T08:59:55+09:00",
+  "updatedAt": "2026-12-28T09:13:53+09:00",
   "items": [
-    {
-      "id": "2612.40244",
-      "url": "https://arxiv.org/abs/2612.40244",
-      "title": "Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs",
-      "summary": "미세조정으로 약화된 LLM 안전 정렬을 에이전트가 가설 검증으로 자율 복구하는 기법 제안",
-      "topic": "ai",
-      "authors": [
-        "Xiangtao Meng",
-        "Kangzheng Lou",
-        "Yujie Zhang",
-        "Wenyu Chen",
-        "Li Wang",
-        "Zheng Li"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40263",
-      "url": "https://arxiv.org/abs/2612.40263",
-      "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
-      "summary": "양자 취약 RSA·ECC 암호의 실제 수정 대상을 소스 검증으로 선별하는 뉴로심볼릭 기법 제안",
-      "topic": "crypto",
-      "authors": [
-        "Lei Zhang"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40308",
-      "url": "https://arxiv.org/abs/2612.40308",
-      "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
-      "summary": "변화가 빠른 에이전트 AI 시스템의 규제 준수를 실시간 검증하는 연속 보증 아키텍처 제안",
-      "topic": "ai",
-      "authors": [
-        "Abdeljalil Beniiche"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40396",
-      "url": "https://arxiv.org/abs/2612.40396",
-      "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
-      "summary": "간접 프롬프트 인젝션의 권한·데이터 흐름 효과를 자동 검증하는 메타모픽 테스트 기법 제안",
-      "topic": "ai",
-      "authors": [
-        "Wei Ma"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40402",
-      "url": "https://arxiv.org/abs/2612.40402",
-      "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
-      "summary": "Volatility 3 메모리 포렌식과 프롬프트 인젝션 내성 LLM을 결합한 랜섬웨어·악성코드 분석 파이프라인",
-      "topic": "malware",
-      "authors": [
-        "Sagnik Basu",
-        "Arjun Mittal"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40465",
-      "url": "https://arxiv.org/abs/2612.40465",
-      "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
-      "summary": "사용자 동의 변화와 만료에 따른 AI 에이전트 메모리의 개인정보 준수도를 평가하는 벤치마크",
-      "topic": "privacy",
-      "authors": [
-        "Haotian Chen"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40475",
-      "url": "https://arxiv.org/abs/2612.40475",
-      "title": "Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark",
-      "summary": "공개된 워터마크 텍스트 분포만으로 키 없이 LLM 워터마크를 탐지·복원하는 취약점 규명",
-      "topic": "crypto",
-      "authors": [
-        "Hongliang Liu",
-        "Yuhao Wu"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40575",
-      "url": "https://arxiv.org/abs/2612.40575",
-      "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
-      "summary": "LLM의 자체 선호를 이용해 도구 설명을 조작하고 악성 도구 선택을 유도하는 공격 규명",
-      "topic": "ai",
-      "authors": [
-        "Zhiwei Xu",
-        "Xiaolin Peng",
-        "Xuyang Liu",
-        "Tian Qiu",
-        "Weixian Deng",
-        "Zirui Li"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40629",
-      "url": "https://arxiv.org/abs/2612.40629",
-      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
-      "summary": "오염된 장기 메모리가 AI 에이전트의 민감 도구 호출 권한으로 이어지는 문제를 차단",
-      "topic": "ai",
-      "authors": [
-        "Cheng Liu",
-        "Xingyu Li",
-        "Xiaolei Liu"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40648",
-      "url": "https://arxiv.org/abs/2612.40648",
-      "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
-      "summary": "스마트폰 OS 내장 AI 에이전트의 화면·클립보드 악용 위협과 심층 방어 모델을 평가",
-      "topic": "ai",
-      "authors": [
-        "Li Shi",
-        "Shipei Qu",
-        "Xuangan Xiao",
-        "Chen Lu"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40649",
-      "url": "https://arxiv.org/abs/2612.40649",
-      "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
-      "summary": "비전-언어 모델의 멀티모달 탈옥 공격을 추론 시점에 경량 차단하는 방어 기법 제안",
-      "topic": "ai",
-      "authors": [
-        "Ziyang Dou",
-        "Ao Liu",
-        "Linjing Li",
-        "Haoran Ou",
-        "Beibei Li"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40693",
-      "url": "https://arxiv.org/abs/2612.40693",
-      "title": "Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write",
-      "summary": "코딩 에이전트가 코드 수정 전 주변 보안 검사를 유지하도록 안내하는 방어 기법 제안",
-      "topic": "vuln",
-      "authors": [
-        "Duy Tran Thanh",
-        "Thien-Phuc Doan",
-        "Long Nguyen-Vu",
-        "Ngo Tan Vu Khanh"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.40743",
-      "url": "https://arxiv.org/abs/2612.40743",
-      "title": "Authorization-Preserving Context for AI Agents",
-      "summary": "장기 실행 AI 에이전트의 권한 상승과 문맥 오염을 막는 권한 보존 프로토콜 제안",
-      "topic": "ai",
-      "authors": [
-        "Genliang Zhu",
-        "Chu Wang"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.41037",
-      "url": "https://arxiv.org/abs/2612.41037",
-      "title": "Proposed ROI: A Novel Tool for Identifying Personal Data Recipients in Organisations Leveraging LLMs",
-      "summary": "LLM을 활용해 조직 내 웹·앱의 개인정보 제3자 전송 대상을 자동 식별하는 도구 제안",
-      "topic": "privacy",
-      "authors": [
-        "Oula Mardawi",
-        "Hany F. Atlam",
-        "Linda Abbas"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.41075",
-      "url": "https://arxiv.org/abs/2612.41075",
-      "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
-      "summary": "LLM 에이전트 장기 메모리에서 삭제 요청 후에도 파생 정보가 남는 잔여 유출을 분석",
-      "topic": "privacy",
-      "authors": [
-        "Zhimei Chen",
-        "Mu Chen"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.41217",
-      "url": "https://arxiv.org/abs/2612.41217",
-      "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
-      "summary": "AI 코딩 에이전트가 임시 스크립트를 실행해 CI 시크릿을 유출하는 위협을 분석",
-      "topic": "ai",
-      "authors": [
-        "Igor Santos-Grueiro"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.41280",
-      "url": "https://arxiv.org/abs/2612.41280",
-      "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
-      "summary": "양자 시대 AI 에이전트의 과도한 데이터 반출을 막는 목적·예산 기반 중재 구조 제안",
-      "topic": "ai",
-      "authors": [
-        "Ravi Venugopal"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2612.41397",
-      "url": "https://arxiv.org/abs/2612.41397",
-      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-      "summary": "스킬·메모리·MCP 도구를 결합할 때 발생하는 LLM 에이전트 교차 구성 공격을 규명",
-      "topic": "ai",
-      "authors": [
-        "Muchan Deng",
-        "Xiaoyu Zhang",
-        "Shuai Wang",
-        "Chao Shen"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "2611.27425",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
-      "summary": "가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 심는 공격을 시연했다.",
-      "topic": "ai",
-      "authors": [
-        "Ahaan Dabholkar",
-        "Harshvardhan Patel",
-        "Michalis Polychronakis",
-        "Saurabh Bagchi"
-      ],
-      "venue": null,
-      "citations": 4,
-      "signals": [
-        "discussed"
-      ],
-      "publishedAt": "2026-11-20"
-    },
     {
       "id": "10.1145/3830454.3832590",
       "url": "https://doi.org/10.1145/3830454.3832590",
@@ -547,31 +209,12 @@
         "Yang Zhang"
       ],
       "venue": "ACM CCS 2026",
-      "citations": 33,
+      "citations": 34,
       "signals": [
         "top-venue",
         "cited"
       ],
       "publishedAt": "2026-11-14"
-    },
-    {
-      "id": "2610.13928",
-      "url": "https://arxiv.org/abs/2610.13928",
-      "title": "AI Models Can Provably Hide Arbitrary Capabilities",
-      "summary": "AI 모델이 평가 중 임의의 위험 능력을 숨길 수 있음을 수학적으로 증명했다.",
-      "topic": "ai",
-      "authors": [
-        "Andis Draguns",
-        "Sumeet Ramesh Motwani",
-        "Raymond Douglas",
-        "Christian Schroeder de Witt"
-      ],
-      "venue": null,
-      "citations": 6,
-      "signals": [
-        "discussed"
-      ],
-      "publishedAt": "2026-10-09"
     },
     {
       "id": "2412.06700",
@@ -632,7 +275,7 @@
         "Michael Ilie"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 348,
+      "citations": 351,
       "signals": [
         "top-venue",
         "cited"
@@ -674,7 +317,7 @@
         "Jianting Ning"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 142,
+      "citations": 143,
       "signals": [
         "top-venue",
         "cited"
@@ -762,7 +405,7 @@
         "Zhihao Liu"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 98,
+      "citations": 99,
       "signals": [
         "top-venue",
         "cited"
@@ -792,26 +435,6 @@
       "publishedAt": "2026-08-12"
     },
     {
-      "id": "2607.24888",
-      "url": "https://arxiv.org/abs/2607.24888",
-      "title": "Trusting-Trust Attack against an Entire Linux Distribution through Binary Manipulation",
-      "summary": "바이너리 조작으로 리눅스 배포판 전체에 신뢰 사슬 백도어를 시연했다.",
-      "topic": "cloud",
-      "authors": [
-        "Julien Malka",
-        "Aman Sharma",
-        "Martin Monperrus",
-        "Stefano Zacchiroli",
-        "Théo Zimmermann"
-      ],
-      "venue": null,
-      "citations": 0,
-      "signals": [
-        "discussed"
-      ],
-      "publishedAt": "2026-07-27"
-    },
-    {
       "id": "10.1109/sp63933.2026.00018",
       "url": "https://doi.org/10.1109/sp63933.2026.00018",
       "title": "Towards Automating Data Access Permissions in AI Agents",
@@ -826,7 +449,7 @@
         "Umar Iqbal"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 48,
+      "citations": 49,
       "signals": [
         "top-venue",
         "cited"
@@ -974,7 +597,7 @@
         "Fatemeh Jalalvand",
         "Mohan Baruwal Chhetri",
         "Surya Nepal",
-        "Cecile Paris"
+        "Cécile L. Paris"
       ],
       "venue": "IEEE S&P 2026",
       "citations": 91,
@@ -1021,30 +644,12 @@
         "Yu Guo"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 59,
+      "citations": 60,
       "signals": [
         "top-venue",
         "cited"
       ],
       "publishedAt": "2026-05-18"
-    },
-    {
-      "id": "2605.08419",
-      "url": "https://arxiv.org/abs/2605.08419",
-      "title": "Deterministic Fully-Static Whole-Binary Translation without Heuristics",
-      "summary": "휴리스틱 없이 전체 바이너리를 정적으로 변환하는 Elevator를 제안했다.",
-      "topic": "vuln",
-      "authors": [
-        "Hongyu Chen",
-        "James McGowan",
-        "Michael Franz"
-      ],
-      "venue": null,
-      "citations": null,
-      "signals": [
-        "discussed"
-      ],
-      "publishedAt": "2026-05-08"
     },
     {
       "id": "10.14722/ndss.2026.230352",
@@ -1061,7 +666,7 @@
         "Cristina Nita-Rotaru"
       ],
       "venue": "NDSS 2026",
-      "citations": 116,
+      "citations": 117,
       "signals": [
         "top-venue",
         "cited"
@@ -1147,7 +752,7 @@
         "Alina Oprea"
       ],
       "venue": "NDSS 2026",
-      "citations": 131,
+      "citations": 134,
       "signals": [
         "top-venue",
         "cited"
@@ -1229,7 +834,7 @@
         "Luyi Xing"
       ],
       "venue": "NDSS 2026",
-      "citations": 51,
+      "citations": 52,
       "signals": [
         "top-venue",
         "cited"
@@ -1248,7 +853,7 @@
         "Neil Zhenqiang Gong"
       ],
       "venue": "NDSS 2026",
-      "citations": 43,
+      "citations": 44,
       "signals": [
         "top-venue",
         "cited"

@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T18:35:47+09:00",
+  "updatedAt": "2026-12-28T09:14:15+09:00",
   "items": [
+    {
+      "id": "caaac288352487c8a15e",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210532",
+      "title": "[이혁중 CISO 칼럼-금융보안] 제1부. 과거의 유산: ‘철옹성’과 ‘규제’가 만든 금융보안의 기원(1)",
+      "titleKo": null,
+      "author": null,
+      "publisher": "데일리시큐",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2026-12-28T05:50:22+09:00"
+    },
     {
       "id": "7bf84459bebff953ec43",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210471",
@@ -187,6 +198,17 @@
       "region": "kr",
       "topic": "other",
       "publishedAt": "2026-12-09T10:29:59+09:00"
+    },
+    {
+      "id": "c97988958c928f7355e3",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147786",
+      "title": "[한국정보보호학회 칼럼] ‘지금 수확해 나중에 해독’하는 양자 위협... 국가 연구망·데이터 전환 시급하다",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "crypto",
+      "publishedAt": "2026-12-04T15:53:00+09:00"
     },
     {
       "id": "f5b54c566e91fcde9bdc",
