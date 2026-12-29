@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:00:44.530Z",
+  "updatedAt": "2026-12-29T12:54:05.648Z",
   "items": {
     "2026-12-27-fleetune": {
       "severity": "minor",
@@ -93,21 +93,20 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
-        "2026-12-13-pac",
         "2026-12-24-busanmetro",
+        "2026-12-13-pac",
         "2026-11-19-douzone-147382-52"
       ],
       "similarMeta": [
         {
-          "id": "2026-12-13-pac",
+          "id": "2026-12-24-busanmetro",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-24-busanmetro",
+          "id": "2026-12-13-pac",
           "why": "같은 분야·공격"
         },
         {
@@ -134,13 +133,13 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-018819b6c751",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-09-kdu-student",
-        "2026-11-13-douzone-147248-41",
-        "2026-10-03-bn146196"
+        "2026-12-19-u1-univ",
+        "2026-11-13-douzone-147248-41"
       ],
       "similarMeta": [
         {
@@ -148,11 +147,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-13-douzone-147248-41",
+          "id": "2026-12-19-u1-univ",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-10-03-bn146196",
+          "id": "2026-11-13-douzone-147248-41",
           "why": "같은 분야·공격"
         }
       ],
@@ -175,8 +174,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-3904075d8711",
-        "kisa-182d6867f146"
+        "kisa-182d6867f146",
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-12-01-mango-pay",
@@ -215,10 +214,7 @@
         "general-intrusion",
         "cloud-db-misconfig"
       ],
-      "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-182d6867f146"
-      ],
+      "advisories": [],
       "similar": [
         "2026-09-16-liveklass",
         "2026-12-22-readtalk",
@@ -295,8 +291,8 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-30582b1c5b25",
-        "kisa-03f1968fe4be"
+        "kisa-03f1968fe4be",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-04-hwasun",
@@ -342,7 +338,7 @@
       "similar": [
         "2026-11-05-ds209351",
         "2026-12-22-matong",
-        "2026-12-07-busanparking"
+        "2026-11-25-spacen"
       ],
       "similarMeta": [
         {
@@ -354,7 +350,7 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-12-07-busanparking",
+          "id": "2026-11-25-spacen",
           "why": "같은 분야·공격"
         }
       ],
@@ -374,8 +370,7 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-04-08-actionpower",
@@ -411,9 +406,7 @@
         "general-intrusion",
         "credential-stuffing"
       ],
-      "advisories": [
-        "kisa-03f1968fe4be"
-      ],
+      "advisories": [],
       "similar": [
         "2026-09-01-lotte-chemical",
         "2026-08-26-mecross",
@@ -493,7 +486,6 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-3904075d8711",
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
@@ -533,8 +525,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-ad0d96b7ca44"
+        "kev-cve-2026-142748",
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2026-12-17-tis",
@@ -575,8 +567,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-78b3e2a2c348"
+        "kisa-78b3e2a2c348",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-03-hyundai-capital",
@@ -619,8 +611,8 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-12-24-snuh",
@@ -662,7 +654,8 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-12-23-seoulpaik",
@@ -701,13 +694,11 @@
         "cloud-db-misconfig",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-03f1968fe4be"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-01-ds209217",
-        "2026-12-03-saltware",
-        "2026-12-04-nate"
+        "2026-12-27-zikida",
+        "2026-12-03-saltware"
       ],
       "similarMeta": [
         {
@@ -715,11 +706,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-03-saltware",
+          "id": "2026-12-27-zikida",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-04-nate",
+          "id": "2026-12-03-saltware",
           "why": "같은 분야·공격"
         }
       ],
@@ -822,8 +813,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-ad0d96b7ca44"
+        "kev-cve-2026-142748",
+        "kisa-01f20aee3495"
       ],
       "similar": [
         "2025-12-28-inha",
@@ -1058,7 +1049,6 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
@@ -1103,11 +1093,15 @@
         "kisa-78b3e2a2c348"
       ],
       "similar": [
+        "2026-12-24-inje-paik",
         "2026-12-23-seoulpaik",
-        "2026-12-24-snuh",
-        "2026-12-24-knet"
+        "2026-12-24-snuh"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-24-inje-paik",
+          "why": "같은 분야·공격"
+        },
         {
           "id": "2026-12-23-seoulpaik",
           "why": "같은 분야·공격"
@@ -1115,10 +1109,6 @@
         {
           "id": "2026-12-24-snuh",
           "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-12-24-knet",
-          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -1140,13 +1130,13 @@
         "crypto-theft"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-620df2d7a946"
       ],
       "similar": [
         "2026-12-24-knet",
-        "2026-12-19-nonun",
-        "2026-12-01-mango-pay"
+        "2026-12-24-inje-paik",
+        "2026-12-19-nonun"
       ],
       "similarMeta": [
         {
@@ -1154,12 +1144,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-19-nonun",
+          "id": "2026-12-24-inje-paik",
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-12-01-mango-pay",
-          "why": "같은 분야·공격"
+          "id": "2026-12-19-nonun",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -1264,8 +1254,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-ad0d96b7ca44"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-12-19-archaeology",
@@ -1305,25 +1294,25 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
+        "2026-12-27-zikida",
         "2026-12-04-mindgaze",
-        "2026-12-24-twc",
-        "2026-08-26-mecross"
+        "2026-12-24-twc"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-27-zikida",
+          "why": "같은 분야·공격"
+        },
         {
           "id": "2026-12-04-mindgaze",
           "why": "같은 분야·공격"
         },
         {
           "id": "2026-12-24-twc",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-08-26-mecross",
           "why": "같은 분야·공격"
         }
       ],
@@ -1346,13 +1335,13 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-90165b8bb5f3"
+        "kisa-90165b8bb5f3",
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-12-24-snuh",
         "2026-12-23-ish",
-        "2026-12-24-knet"
+        "2026-12-24-inje-paik"
       ],
       "similarMeta": [
         {
@@ -1364,8 +1353,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-24-knet",
-          "why": "같은 공격 유형"
+          "id": "2026-12-24-inje-paik",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -1388,9 +1377,7 @@
         "supply-chain-vendor",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-fd3a47d657d9"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-13-socar",
         "2026-12-24-cloocus",
@@ -1428,8 +1415,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-f702d73151d0",
-        "kisa-6ba3c58750b2"
+        "kisa-f702d73151d0"
       ],
       "similar": [
         "2026-12-24-glowpick",
@@ -1468,7 +1454,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
+        "kisa-fd3a47d657d9",
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
@@ -1505,10 +1491,7 @@
         "general-intrusion",
         "credential-stuffing"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-18-sabangnet",
         "2026-12-02-torder",
@@ -1546,9 +1529,7 @@
         "general-intrusion",
         "sensitive-pii-leak"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-01-publog",
         "2026-12-14-ownglyph-sample",
@@ -1587,7 +1568,7 @@
       "similar": [
         "2026-12-22-ardian",
         "2026-12-18-sabangnet",
-        "2026-11-26-ds209785"
+        "2026-12-21-hm-korea"
       ],
       "similarMeta": [
         {
@@ -1599,7 +1580,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-26-ds209785",
+          "id": "2026-12-21-hm-korea",
           "why": "같은 분야·공격"
         }
       ],
@@ -1629,18 +1610,18 @@
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
-        "2026-07-08-sejong-hospital",
         "2026-12-05-haevichi",
+        "2026-07-08-sejong-hospital",
         "2026-04-06-changeok-tteok"
       ],
       "similarMeta": [
         {
-          "id": "2026-07-08-sejong-hospital",
-          "why": "같은 공격 유형"
-        },
-        {
           "id": "2026-12-05-haevichi",
           "why": "같은 분야"
+        },
+        {
+          "id": "2026-07-08-sejong-hospital",
+          "why": "같은 공격 유형"
         },
         {
           "id": "2026-04-06-changeok-tteok",
@@ -1665,9 +1646,7 @@
         "general-intrusion",
         "credential-stuffing"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-01-publog",
         "2026-12-21-tourvis",
@@ -1871,7 +1850,7 @@
       ],
       "advisories": [
         "kisa-48af1e162579",
-        "kisa-90165b8bb5f3"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-01-mango-pay",
@@ -1952,8 +1931,8 @@
       "advisories": [],
       "similar": [
         "2026-11-24-ds209769",
-        "2026-12-19-h1club",
-        "2026-09-09-mewpot"
+        "2026-12-27-zikida",
+        "2026-12-19-h1club"
       ],
       "similarMeta": [
         {
@@ -1961,12 +1940,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-19-h1club",
-          "why": "같은 공격 유형"
+          "id": "2026-12-27-zikida",
+          "why": "같은 분야·공격"
         },
         {
-          "id": "2026-09-09-mewpot",
-          "why": "같은 분야·공격"
+          "id": "2026-12-19-h1club",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -2032,8 +2011,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-332a60124508"
+        "kisa-018819b6c751",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-19-douzone-147382-52",
@@ -2074,8 +2053,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-01-publog",
@@ -2115,10 +2093,7 @@
         "general-intrusion",
         "sensitive-pii-leak"
       ],
-      "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-22-macance",
         "2026-10-27-spigen",
@@ -2154,7 +2129,6 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
         "kisa-fd3a47d657d9"
       ],
       "similar": [
@@ -2274,8 +2248,7 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-07-30-cheonryong-cc",
@@ -2355,7 +2328,6 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
         "kisa-90165b8bb5f3"
       ],
       "similar": [
@@ -2433,8 +2405,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-01-publog",
@@ -2476,7 +2447,8 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-12-19-archaeology",
@@ -2515,8 +2487,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-182d6867f146",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-12-06-prosecution",
@@ -2554,10 +2526,7 @@
         "general-intrusion",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-26-ds209785",
         "2026-12-03-golfcounty",
@@ -2680,8 +2649,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-19-kuru",
@@ -2721,8 +2689,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-19-haezum",
@@ -2843,8 +2810,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-01-publog",
@@ -2884,8 +2850,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-28-ds209150",
@@ -3087,8 +3052,8 @@
       ],
       "similar": [
         "2026-11-25-spacen",
-        "2026-03-26-geps",
-        "2026-10-18-smart-a10"
+        "2026-10-18-smart-a10",
+        "2026-10-28-miraeasset-am"
       ],
       "similarMeta": [
         {
@@ -3096,11 +3061,11 @@
           "why": "같은 분야"
         },
         {
-          "id": "2026-03-26-geps",
-          "why": "같은 분야"
+          "id": "2026-10-18-smart-a10",
+          "why": "같은 공격 유형"
         },
         {
-          "id": "2026-10-18-smart-a10",
+          "id": "2026-10-28-miraeasset-am",
           "why": "같은 공격 유형"
         }
       ],
@@ -3160,8 +3125,8 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-2702154cdc63"
+        "kev-cve-2026-142748",
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2026-12-17-tis",
@@ -3198,8 +3163,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-11-25-kis-savings",
@@ -3238,8 +3203,7 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-3904075d8711"
+        "kisa-6ba3c58750b2"
       ],
       "similar": [
         "2026-07-26-chaevi",
@@ -3275,9 +3239,7 @@
         "cloud-db-misconfig",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-10-qesg",
         "2026-12-01-publog",
@@ -3315,8 +3277,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-10-03-bn146196",
@@ -3354,9 +3316,7 @@
         "sensitive-pii-leak",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-10-26-nol-universe",
         "2026-12-23-tmax",
@@ -3429,8 +3389,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-90165b8bb5f3"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-17-superb",
@@ -3506,8 +3465,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-17-makeshop",
@@ -3584,13 +3542,11 @@
         "sensitive-pii-leak",
         "supply-chain-vendor"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-22-catchtable",
         "2026-10-30-ds209204",
-        "2026-11-29-danawa"
+        "2026-08-28-29cm"
       ],
       "similarMeta": [
         {
@@ -3602,7 +3558,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-29-danawa",
+          "id": "2026-08-28-29cm",
           "why": "같은 분야·공격"
         }
       ],
@@ -3667,13 +3623,12 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-08-case-146295-1",
         "2026-01-14-safety-people",
-        "2026-10-08-case-146295-6"
+        "2026-03-30-businesspeople"
       ],
       "similarMeta": [
         {
@@ -3685,8 +3640,8 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-10-08-case-146295-6",
-          "why": "같은 공격 유형"
+          "id": "2026-03-30-businesspeople",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -3905,25 +3860,24 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-90165b8bb5f3"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
-        "2026-10-30-douzone-209269-20",
-        "2026-11-04-douzone-147019-37",
-        "2026-11-05-douzone-147019-35"
+        "2026-12-14-shinbo",
+        "2026-12-14-nowsnet",
+        "2026-10-30-douzone-209269-20"
       ],
       "similarMeta": [
         {
+          "id": "2026-12-14-shinbo",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-14-nowsnet",
+          "why": "같은 분야·공격"
+        },
+        {
           "id": "2026-10-30-douzone-209269-20",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-11-04-douzone-147019-37",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-11-05-douzone-147019-35",
           "why": "같은 분야·공격"
         }
       ],
@@ -3944,10 +3898,7 @@
         "sensitive-pii-leak",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-18-ds209626",
         "2026-12-04-greatbooks",
@@ -3987,8 +3938,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-13-douzone-147248-44",
@@ -4026,9 +3976,7 @@
         "general-intrusion",
         "web-sqli-webshell"
       ],
-      "advisories": [
-        "kisa-6ba3c58750b2"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-30-keimyung",
         "2026-10-22-yonsei",
@@ -4149,7 +4097,7 @@
       ],
       "advisories": [
         "kisa-7c432c240e04",
-        "kisa-90165b8bb5f3"
+        "kisa-30582b1c5b25"
       ],
       "similar": [
         "2026-11-25-ds209775",
@@ -4192,18 +4140,18 @@
         "kisa-d8398868b630"
       ],
       "similar": [
-        "2026-12-14-hanmiscience",
         "2026-12-19-haezum",
+        "2026-12-14-hanmiscience",
         "2026-12-19-kuru"
       ],
       "similarMeta": [
         {
-          "id": "2026-12-14-hanmiscience",
-          "why": "같은 공격 유형"
-        },
-        {
           "id": "2026-12-19-haezum",
           "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-14-hanmiscience",
+          "why": "같은 공격 유형"
         },
         {
           "id": "2026-12-19-kuru",
@@ -4232,15 +4180,11 @@
         "kisa-90165b8bb5f3"
       ],
       "similar": [
-        "2026-12-01-publog",
         "2026-09-14-resume9",
-        "2026-12-22-hostingkr"
+        "2026-12-22-hostingkr",
+        "2026-12-17-fanbox"
       ],
       "similarMeta": [
-        {
-          "id": "2026-12-01-publog",
-          "why": "같은 공격 유형"
-        },
         {
           "id": "2026-09-14-resume9",
           "why": "같은 분야·공격"
@@ -4248,6 +4192,10 @@
         {
           "id": "2026-12-22-hostingkr",
           "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-17-fanbox",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -4268,8 +4216,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-48af1e162579"
+        "kisa-78b3e2a2c348",
+        "kisa-03f1968fe4be"
       ],
       "similar": [
         "2026-10-02-hana-bank",
@@ -4346,8 +4294,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-03-bn146196",
@@ -4385,9 +4332,7 @@
         "supply-chain-vendor",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-03-golfcounty",
         "2026-12-15-golfcloud",
@@ -4475,7 +4420,7 @@
       "similar": [
         "2026-12-16-xinics",
         "2026-11-18-ds209626",
-        "2026-12-22-readtalk"
+        "2026-12-19-u1-univ"
       ],
       "similarMeta": [
         {
@@ -4487,7 +4432,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-22-readtalk",
+          "id": "2026-12-19-u1-univ",
           "why": "같은 분야·공격"
         }
       ],
@@ -4509,8 +4454,7 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-d8398868b630"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-10-socar-api",
@@ -4551,8 +4495,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2025-11-26-netmarble",
@@ -4598,7 +4541,7 @@
       "similar": [
         "2026-12-16-put",
         "2026-10-08-case-146295-5",
-        "2026-07-20-knda"
+        "2026-11-26-ds209782"
       ],
       "similarMeta": [
         {
@@ -4610,8 +4553,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-07-20-knda",
-          "why": "유사 침해 패턴"
+          "id": "2026-11-26-ds209782",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -4671,10 +4614,7 @@
         "cloud-db-misconfig",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-16-golfcounty-cloud",
         "2026-12-03-golfcounty",
@@ -4711,9 +4651,7 @@
         "network-vpn-edge",
         "cloud-db-misconfig"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2026-07-09-sunphoto",
         "2026-10-26-ticketbay",
@@ -4751,9 +4689,7 @@
         "general-intrusion",
         "cloud-db-misconfig"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-18-mysoho",
         "2026-12-09-lynk",
@@ -4792,7 +4728,7 @@
       ],
       "advisories": [
         "kisa-30582b1c5b25",
-        "kisa-6d02f7b63d9e"
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2026-04-13-joycity",
@@ -4832,8 +4768,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-11-globalga",
@@ -4913,13 +4848,11 @@
         "finance-gov-strict",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-10-28-miraeasset-am",
         "2026-12-07-lgcns",
-        "2026-12-05-aurora"
+        "2026-12-14-nowsnet"
       ],
       "similarMeta": [
         {
@@ -4931,7 +4864,7 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-12-05-aurora",
+          "id": "2026-12-14-nowsnet",
           "why": "유사 침해 패턴"
         }
       ],
@@ -4953,8 +4886,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-78b3e2a2c348"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-12-14-onlinepharm",
@@ -5033,8 +4965,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-78b3e2a2c348"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-12-24-idstrust",
@@ -5113,8 +5044,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-14-hanmi",
@@ -5193,8 +5123,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-18-rolex",
@@ -5355,7 +5284,7 @@
       ],
       "advisories": [
         "kisa-90165b8bb5f3",
-        "kisa-fd3a47d657d9"
+        "kisa-48af1e162579"
       ],
       "similar": [
         "2026-11-25-kicc",
@@ -5437,7 +5366,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-30582b1c5b25",
+        "kisa-7c432c240e04",
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
@@ -5518,10 +5447,7 @@
         "general-intrusion",
         "credential-stuffing"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-10-taling",
         "2026-12-09-airpremia-mixpanel",
@@ -5559,8 +5485,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-ad0d96b7ca44"
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-11-14-serveone",
@@ -5600,8 +5525,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-78b3e2a2c348"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2025-02-27-gs-shop",
@@ -5680,10 +5604,7 @@
         "general-intrusion",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2025-11-20-coupang",
         "2026-12-03-joongang",
@@ -5727,8 +5648,8 @@
       ],
       "similar": [
         "2026-09-07-gangnam-unni",
-        "2026-12-04-trost",
-        "2026-08-28-29cm"
+        "2026-08-28-29cm",
+        "2026-12-04-trost"
       ],
       "similarMeta": [
         {
@@ -5736,12 +5657,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-04-trost",
-          "why": "같은 분야·공격"
-        },
-        {
           "id": "2026-08-28-29cm",
           "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-04-trost",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -5769,8 +5690,8 @@
       ],
       "similar": [
         "2026-12-14-cardif",
-        "2026-12-03-simon",
-        "2026-03-27-msi-loan"
+        "2026-12-14-nowsnet",
+        "2026-12-14-shinbo"
       ],
       "similarMeta": [
         {
@@ -5778,12 +5699,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-03-simon",
-          "why": "같은 분야·공격"
+          "id": "2026-12-14-nowsnet",
+          "why": "같은 공격 유형"
         },
         {
-          "id": "2026-03-27-msi-loan",
-          "why": "같은 분야·공격"
+          "id": "2026-12-14-shinbo",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -5803,10 +5724,7 @@
         "general-intrusion",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-02-samsung-metam",
         "2026-11-14-ds209525",
@@ -5844,8 +5762,8 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-7c432c240e04",
-        "kisa-6d02f7b63d9e"
+        "kisa-6d02f7b63d9e",
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2025-10-02-miraen-seohae",
@@ -5927,21 +5845,21 @@
         "kisa-48af1e162579"
       ],
       "similar": [
-        "2026-12-25-naver-cloud",
         "2026-12-07-lgcns",
-        "2025-10-23-lguplus"
+        "2025-10-23-lguplus",
+        "2026-11-14-ds209540"
       ],
       "similarMeta": [
-        {
-          "id": "2026-12-25-naver-cloud",
-          "why": "같은 분야·공격"
-        },
         {
           "id": "2026-12-07-lgcns",
           "why": "같은 분야·공격"
         },
         {
           "id": "2025-10-23-lguplus",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-14-ds209540",
           "why": "같은 공격 유형"
         }
       ],
@@ -5963,6 +5881,7 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
+        "kisa-6ba3c58750b2",
         "kisa-3904075d8711"
       ],
       "similar": [
@@ -6003,7 +5922,7 @@
       ],
       "advisories": [
         "kisa-182d6867f146",
-        "kisa-6ba3c58750b2"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-11-23-kurly",
@@ -6043,8 +5962,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2025-09-02-lotte-card",
@@ -6160,7 +6078,7 @@
       ],
       "advisories": [
         "kisa-03f1968fe4be",
-        "kisa-48af1e162579"
+        "kisa-d8398868b630"
       ],
       "similar": [
         "2026-10-28-miraeasset-am",
@@ -6200,8 +6118,8 @@
         "ransomware-outage"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-fd3a47d657d9"
+        "kisa-fd3a47d657d9",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-03-bn146196",
@@ -6280,8 +6198,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-48af1e162579",
-        "kisa-ad0d96b7ca44"
+        "kisa-48af1e162579"
       ],
       "similar": [
         "2026-12-22-najuda",
@@ -6321,7 +6238,7 @@
       "similar": [
         "2026-12-18-mumonarch",
         "2026-10-28-ds209150",
-        "2026-12-03-saltware"
+        "2026-12-11-kia-shop"
       ],
       "similarMeta": [
         {
@@ -6333,8 +6250,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-03-saltware",
-          "why": "같은 공격 유형"
+          "id": "2026-12-11-kia-shop",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -6356,8 +6273,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-26-ds209785",
@@ -6395,18 +6311,15 @@
         "cloud-db-misconfig",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-48af1e162579"
-      ],
+      "advisories": [],
       "similar": [
-        "2026-12-15-golfcloud",
+        "2026-12-25-naver-cloud",
         "2026-08-23-solmoro-cc",
-        "2026-11-05-ds209356"
+        "2026-12-15-golfcloud"
       ],
       "similarMeta": [
         {
-          "id": "2026-12-15-golfcloud",
+          "id": "2026-12-25-naver-cloud",
           "why": "같은 분야·공격"
         },
         {
@@ -6414,8 +6327,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-05-ds209356",
-          "why": "같은 공격 유형"
+          "id": "2026-12-15-golfcloud",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -6436,8 +6349,7 @@
         "supply-chain-vendor"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-78b3e2a2c348"
+        "kisa-03f1968fe4be"
       ],
       "similar": [
         "2026-11-13-kb-capital",
@@ -6485,7 +6397,7 @@
       "similar": [
         "2026-12-25-jungwon",
         "2026-11-18-ds209626",
-        "2026-10-03-bn146196"
+        "2026-12-19-u1-univ"
       ],
       "similarMeta": [
         {
@@ -6497,7 +6409,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-10-03-bn146196",
+          "id": "2026-12-19-u1-univ",
           "why": "같은 분야·공격"
         }
       ],
@@ -6559,13 +6471,13 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
+        "kisa-30582b1c5b25",
         "kisa-d8398868b630"
       ],
       "similar": [
         "2026-08-04-worldtube-gunra",
         "2026-12-07-sungwoo",
-        "2026-11-07-case-209379-1"
+        "2026-09-23-sfa-engineering"
       ],
       "similarMeta": [
         {
@@ -6577,7 +6489,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-07-case-209379-1",
+          "id": "2026-09-23-sfa-engineering",
           "why": "같은 분야·공격"
         }
       ],
@@ -6599,8 +6511,7 @@
         "crypto-theft"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-02-torder",
@@ -6714,10 +6625,7 @@
         "supply-chain-vendor",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-d8398868b630"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-02-ncdinos",
         "2026-12-01-publog",
@@ -6884,7 +6792,7 @@
       "similar": [
         "2026-11-02-daeguro",
         "2026-09-07-hwahae",
-        "2026-11-20-ds209773"
+        "2026-12-01-mango-pay"
       ],
       "similarMeta": [
         {
@@ -6896,7 +6804,7 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-11-20-ds209773",
+          "id": "2026-12-01-mango-pay",
           "why": "같은 분야·공격"
         }
       ],
@@ -6921,7 +6829,7 @@
       ],
       "advisories": [
         "kisa-7c432c240e04",
-        "kisa-12372ce7ba0c"
+        "kisa-d8398868b630"
       ],
       "similar": [
         "2026-10-31-douzone-209213-9",
@@ -6961,8 +6869,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-01-hanwha-life",
@@ -7005,17 +6912,17 @@
         "kisa-78b3e2a2c348"
       ],
       "similar": [
-        "2026-12-17-makeshop",
         "2026-12-07-menuit",
+        "2026-12-17-makeshop",
         "2026-12-21-tourvis"
       ],
       "similarMeta": [
         {
-          "id": "2026-12-17-makeshop",
+          "id": "2026-12-07-menuit",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-07-menuit",
+          "id": "2026-12-17-makeshop",
           "why": "같은 분야·공격"
         },
         {
@@ -7128,7 +7035,7 @@
       "similar": [
         "2026-12-14-healience",
         "2026-12-24-idstrust",
-        "2026-12-14-hanmiscience"
+        "2026-12-19-sartorius-korea-biotech"
       ],
       "similarMeta": [
         {
@@ -7140,7 +7047,7 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-12-14-hanmiscience",
+          "id": "2026-12-19-sartorius-korea-biotech",
           "why": "같은 분야·공격"
         }
       ],
@@ -7163,7 +7070,7 @@
       ],
       "advisories": [
         "kisa-03f1968fe4be",
-        "kisa-fd3a47d657d9"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-07-dhl-survey",
@@ -7200,13 +7107,12 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-07-dhl-cis",
         "2026-12-03-yol",
-        "2026-12-03-saebit"
+        "2026-12-27-zikida"
       ],
       "similarMeta": [
         {
@@ -7218,7 +7124,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-03-saebit",
+          "id": "2026-12-27-zikida",
           "why": "같은 분야·공격"
         }
       ],
@@ -7240,7 +7146,9 @@
         "general-intrusion",
         "cloud-db-misconfig"
       ],
-      "advisories": [],
+      "advisories": [
+        "kisa-12372ce7ba0c"
+      ],
       "similar": [
         "2026-12-07-sky72",
         "2026-12-07-wellihilli",
@@ -7443,8 +7351,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-19-nonghyup-mall",
@@ -7483,9 +7390,7 @@
         "cloud-db-misconfig",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-90165b8bb5f3"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-06-nhn-gwangju",
         "2026-12-09-preed",
@@ -7638,7 +7543,6 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-554ae6d2a971",
         "kisa-12372ce7ba0c"
       ],
       "similar": [
@@ -7680,7 +7584,7 @@
       ],
       "advisories": [
         "kisa-01f20aee3495",
-        "kisa-30582b1c5b25"
+        "kisa-2702154cdc63"
       ],
       "similar": [
         "2026-09-30-wooshin-systems-gentlemen",
@@ -7801,8 +7705,7 @@
         "supply-chain-vendor"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-90165b8bb5f3"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2025-11-18-lges",
@@ -7959,7 +7862,6 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-ce6e3f2836c1",
         "kisa-78b3e2a2c348"
       ],
       "similar": [
@@ -7998,9 +7900,7 @@
         "general-intrusion",
         "ransomware-extortion"
       ],
-      "advisories": [
-        "kisa-0879b8f2909b"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-09-tplus",
         "2026-12-09-kg-mobile",
@@ -8116,10 +8016,7 @@
         "sensitive-pii-leak",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-e893241f819d"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-04-hyosungfms",
         "2026-12-07-menuit",
@@ -8204,21 +8101,21 @@
         "kisa-01f20aee3495"
       ],
       "similar": [
+        "2026-12-25-sorisaem",
         "2026-01-27-cnuh",
-        "2026-09-23-boryung-cordblood",
-        "2026-01-27-knuh"
+        "2026-09-23-boryung-cordblood"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-25-sorisaem",
+          "why": "같은 공격 유형"
+        },
         {
           "id": "2026-01-27-cnuh",
           "why": "같은 분야·공격"
         },
         {
           "id": "2026-09-23-boryung-cordblood",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-01-27-knuh",
           "why": "같은 분야·공격"
         }
       ],
@@ -8282,8 +8179,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-09-tplus",
@@ -8322,13 +8218,11 @@
         "sensitive-pii-leak",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-14-dooray",
-        "2026-12-09-lynk",
-        "2026-12-13-myfeed"
+        "2026-12-13-myfeed",
+        "2026-12-09-lynk"
       ],
       "similarMeta": [
         {
@@ -8336,11 +8230,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-09-lynk",
+          "id": "2026-12-13-myfeed",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-13-myfeed",
+          "id": "2026-12-09-lynk",
           "why": "같은 분야·공격"
         }
       ],
@@ -8363,8 +8257,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-f702d73151d0"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-11-28-ds209798",
@@ -8407,8 +8300,8 @@
       ],
       "similar": [
         "2026-12-02-spectra",
-        "2026-09-23-seolhaeone",
-        "2026-12-17-gwangan"
+        "2026-12-24-channelj",
+        "2026-09-23-seolhaeone"
       ],
       "similarMeta": [
         {
@@ -8416,11 +8309,11 @@
           "why": "같은 분야"
         },
         {
-          "id": "2026-09-23-seolhaeone",
+          "id": "2026-12-24-channelj",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-17-gwangan",
+          "id": "2026-09-23-seolhaeone",
           "why": "같은 분야·공격"
         }
       ],
@@ -8443,8 +8336,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-28-ds209828",
@@ -8518,8 +8410,8 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-972f1da1123d",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-972f1da1123d"
       ],
       "similar": [
         "2026-12-18-between",
@@ -8565,21 +8457,21 @@
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
+        "2026-12-14-nowsnet",
         "2026-11-04-douzone-147019-37",
-        "2026-10-30-douzone-209269-20",
-        "2026-11-04-douzone-147019-38"
+        "2026-12-14-shinbo"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-14-nowsnet",
+          "why": "같은 공격 유형"
+        },
         {
           "id": "2026-11-04-douzone-147019-37",
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-10-30-douzone-209269-20",
-          "why": "같은 공격 유형"
-        },
-        {
-          "id": "2026-11-04-douzone-147019-38",
+          "id": "2026-12-14-shinbo",
           "why": "같은 공격 유형"
         }
       ],
@@ -8684,8 +8576,8 @@
       ],
       "similar": [
         "2026-09-07-gangnam-unni",
-        "2026-03-11-under-armour",
-        "2026-11-28-ds209823"
+        "2026-12-20-mediage",
+        "2026-03-11-under-armour"
       ],
       "similarMeta": [
         {
@@ -8693,12 +8585,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-03-11-under-armour",
-          "why": "같은 공격 유형"
+          "id": "2026-12-20-mediage",
+          "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-28-ds209823",
-          "why": "같은 분야·공격"
+          "id": "2026-03-11-under-armour",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -8720,8 +8612,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-e893241f819d"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-09-kdu-student",
@@ -8763,7 +8654,7 @@
       ],
       "advisories": [
         "kisa-78b3e2a2c348",
-        "kisa-48af1e162579"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-24-ds209769",
@@ -8801,9 +8692,7 @@
         "general-intrusion",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-16-golfcounty-cloud",
         "2026-12-15-golfcloud",
@@ -8843,8 +8732,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-09-07-hwahae",
@@ -8883,8 +8771,7 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-09-07-hwahae",
@@ -8958,8 +8845,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-332a60124508",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-332a60124508"
       ],
       "similar": [
         "2026-12-03-yol",
@@ -9162,7 +9049,6 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-182d6867f146",
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
@@ -9242,8 +9128,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-78b3e2a2c348"
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-11-30-creverse",
@@ -9320,8 +9205,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-09-lynk",
@@ -9402,12 +9286,12 @@
       ],
       "advisories": [
         "kisa-f702d73151d0",
-        "kisa-182d6867f146"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-02-ncdinos",
         "2026-11-24-ds209769",
-        "2026-12-19-kuru"
+        "2026-12-04-greatbooks"
       ],
       "similarMeta": [
         {
@@ -9419,8 +9303,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-19-kuru",
-          "why": "같은 분야·공격"
+          "id": "2026-12-04-greatbooks",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -9442,7 +9326,6 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-182d6867f146",
         "kisa-6ba3c58750b2"
       ],
       "similar": [
@@ -9525,7 +9408,7 @@
       ],
       "advisories": [
         "kisa-78b3e2a2c348",
-        "kisa-48af1e162579"
+        "kisa-018819b6c751"
       ],
       "similar": [
         "2026-12-01-mango-pay",
@@ -9567,7 +9450,7 @@
       ],
       "advisories": [
         "kisa-3904075d8711",
-        "kisa-6ba3c58750b2"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-01-mango-admin",
@@ -9648,7 +9531,7 @@
       ],
       "advisories": [
         "kisa-f702d73151d0",
-        "kisa-90165b8bb5f3"
+        "kisa-3904075d8711"
       ],
       "similar": [
         "2026-12-01-mango-admin",
@@ -9727,9 +9610,7 @@
         "general-intrusion",
         "sensitive-pii-leak"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-10-08-bn146281",
         "2026-10-09-kakaovx-golf",
@@ -9804,7 +9685,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-48af1e162579",
+        "kisa-972f1da1123d",
         "kisa-78b3e2a2c348"
       ],
       "similar": [
@@ -9883,7 +9764,6 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
         "kisa-78b3e2a2c348"
       ],
       "similar": [
@@ -9923,8 +9803,8 @@
         "ransomware-outage"
       ],
       "advisories": [
-        "kisa-972f1da1123d",
-        "kisa-90165b8bb5f3"
+        "kisa-78b3e2a2c348",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-23-kt-cloud",
@@ -10004,8 +9884,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-ad0d96b7ca44"
+        "kisa-03f1968fe4be"
       ],
       "similar": [
         "2026-11-30-krx",
@@ -10044,8 +9923,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-12372ce7ba0c"
+        "kisa-12372ce7ba0c",
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-11-08-dear-u",
@@ -10248,8 +10127,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-04-pyungkang",
@@ -10364,8 +10242,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-12372ce7ba0c"
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-12-01-donga-univ",
@@ -10406,8 +10283,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-03f1968fe4be"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-03-douzone-209307-23",
@@ -10443,9 +10319,7 @@
         "general-intrusion",
         "sensitive-pii-leak"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-01-publog",
         "2026-08-09-3protv",
@@ -10561,8 +10435,7 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-22-metree",
@@ -10880,8 +10753,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-23-kurly",
@@ -11080,8 +10952,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-30-sunghyun-bdo",
@@ -11121,8 +10992,8 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-78b3e2a2c348"
+        "kisa-78b3e2a2c348",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-13-kb-capital",
@@ -11242,25 +11113,25 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-fd3a47d657d9"
+        "kisa-fd3a47d657d9",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
+        "2026-12-19-u1-univ",
         "2026-09-21-haneul-edu",
-        "2026-08-21-jaranda",
-        "2026-12-25-jungwon"
+        "2026-08-21-jaranda"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-19-u1-univ",
+          "why": "같은 분야·공격"
+        },
         {
           "id": "2026-09-21-haneul-edu",
           "why": "같은 분야"
         },
         {
           "id": "2026-08-21-jaranda",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-12-25-jungwon",
           "why": "같은 분야·공격"
         }
       ],
@@ -11361,8 +11232,7 @@
         "crypto-theft"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-03-hyundai-capital",
@@ -11400,9 +11270,7 @@
         "finance-gov-strict",
         "web-sqli-webshell"
       ],
-      "advisories": [
-        "kisa-3904075d8711"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-29-sunchang-lib",
         "2026-12-10-seoultech",
@@ -11524,7 +11392,7 @@
       ],
       "advisories": [
         "kisa-3904075d8711",
-        "kisa-e893241f819d"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-11-02-douzone-209235-13",
@@ -11643,7 +11511,6 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
@@ -11684,8 +11551,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-03f1968fe4be"
+        "kisa-48af1e162579",
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-11-23-lkbrokers",
@@ -11886,8 +11753,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-d8398868b630"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-03-ds209277",
@@ -11928,7 +11794,7 @@
       ],
       "advisories": [
         "kisa-7c432c240e04",
-        "kisa-6d02f7b63d9e"
+        "kev-cve-2026-142748"
       ],
       "similar": [
         "2026-11-26-ds209763",
@@ -11970,8 +11836,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-d8398868b630"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-28-daishin",
@@ -12010,8 +11875,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-30-douzone-209216-11",
@@ -12090,7 +11954,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-11-23-lkbrokers",
@@ -12131,7 +11996,7 @@
       ],
       "advisories": [
         "kisa-6d02f7b63d9e",
-        "kisa-7c432c240e04"
+        "kev-cve-2026-142748"
       ],
       "similar": [
         "2026-11-26-ds209763",
@@ -12173,15 +12038,18 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
+        "2026-12-21-hm-korea",
         "2026-12-07-legoland-ticket",
-        "2026-12-09-lynk",
-        "2026-12-14-snowpeak"
+        "2026-12-09-lynk"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-21-hm-korea",
+          "why": "같은 분야·공격"
+        },
         {
           "id": "2026-12-07-legoland-ticket",
           "why": "같은 분야·공격"
@@ -12189,10 +12057,6 @@
         {
           "id": "2026-12-09-lynk",
           "why": "같은 공격 유형"
-        },
-        {
-          "id": "2026-12-14-snowpeak",
-          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -12215,8 +12079,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-09-09-tosspayments",
@@ -12255,8 +12118,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-182d6867f146"
+        "kisa-182d6867f146",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-14-onlinepharm",
@@ -12418,8 +12281,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-972f1da1123d"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-10-17-db-savings-bank",
@@ -12459,10 +12321,7 @@
         "sensitive-pii-leak",
         "ransomware-outage"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-30-keimyung",
         "2026-11-13-bn147269",
@@ -12499,9 +12358,7 @@
         "general-intrusion",
         "web-sqli-webshell"
       ],
-      "advisories": [
-        "kisa-ce6e3f2836c1"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-16-hansung",
         "2026-12-10-ssu",
@@ -12537,8 +12394,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-90165b8bb5f3"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-09-21-haneul-edu",
@@ -12582,17 +12438,17 @@
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
-        "2026-10-03-bn146196",
         "2026-11-24-bn147529",
+        "2026-10-03-bn146196",
         "2026-11-14-deuleak"
       ],
       "similarMeta": [
         {
-          "id": "2026-10-03-bn146196",
+          "id": "2026-11-24-bn147529",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-24-bn147529",
+          "id": "2026-10-03-bn146196",
           "why": "같은 분야·공격"
         },
         {
@@ -12626,7 +12482,7 @@
       "similar": [
         "2026-09-07-hwahae",
         "2026-11-05-ds209351",
-        "2026-10-25-ds209242"
+        "2026-12-21-hm-korea"
       ],
       "similarMeta": [
         {
@@ -12638,8 +12494,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-10-25-ds209242",
-          "why": "같은 분야·공격"
+          "id": "2026-12-21-hm-korea",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -12663,7 +12519,6 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-972f1da1123d",
         "kisa-03f1968fe4be"
       ],
       "similar": [
@@ -12708,8 +12563,8 @@
       ],
       "similar": [
         "2026-11-16-ds209554",
-        "2026-11-18-ds209626",
-        "2026-11-13-bn147269"
+        "2026-12-19-u1-univ",
+        "2026-12-19-archaeology"
       ],
       "similarMeta": [
         {
@@ -12717,11 +12572,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-18-ds209626",
+          "id": "2026-12-19-u1-univ",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-13-bn147269",
+          "id": "2026-12-19-archaeology",
           "why": "같은 분야·공격"
         }
       ],
@@ -12744,7 +12599,7 @@
       ],
       "advisories": [
         "kisa-ad0d96b7ca44",
-        "kisa-03f1968fe4be"
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-11-14-ds209539",
@@ -12856,8 +12711,7 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-12372ce7ba0c"
+        "kisa-6ba3c58750b2"
       ],
       "similar": [
         "2026-11-14-ds209524",
@@ -12903,7 +12757,7 @@
       "similar": [
         "2026-10-03-bn146196",
         "2026-11-18-ds209626",
-        "2026-11-24-bn147529"
+        "2026-11-14-deuleak"
       ],
       "similarMeta": [
         {
@@ -12915,7 +12769,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-24-bn147529",
+          "id": "2026-11-14-deuleak",
           "why": "같은 분야·공격"
         }
       ],
@@ -12940,8 +12794,8 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-fd3a47d657d9"
+        "kisa-fd3a47d657d9",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-14-ds209537",
@@ -12981,8 +12835,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-03f1968fe4be"
+        "kisa-03f1968fe4be",
+        "kisa-6ba3c58750b2"
       ],
       "similar": [
         "2026-11-14-ds209537",
@@ -13061,8 +12915,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-fd3a47d657d9"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-14-hallym",
@@ -13101,9 +12954,7 @@
         "sensitive-pii-leak",
         "finance-gov-strict"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-20-hrdk",
         "2026-12-24-busanmetro",
@@ -13184,8 +13035,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-17-ds209575",
@@ -13308,8 +13158,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-03-bn146196",
@@ -13429,9 +13278,7 @@
         "supply-chain-vendor",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-48af1e162579"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-14-hufs",
         "2026-11-14-hannam",
@@ -13506,9 +13353,7 @@
         "general-intrusion",
         "web-sqli-webshell"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-22-inix",
         "2025-08-07-order9",
@@ -13588,9 +13433,7 @@
         "supply-chain-vendor",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-30-creverse",
         "2026-12-02-samsung-metam",
@@ -13666,8 +13509,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-352484df5f95"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-12-06-nhn-gwangju",
@@ -13705,9 +13547,7 @@
         "sensitive-pii-leak",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-03f1968fe4be"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-04-nate",
         "2026-11-26-ds209785",
@@ -13745,8 +13585,8 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-d8398868b630"
+        "kisa-d8398868b630",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-06-panax",
@@ -13784,10 +13624,7 @@
         "general-intrusion",
         "web-sqli-webshell"
       ],
-      "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-03f1968fe4be"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-14-ds209540",
         "2026-11-14-hannam",
@@ -13825,8 +13662,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-ad0d96b7ca44"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-12-12-nestle",
@@ -13956,8 +13792,8 @@
       ],
       "similar": [
         "2026-11-30-kofia",
-        "2026-11-06-ds209347",
-        "2026-10-04-kepco-employees"
+        "2026-10-04-kepco-employees",
+        "2026-12-09-lynk"
       ],
       "similarMeta": [
         {
@@ -13965,12 +13801,12 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-11-06-ds209347",
-          "why": "같은 공격 유형"
-        },
-        {
           "id": "2026-10-04-kepco-employees",
           "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-09-lynk",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -13991,8 +13827,7 @@
         "crypto-theft"
       ],
       "advisories": [
-        "kisa-48af1e162579",
-        "kisa-78b3e2a2c348"
+        "kisa-48af1e162579"
       ],
       "similar": [
         "2026-11-24-ds209769",
@@ -14113,8 +13948,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-11-19-douzone-147382-50",
@@ -14399,15 +14233,18 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-48af1e162579"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
+        "2026-12-24-dktechin",
         "2026-11-25-darkeden",
-        "2026-12-04-greatbooks",
-        "2026-09-29-canon-academy"
+        "2026-12-04-greatbooks"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-24-dktechin",
+          "why": "같은 분야·공격"
+        },
         {
           "id": "2026-11-25-darkeden",
           "why": "같은 공격 유형"
@@ -14415,10 +14252,6 @@
         {
           "id": "2026-12-04-greatbooks",
           "why": "같은 공격 유형"
-        },
-        {
-          "id": "2026-09-29-canon-academy",
-          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -14439,8 +14272,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-14-kdb-capital",
@@ -14484,8 +14316,8 @@
       ],
       "similar": [
         "2026-10-28-ds209150",
-        "2026-11-27-minda",
-        "2026-12-09-airpremia-mixpanel"
+        "2026-12-27-zikida",
+        "2026-11-27-minda"
       ],
       "similarMeta": [
         {
@@ -14493,11 +14325,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-27-minda",
-          "why": "같은 분야·공격"
+          "id": "2026-12-27-zikida",
+          "why": "같은 공격 유형"
         },
         {
-          "id": "2026-12-09-airpremia-mixpanel",
+          "id": "2026-11-27-minda",
           "why": "같은 분야·공격"
         }
       ],
@@ -14521,17 +14353,17 @@
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
-        "2026-12-23-tmax",
         "2026-09-01-sk-innovation",
+        "2026-12-23-tmax",
         "2026-10-10-socar-api"
       ],
       "similarMeta": [
         {
-          "id": "2026-12-23-tmax",
+          "id": "2026-09-01-sk-innovation",
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-09-01-sk-innovation",
+          "id": "2026-12-23-tmax",
           "why": "같은 공격 유형"
         },
         {
@@ -14595,8 +14427,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-972f1da1123d"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-03-ds209277",
@@ -14635,8 +14466,8 @@
       "advisories": [],
       "similar": [
         "2026-11-14-hufs",
-        "2026-11-14-ds209540",
-        "2026-04-29-nextstudy"
+        "2026-12-19-u1-univ",
+        "2026-11-14-ds209540"
       ],
       "similarMeta": [
         {
@@ -14644,11 +14475,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-14-ds209540",
-          "why": "같은 분야·공격"
+          "id": "2026-12-19-u1-univ",
+          "why": "같은 분야"
         },
         {
-          "id": "2026-04-29-nextstudy",
+          "id": "2026-11-14-ds209540",
           "why": "같은 분야·공격"
         }
       ],
@@ -14669,9 +14500,7 @@
         "general-intrusion",
         "crypto-theft"
       ],
-      "advisories": [
-        "kisa-6ba3c58750b2"
-      ],
+      "advisories": [],
       "similar": [
         "2026-10-22-yonsei",
         "2026-11-13-bn147269",
@@ -14710,8 +14539,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-972f1da1123d",
-        "kisa-90165b8bb5f3"
+        "kisa-03f1968fe4be",
+        "kisa-972f1da1123d"
       ],
       "similar": [
         "2026-04-09-sk-innovation-es",
@@ -14750,8 +14579,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-fd3a47d657d9"
+        "kisa-018819b6c751",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-30-douzone-209308-24",
@@ -14788,8 +14617,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-78b3e2a2c348"
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-04-29-nextstudy",
@@ -14827,7 +14655,7 @@
       ],
       "advisories": [
         "kev-cve-2026-142748",
-        "kisa-d8398868b630"
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2026-11-06-woosung",
@@ -14867,7 +14695,7 @@
       ],
       "advisories": [
         "kisa-fd3a47d657d9",
-        "kisa-03f1968fe4be"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-01-26-moa-savings-bank",
@@ -14907,8 +14735,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-90165b8bb5f3"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-30-douzone-209238-16",
@@ -14983,8 +14810,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-90165b8bb5f3"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-26-nol-universe",
@@ -15102,7 +14928,7 @@
       ],
       "advisories": [
         "kisa-01f20aee3495",
-        "kisa-7c432c240e04"
+        "kisa-6d02f7b63d9e"
       ],
       "similar": [
         "2026-11-07-case-209379-3",
@@ -15143,7 +14969,7 @@
       ],
       "advisories": [
         "kisa-01f20aee3495",
-        "kisa-7c432c240e04"
+        "kisa-30582b1c5b25"
       ],
       "similar": [
         "2026-11-07-case-209379-3",
@@ -15267,7 +15093,7 @@
       ],
       "advisories": [
         "kisa-6ba3c58750b2",
-        "kisa-182d6867f146"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-03-ds209277",
@@ -15348,8 +15174,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-018819b6c751",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-06-douzone-209353-28",
@@ -15392,21 +15218,21 @@
         "kisa-78b3e2a2c348"
       ],
       "similar": [
-        "2026-10-30-douzone-209210-6",
         "2026-10-30-douzone-209270-21",
-        "2026-11-03-douzone-209307-23"
+        "2026-10-30-douzone-209210-6",
+        "2026-11-06-douzone-209353-28"
       ],
       "similarMeta": [
-        {
-          "id": "2026-10-30-douzone-209210-6",
-          "why": "같은 공격 유형"
-        },
         {
           "id": "2026-10-30-douzone-209270-21",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-03-douzone-209307-23",
+          "id": "2026-10-30-douzone-209210-6",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-06-douzone-209353-28",
           "why": "같은 분야·공격"
         }
       ],
@@ -15428,8 +15254,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-ad0d96b7ca44"
+        "kisa-018819b6c751",
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-11-06-douzone-209350-26",
@@ -15468,9 +15294,7 @@
         "general-intrusion",
         "sensitive-pii-leak"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-14-onlinepharm",
         "2026-12-09-airpremia-mixpanel",
@@ -15547,8 +15371,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-ad0d96b7ca44"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-11-13-douzone-147248-41",
@@ -15592,18 +15415,18 @@
         "kisa-03f1968fe4be"
       ],
       "similar": [
-        "2026-11-08-sm-ent",
         "2026-03-22-nr-capital",
+        "2026-11-08-sm-ent",
         "2026-03-27-msi-loan"
       ],
       "similarMeta": [
         {
-          "id": "2026-11-08-sm-ent",
-          "why": "같은 공격 유형"
-        },
-        {
           "id": "2026-03-22-nr-capital",
           "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-08-sm-ent",
+          "why": "같은 공격 유형"
         },
         {
           "id": "2026-03-27-msi-loan",
@@ -15671,7 +15494,7 @@
       "similar": [
         "2026-11-01-moin",
         "2026-11-24-ds209765",
-        "2026-12-01-hanwha-life"
+        "2026-12-19-haezum"
       ],
       "similarMeta": [
         {
@@ -15683,8 +15506,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-01-hanwha-life",
-          "why": "같은 분야·공격"
+          "id": "2026-12-19-haezum",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -15703,8 +15526,8 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-2ecdab0ee3bf",
-        "kisa-78b3e2a2c348"
+        "kisa-78b3e2a2c348",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-16-kiee",
@@ -15746,7 +15569,7 @@
       ],
       "advisories": [
         "kisa-7c432c240e04",
-        "kisa-30582b1c5b25"
+        "kisa-6d02f7b63d9e"
       ],
       "similar": [
         "2026-11-06-woosung",
@@ -15783,8 +15606,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-972f1da1123d",
-        "kisa-78b3e2a2c348"
+        "kisa-78b3e2a2c348",
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-10-10-socar-api",
@@ -15864,8 +15687,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-ad0d96b7ca44"
+        "kisa-6ba3c58750b2"
       ],
       "similar": [
         "2026-11-13-douzone-147248-42",
@@ -16027,8 +15849,7 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-25-ds209732",
@@ -16070,9 +15891,7 @@
         "sensitive-pii-leak",
         "finance-gov-strict"
       ],
-      "advisories": [
-        "kisa-90165b8bb5f3"
-      ],
+      "advisories": [],
       "similar": [
         "2026-03-27-msi-loan",
         "2026-11-13-douzone-147248-44",
@@ -16110,7 +15929,7 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c"
+        "kisa-6ba3c58750b2"
       ],
       "similar": [
         "2026-12-09-seoul-health",
@@ -16150,8 +15969,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-03f1968fe4be"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-04-douzone-147019-38",
@@ -16191,8 +16009,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-78b3e2a2c348"
+        "kisa-03f1968fe4be"
       ],
       "similar": [
         "2026-11-05-douzone-147019-35",
@@ -16237,7 +16054,7 @@
       "similar": [
         "2026-10-23-asiana-amadeus",
         "2026-10-23-korean-air-pnr",
-        "2026-12-20-shinhwa"
+        "2026-10-28-ds209150"
       ],
       "similarMeta": [
         {
@@ -16249,7 +16066,7 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-12-20-shinhwa",
+          "id": "2026-10-28-ds209150",
           "why": "같은 분야·공격"
         }
       ],
@@ -16272,8 +16089,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-ce6e3f2836c1"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-12-22-inix",
@@ -16310,7 +16126,6 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-ce6e3f2836c1",
         "kisa-12372ce7ba0c"
       ],
       "similar": [
@@ -16352,8 +16167,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-90165b8bb5f3"
+        "kisa-018819b6c751",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-27-douzone-209797-32",
@@ -16475,8 +16290,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-03f1968fe4be"
+        "kisa-3904075d8711",
+        "kisa-6ba3c58750b2"
       ],
       "similar": [
         "2026-10-26-prabank",
@@ -16558,8 +16373,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-e893241f819d",
-        "kisa-78b3e2a2c348"
+        "kisa-018819b6c751",
+        "kisa-e893241f819d"
       ],
       "similar": [
         "2026-11-02-douzone-209240-18",
@@ -16641,8 +16456,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-e893241f819d",
-        "kisa-0879b8f2909b"
+        "kisa-018819b6c751",
+        "kisa-e893241f819d"
       ],
       "similar": [
         "2026-11-02-douzone-209235-13",
@@ -16683,8 +16498,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-31-douzone-209224-12",
@@ -16764,9 +16578,7 @@
         "sensitive-pii-leak",
         "supply-chain-vendor"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-06-ds209388",
         "2026-11-08-dream-maker",
@@ -16801,9 +16613,7 @@
         "general-intrusion",
         "cloud-db-misconfig"
       ],
-      "advisories": [
-        "kisa-90165b8bb5f3"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-24-twc",
         "2026-11-14-dooray",
@@ -16842,9 +16652,7 @@
         "sensitive-pii-leak",
         "finance-gov-strict"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-01-26-moa-savings-bank",
         "2025-04-23-ks-job",
@@ -16887,22 +16695,22 @@
         "kisa-90165b8bb5f3"
       ],
       "similar": [
-        "2026-10-31-douzone-209212-8",
-        "2026-12-22-ardian",
-        "2026-12-24-cloocus"
+        "2026-12-14-nowsnet",
+        "2026-12-14-shinbo",
+        "2026-12-22-ardian"
       ],
       "similarMeta": [
         {
-          "id": "2026-10-31-douzone-209212-8",
+          "id": "2026-12-14-nowsnet",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-14-shinbo",
           "why": "같은 분야·공격"
         },
         {
           "id": "2026-12-22-ardian",
           "why": "같은 공격 유형"
-        },
-        {
-          "id": "2026-12-24-cloocus",
-          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -16923,13 +16731,12 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-352484df5f95"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-10-30-donghaeng-media",
-        "2025-11-20-coupang",
-        "2026-12-21-hankyung"
+        "2026-12-27-zikida",
+        "2025-11-20-coupang"
       ],
       "similarMeta": [
         {
@@ -16937,12 +16744,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2025-11-20-coupang",
-          "why": "같은 공격 유형"
+          "id": "2026-12-27-zikida",
+          "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-21-hankyung",
-          "why": "같은 분야·공격"
+          "id": "2025-11-20-coupang",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -16965,7 +16772,7 @@
       ],
       "advisories": [
         "kisa-03f1968fe4be",
-        "kisa-e893241f819d"
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-10-30-douzone-209238-16",
@@ -17006,8 +16813,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-e893241f819d",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-31-douzone-209224-12",
@@ -17048,8 +16855,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-11-02-douzone-209267-19",
@@ -17089,9 +16895,7 @@
         "supply-chain-vendor",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-02-douzone-209240-18",
         "2026-11-02-douzone-209235-13",
@@ -17171,8 +16975,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-30-douzone-209198-2",
@@ -17295,8 +17098,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-e893241f819d",
-        "kisa-78b3e2a2c348"
+        "kisa-018819b6c751",
+        "kisa-e893241f819d"
       ],
       "similar": [
         "2026-10-30-douzone-209209-5",
@@ -17335,8 +17138,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-30-douzone-209207-4",
@@ -17374,9 +17176,7 @@
         "supply-chain-vendor",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-10-31-douzone-209213-9",
         "2026-10-30-douzone-209207-4",
@@ -17416,8 +17216,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-e893241f819d",
-        "kisa-0879b8f2909b"
+        "kisa-018819b6c751",
+        "kisa-e893241f819d"
       ],
       "similar": [
         "2026-11-02-douzone-209235-13",
@@ -17458,8 +17258,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-e893241f819d",
-        "kisa-0879b8f2909b"
+        "kisa-018819b6c751",
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-11-02-douzone-209240-18",
@@ -17498,8 +17298,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-018819b6c751",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-06-douzone-209353-28",
@@ -17538,8 +17338,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-e893241f819d",
-        "kisa-0879b8f2909b"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-30-douzone-209207-4",
@@ -17578,8 +17377,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-e893241f819d",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-48af1e162579"
       ],
       "similar": [
         "2026-10-31-douzone-209212-8",
@@ -17621,7 +17420,7 @@
       ],
       "advisories": [
         "kisa-e893241f819d",
-        "kisa-0879b8f2909b"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-02-douzone-209240-18",
@@ -17662,8 +17461,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-018819b6c751",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-06-douzone-209352-27",
@@ -17704,8 +17503,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-018819b6c751",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-30-douzone-209206-3",
@@ -17821,9 +17620,7 @@
         "sensitive-pii-leak",
         "ransomware-extortion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-08-dream-maker",
         "2026-12-11-globalga",
@@ -17858,9 +17655,7 @@
         "web-sqli-webshell",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2025-09-27-bizplay",
         "2026-12-04-moneybox",
@@ -18015,12 +17810,11 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
         "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-09-23-gabia",
-        "2026-11-14-dooray",
+        "2026-12-27-zikida",
         "2026-10-10-socar-api"
       ],
       "similarMeta": [
@@ -18029,7 +17823,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-14-dooray",
+          "id": "2026-12-27-zikida",
           "why": "같은 분야·공격"
         },
         {
@@ -18056,8 +17850,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-03f1968fe4be"
+        "kisa-03f1968fe4be",
+        "kisa-6ba3c58750b2"
       ],
       "similar": [
         "2026-10-22-yonsei",
@@ -18097,8 +17891,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-25-giftiel",
@@ -18176,8 +17969,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-d8398868b630"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-11-21-samsung-sec",
@@ -18217,8 +18009,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-13-myrealtrip",
@@ -18299,7 +18090,7 @@
       "similar": [
         "2026-12-10-samsung-vdi",
         "2026-03-27-msi-loan",
-        "2026-09-23-febc"
+        "2026-12-17-topcommerce"
       ],
       "similarMeta": [
         {
@@ -18311,7 +18102,7 @@
           "why": "같은 분야"
         },
         {
-          "id": "2026-09-23-febc",
+          "id": "2026-12-17-topcommerce",
           "why": "같은 공격 유형"
         }
       ],
@@ -18331,7 +18122,8 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-28-hotelstory",
@@ -18410,26 +18202,23 @@
         "general-intrusion",
         "sensitive-pii-leak"
       ],
-      "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-03f1968fe4be"
-      ],
+      "advisories": [],
       "similar": [
+        "2026-12-21-hm-korea",
         "2026-12-01-publog",
-        "2026-12-21-tourvis",
-        "2026-07-15-nike-korea"
+        "2026-12-21-tourvis"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-21-hm-korea",
+          "why": "같은 분야·공격"
+        },
         {
           "id": "2026-12-01-publog",
           "why": "같은 분야·공격"
         },
         {
           "id": "2026-12-21-tourvis",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-07-15-nike-korea",
           "why": "같은 분야·공격"
         }
       ],
@@ -18450,10 +18239,7 @@
         "general-intrusion",
         "web-sqli-webshell"
       ],
-      "advisories": [
-        "kisa-d8398868b630",
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2025-03-06-kakao-enterprise",
         "2026-09-23-seolhaeone",
@@ -18571,8 +18357,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-48af1e162579",
-        "kisa-78b3e2a2c348"
+        "kisa-48af1e162579"
       ],
       "similar": [
         "2026-11-03-zoomfund",
@@ -18651,8 +18436,7 @@
         "crypto-theft"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-15-poom",
@@ -18732,9 +18516,7 @@
         "sensitive-pii-leak",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-10-29-sk-planet",
         "2026-11-13-kb-capital",
@@ -18770,8 +18552,7 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-78b3e2a2c348"
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2025-12-24-asiana",
@@ -18809,9 +18590,7 @@
         "supply-chain-vendor",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-10-30-douzone-209207-4",
         "2026-11-25-hanwha-connect",
@@ -18848,9 +18627,7 @@
         "supply-chain-vendor",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2025-12-29-korean-air-staff",
         "2026-10-23-asiana-amadeus",
@@ -18886,8 +18663,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-78b3e2a2c348"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-09-16-busan-mall-sms",
@@ -19248,8 +19024,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-48af1e162579",
-        "kisa-78b3e2a2c348"
+        "kisa-48af1e162579"
       ],
       "similar": [
         "2026-10-15-ok-savings",
@@ -19289,10 +19064,7 @@
         "supply-chain-vendor",
         "finance-gov-strict"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-24-kfb",
         "2026-11-30-kofia",
@@ -19367,9 +19139,7 @@
         "sensitive-pii-leak",
         "credential-stuffing"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-06-kdha",
         "2026-12-19-archaeology",
@@ -19450,7 +19220,7 @@
       ],
       "advisories": [
         "kisa-90165b8bb5f3",
-        "kisa-972f1da1123d"
+        "kisa-3904075d8711"
       ],
       "similar": [
         "2026-12-20-hrdk",
@@ -19489,9 +19259,7 @@
         "sensitive-pii-leak",
         "finance-gov-strict"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-10-03-hyundai-capital",
         "2026-11-13-kb-capital",
@@ -19611,8 +19379,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-03f1968fe4be"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-11-25-ds209732",
@@ -19657,7 +19424,7 @@
       "similar": [
         "2026-11-07-case-209379-4",
         "2026-12-14-cgn",
-        "2026-02-25-sungwoo"
+        "2026-11-22-ds209659"
       ],
       "similarMeta": [
         {
@@ -19669,7 +19436,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-02-25-sungwoo",
+          "id": "2026-11-22-ds209659",
           "why": "같은 분야·공격"
         }
       ],
@@ -19735,8 +19502,7 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-48af1e162579"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-02-letterb",
@@ -19777,8 +19543,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-d8398868b630"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-01-vxmall",
@@ -20109,8 +19874,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-3904075d8711",
-        "kisa-ce6e3f2836c1"
+        "kisa-3904075d8711"
       ],
       "similar": [
         "2026-12-11-kia-shop",
@@ -20150,8 +19914,7 @@
         "ransomware-outage"
       ],
       "advisories": [
-        "kisa-3904075d8711",
-        "kisa-12372ce7ba0c"
+        "kisa-3904075d8711"
       ],
       "similar": [
         "2026-10-07-yoido",
@@ -20271,10 +20034,7 @@
         "general-intrusion",
         "ransomware-extortion"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-0879b8f2909b"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-16-mois-mail",
         "2026-09-29-shinyoung",
@@ -20312,8 +20072,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-22-kepco",
@@ -20351,7 +20110,7 @@
       ],
       "advisories": [
         "kisa-03f1968fe4be",
-        "kisa-fd3a47d657d9"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-09-23-seolhaeone",
@@ -20390,14 +20149,11 @@
         "finance-gov-strict",
         "web-sqli-webshell"
       ],
-      "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-03f1968fe4be"
-      ],
+      "advisories": [],
       "similar": [
         "2026-10-17-db-savings-bank",
         "2026-12-18-fsb",
-        "2026-10-03-yegaram"
+        "2026-11-30-kofia"
       ],
       "similarMeta": [
         {
@@ -20409,7 +20165,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-10-03-yegaram",
+          "id": "2026-11-30-kofia",
           "why": "같은 분야·공격"
         }
       ],
@@ -20432,8 +20188,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-972f1da1123d",
-        "kisa-78b3e2a2c348"
+        "kisa-78b3e2a2c348",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-14-kdb-capital",
@@ -20513,7 +20269,7 @@
       ],
       "advisories": [
         "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-018819b6c751"
       ],
       "similar": [
         "2026-09-28-bok",
@@ -20553,8 +20309,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-78b3e2a2c348"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-10-02-kb-kookmin",
@@ -20592,7 +20347,7 @@
       ],
       "advisories": [
         "kisa-7c432c240e04",
-        "kisa-6d02f7b63d9e"
+        "kisa-30582b1c5b25"
       ],
       "similar": [
         "2026-02-25-sungwoo",
@@ -20633,8 +20388,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-03f1968fe4be"
+        "kisa-ad0d96b7ca44",
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-02-hana-bank",
@@ -20677,7 +20432,7 @@
       ],
       "advisories": [
         "kisa-182d6867f146",
-        "kisa-6ba3c58750b2"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-15-ok-savings",
@@ -20717,8 +20472,8 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-90165b8bb5f3"
+        "kisa-ad0d96b7ca44",
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-08-26-mecross",
@@ -20798,8 +20553,8 @@
         "ransomware-outage"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-30582b1c5b25"
+        "kisa-30582b1c5b25",
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2026-08-04-worldtube-gunra",
@@ -20840,7 +20595,7 @@
       ],
       "advisories": [
         "kisa-6ba3c58750b2",
-        "kisa-3904075d8711"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-10-07-kia-union",
@@ -20880,13 +20635,12 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-03f1968fe4be"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-19-douzone-147382-52",
         "2026-11-03-douzone-209307-23",
-        "2026-10-30-douzone-209308-24"
+        "2026-11-13-douzone-147248-46"
       ],
       "similarMeta": [
         {
@@ -20898,7 +20652,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-10-30-douzone-209308-24",
+          "id": "2026-11-13-douzone-147248-46",
           "why": "같은 분야·공격"
         }
       ],
@@ -20921,8 +20675,8 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-78b3e2a2c348"
+        "kisa-78b3e2a2c348",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-09-29-pfct",
@@ -20963,7 +20717,7 @@
       ],
       "advisories": [
         "kisa-90165b8bb5f3",
-        "kisa-6ba3c58750b2"
+        "kisa-f702d73151d0"
       ],
       "similar": [
         "2026-09-29-mouda",
@@ -21040,8 +20794,8 @@
         "ransomware-outage"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-6d02f7b63d9e"
+        "kisa-6d02f7b63d9e",
+        "kisa-01f20aee3495"
       ],
       "similar": [
         "2026-08-04-worldtube-gunra",
@@ -21168,8 +20922,8 @@
       ],
       "similar": [
         "2026-12-04-hwasun",
-        "2025-01-06-hitejinro",
-        "2026-12-18-dongsung-pharm"
+        "2026-12-25-sorisaem",
+        "2025-01-06-hitejinro"
       ],
       "similarMeta": [
         {
@@ -21177,12 +20931,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2025-01-06-hitejinro",
+          "id": "2026-12-25-sorisaem",
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-12-18-dongsung-pharm",
-          "why": "같은 분야·공격"
+          "id": "2025-01-06-hitejinro",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -21203,7 +20957,6 @@
         "ransomware-outage"
       ],
       "advisories": [
-        "kisa-3904075d8711",
         "kisa-fd3a47d657d9"
       ],
       "similar": [
@@ -21284,7 +21037,6 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
         "kisa-12372ce7ba0c"
       ],
       "similar": [
@@ -21326,7 +21078,6 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-352484df5f95",
         "kisa-12372ce7ba0c"
       ],
       "similar": [
@@ -21367,7 +21118,7 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-352484df5f95",
+        "kisa-78b3e2a2c348",
         "kisa-fd3a47d657d9"
       ],
       "similar": [
@@ -21408,6 +21159,7 @@
         "general-intrusion"
       ],
       "advisories": [
+        "kisa-018819b6c751",
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
@@ -21448,8 +21200,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-30582b1c5b25"
+        "kev-cve-2026-142748"
       ],
       "similar": [
         "2026-09-23-hyvision-system",
@@ -21493,7 +21244,7 @@
       "similar": [
         "2026-11-25-ds209732",
         "2026-09-18-think-hwangso",
-        "2026-12-09-ksa-school"
+        "2026-08-26-calt"
       ],
       "similarMeta": [
         {
@@ -21505,8 +21256,8 @@
           "why": "같은 분야"
         },
         {
-          "id": "2026-12-09-ksa-school",
-          "why": "같은 분야·공격"
+          "id": "2026-08-26-calt",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -21527,8 +21278,7 @@
         "ransomware-outage"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-90165b8bb5f3"
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-12-18-yeji",
@@ -21571,15 +21321,11 @@
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
-        "2026-12-25-naver-cloud",
         "2026-09-12-hyundai-supplier",
-        "2025-10-23-lguplus"
+        "2025-10-23-lguplus",
+        "2026-12-09-preed"
       ],
       "similarMeta": [
-        {
-          "id": "2026-12-25-naver-cloud",
-          "why": "같은 분야·공격"
-        },
         {
           "id": "2026-09-12-hyundai-supplier",
           "why": "같은 분야·공격"
@@ -21587,6 +21333,10 @@
         {
           "id": "2025-10-23-lguplus",
           "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-09-preed",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -21650,12 +21400,12 @@
       ],
       "advisories": [
         "kisa-90165b8bb5f3",
-        "kisa-ad0d96b7ca44"
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-12-04-greatbooks",
-        "2026-06-08-st-unitas",
-        "2026-12-22-najuda"
+        "2026-12-22-najuda",
+        "2026-06-08-st-unitas"
       ],
       "similarMeta": [
         {
@@ -21663,11 +21413,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-06-08-st-unitas",
+          "id": "2026-12-22-najuda",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-22-najuda",
+          "id": "2026-06-08-st-unitas",
           "why": "같은 분야·공격"
         }
       ],
@@ -21696,8 +21446,8 @@
       ],
       "similar": [
         "2026-12-22-matong",
-        "2025-12-15-playticket",
-        "2026-04-06-changeok-tteok"
+        "2026-04-06-changeok-tteok",
+        "2026-08-26-mecross"
       ],
       "similarMeta": [
         {
@@ -21705,12 +21455,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2025-12-15-playticket",
-          "why": "같은 분야·공격"
-        },
-        {
           "id": "2026-04-06-changeok-tteok",
           "why": "같은 분야"
+        },
+        {
+          "id": "2026-08-26-mecross",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -21732,8 +21482,7 @@
         "supply-chain-vendor"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-78b3e2a2c348"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-09-14-resume9",
@@ -21811,7 +21560,9 @@
         "general-intrusion",
         "sensitive-pii-leak"
       ],
-      "advisories": [],
+      "advisories": [
+        "kisa-ad0d96b7ca44"
+      ],
       "similar": [
         "2026-12-25-liveklass",
         "2026-11-30-uphone",
@@ -21888,10 +21639,7 @@
         "general-intrusion",
         "ransomware-outage"
       ],
-      "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-6ba3c58750b2"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-06-ds209348",
         "2026-09-23-seolhaeone",
@@ -21968,8 +21716,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-90165b8bb5f3"
+        "kisa-90165b8bb5f3",
+        "kisa-03f1968fe4be"
       ],
       "similar": [
         "2026-02-27-nts",
@@ -22051,8 +21799,7 @@
         "crypto-theft"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-182d6867f146"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-10-23-simpol",
@@ -22092,8 +21839,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-09-18-ninehire",
@@ -22130,8 +21876,7 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-fd3a47d657d9"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-07-09-kakaostyle",
@@ -22171,8 +21916,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2025-04-28-rda",
@@ -22215,18 +21960,18 @@
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
-        "2025-06-25-mustit",
         "2025-01-06-hitejinro",
+        "2025-06-25-mustit",
         "2026-09-23-boryung-cordblood"
       ],
       "similarMeta": [
         {
-          "id": "2025-06-25-mustit",
-          "why": "같은 분야"
-        },
-        {
           "id": "2025-01-06-hitejinro",
           "why": "같은 공격 유형"
+        },
+        {
+          "id": "2025-06-25-mustit",
+          "why": "같은 분야"
         },
         {
           "id": "2026-09-23-boryung-cordblood",
@@ -22249,13 +21994,12 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
         "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-09-23-seolhaeone",
-        "2026-12-04-greatbooks",
-        "2026-12-21-hankyung"
+        "2026-12-27-zikida",
+        "2026-12-04-greatbooks"
       ],
       "similarMeta": [
         {
@@ -22263,12 +22007,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-04-greatbooks",
-          "why": "같은 공격 유형"
+          "id": "2026-12-27-zikida",
+          "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-21-hankyung",
-          "why": "같은 분야·공격"
+          "id": "2026-12-04-greatbooks",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -22371,8 +22115,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-d8398868b630",
-        "kisa-2702154cdc63"
+        "kisa-d8398868b630"
       ],
       "similar": [
         "2026-12-09-lucinova",
@@ -22409,8 +22152,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-182d6867f146",
-        "kisa-78b3e2a2c348"
+        "kisa-182d6867f146"
       ],
       "similar": [
         "2026-03-30-businesspeople",
@@ -22451,7 +22193,6 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
@@ -22490,9 +22231,7 @@
         "general-intrusion",
         "web-sqli-webshell"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-15-bn147272",
         "2026-11-09-travolution",
@@ -22572,7 +22311,6 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
         "kisa-78b3e2a2c348"
       ],
       "similar": [
@@ -22613,8 +22351,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-90165b8bb5f3"
+        "kisa-90165b8bb5f3",
+        "kisa-6ba3c58750b2"
       ],
       "similar": [
         "2026-09-01-lotte-chemical",
@@ -22653,8 +22391,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-07-09-locknlock",
@@ -22692,9 +22429,7 @@
         "general-intrusion",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-18-sabangnet",
         "2026-09-07-hwahae",
@@ -22734,7 +22469,7 @@
       ],
       "advisories": [
         "kisa-30582b1c5b25",
-        "kisa-01f20aee3495"
+        "kisa-2702154cdc63"
       ],
       "similar": [
         "2026-08-04-worldtube-gunra",
@@ -22771,8 +22506,8 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-7c432c240e04",
-        "kisa-6d02f7b63d9e"
+        "kisa-6d02f7b63d9e",
+        "kisa-01f20aee3495"
       ],
       "similar": [
         "2026-11-07-case-209379-1",
@@ -22811,8 +22546,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-03f1968fe4be"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-04-23-geumneung-memorial-park",
@@ -22891,8 +22625,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-07-08-sejong-hospital",
@@ -22970,20 +22703,13 @@
         "sensitive-pii-leak",
         "finance-gov-strict"
       ],
-      "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
-        "2026-11-05-ds209356",
         "2026-09-18-ninehire",
-        "2026-12-09-lynk"
+        "2026-12-09-lynk",
+        "2026-11-30-fnguide"
       ],
       "similarMeta": [
-        {
-          "id": "2026-11-05-ds209356",
-          "why": "같은 분야·공격"
-        },
         {
           "id": "2026-09-18-ninehire",
           "why": "같은 공격 유형"
@@ -22991,6 +22717,10 @@
         {
           "id": "2026-12-09-lynk",
           "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-30-fnguide",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -23009,13 +22739,12 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-972f1da1123d",
-        "kisa-ad0d96b7ca44"
+        "kisa-018819b6c751"
       ],
       "similar": [
         "2026-07-07-sconn",
-        "2026-09-23-seolhaeone",
-        "2026-01-14-safety-people"
+        "2026-01-14-safety-people",
+        "2026-11-24-ds209706"
       ],
       "similarMeta": [
         {
@@ -23023,11 +22752,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-09-23-seolhaeone",
-          "why": "같은 공격 유형"
+          "id": "2026-01-14-safety-people",
+          "why": "같은 분야·공격"
         },
         {
-          "id": "2026-01-14-safety-people",
+          "id": "2026-11-24-ds209706",
           "why": "같은 분야·공격"
         }
       ],
@@ -23050,7 +22779,8 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c"
+        "kisa-12372ce7ba0c",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-18-ds209626",
@@ -23089,13 +22819,12 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
         "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-04-17-mofa",
         "2026-02-13-shinhan-bank",
-        "2026-02-13-dasan"
+        "2026-02-07-dapa"
       ],
       "similarMeta": [
         {
@@ -23107,8 +22836,8 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-02-13-dasan",
-          "why": "같은 분야·공격"
+          "id": "2026-02-07-dapa",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -23134,8 +22863,8 @@
       ],
       "similar": [
         "2026-09-23-seolhaeone",
-        "2025-10-23-lguplus",
-        "2026-11-16-mois-mail"
+        "2026-12-24-channelj",
+        "2025-10-23-lguplus"
       ],
       "similarMeta": [
         {
@@ -23143,12 +22872,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2025-10-23-lguplus",
-          "why": "유사 침해 패턴"
+          "id": "2026-12-24-channelj",
+          "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-16-mois-mail",
-          "why": "같은 공격 유형"
+          "id": "2025-10-23-lguplus",
+          "why": "유사 침해 패턴"
         }
       ],
       "by": "gemini-decision-2"
@@ -23169,13 +22898,12 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2025-11-20-coupang",
         "2026-03-30-baemin",
-        "2026-09-07-hwahae"
+        "2026-12-03-lezhin"
       ],
       "similarMeta": [
         {
@@ -23187,7 +22915,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-09-07-hwahae",
+          "id": "2026-12-03-lezhin",
           "why": "같은 분야·공격"
         }
       ],
@@ -23333,8 +23061,7 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-78b3e2a2c348"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-08-18-cheongdam-u",
@@ -23414,8 +23141,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-3904075d8711",
-        "kisa-ad0d96b7ca44"
+        "kisa-3904075d8711"
       ],
       "similar": [
         "2026-11-30-keimyung",
@@ -23452,8 +23178,7 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-03f1968fe4be"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-24-bn147529",
@@ -23493,8 +23218,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-11-27-ds209826",
@@ -23579,7 +23303,7 @@
       "similar": [
         "2026-06-06-cu-post",
         "2026-09-23-seolhaeone",
-        "2026-12-25-naver-cloud"
+        "2026-05-14-boram-group"
       ],
       "similarMeta": [
         {
@@ -23591,8 +23315,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-25-naver-cloud",
-          "why": "같은 분야"
+          "id": "2026-05-14-boram-group",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -23661,7 +23385,7 @@
       "similar": [
         "2026-09-01-sk-innovation",
         "2026-10-26-enterin",
-        "2026-01-29-nhn-commerce"
+        "2026-11-18-ds209788"
       ],
       "similarMeta": [
         {
@@ -23673,7 +23397,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-01-29-nhn-commerce",
+          "id": "2026-11-18-ds209788",
           "why": "같은 공격 유형"
         }
       ],
@@ -23695,7 +23419,6 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
         "kisa-78b3e2a2c348"
       ],
       "similar": [
@@ -23736,8 +23459,8 @@
         "ransomware-outage"
       ],
       "advisories": [
-        "kisa-30582b1c5b25",
-        "kisa-7c432c240e04"
+        "kev-cve-2026-142748",
+        "kisa-30582b1c5b25"
       ],
       "similar": [
         "2026-09-30-wooshin-systems-gentlemen",
@@ -23778,7 +23501,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
+        "kisa-ad0d96b7ca44",
         "kisa-972f1da1123d"
       ],
       "similar": [
@@ -23857,7 +23580,7 @@
       ],
       "similar": [
         "2026-12-24-cloocus",
-        "2026-11-01-ds209217",
+        "2026-04-29-afc",
         "2026-11-23-douzone-147443-53"
       ],
       "similarMeta": [
@@ -23866,7 +23589,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-01-ds209217",
+          "id": "2026-04-29-afc",
           "why": "같은 분야·공격"
         },
         {
@@ -23978,7 +23701,7 @@
       "similar": [
         "2026-09-23-febc",
         "2026-09-30-small-hospitals-ransomware",
-        "2026-07-08-sejong-hospital"
+        "2026-05-21-wonjin-plastic"
       ],
       "similarMeta": [
         {
@@ -23990,8 +23713,8 @@
           "why": "유사 침해 패턴"
         },
         {
-          "id": "2026-07-08-sejong-hospital",
-          "why": "같은 공격 유형"
+          "id": "2026-05-21-wonjin-plastic",
+          "why": "유사 침해 패턴"
         }
       ],
       "by": "gemini-decision-2"
@@ -24013,8 +23736,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-fd3a47d657d9"
+        "kisa-fd3a47d657d9",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-03-12-samsung-cnt-ssf-shop",
@@ -24054,8 +23777,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-04-greatbooks",
@@ -24138,7 +23860,6 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
@@ -24298,9 +24019,7 @@
         "sensitive-pii-leak",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-fd3a47d657d9"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-14-onlinepharm",
         "2026-12-23-seoulpaik",
@@ -24377,8 +24096,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-ad0d96b7ca44"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-12-15-poom",
@@ -24416,9 +24134,7 @@
         "general-intrusion",
         "web-sqli-webshell"
       ],
-      "advisories": [
-        "kisa-3904075d8711"
-      ],
+      "advisories": [],
       "similar": [
         "2026-05-14-boram-group",
         "2026-10-31-bn146908",
@@ -24457,7 +24173,6 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
         "kisa-90165b8bb5f3"
       ],
       "similar": [
@@ -24497,8 +24212,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-ce6e3f2836c1"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-11-28-ds209798",
@@ -24537,8 +24251,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-fd3a47d657d9"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-28-ds209823",
@@ -24661,9 +24374,7 @@
         "sensitive-pii-leak",
         "crypto-theft"
       ],
-      "advisories": [
-        "kisa-afb31bb9bfa9"
-      ],
+      "advisories": [],
       "similar": [
         "2026-03-30-baemin",
         "2026-12-09-lynk",
@@ -24701,8 +24412,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-352484df5f95",
-        "kisa-78b3e2a2c348"
+        "kisa-352484df5f95"
       ],
       "similar": [
         "2026-07-24-speak",
@@ -24743,8 +24453,8 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-30582b1c5b25",
-        "kisa-01f20aee3495"
+        "kisa-01f20aee3495",
+        "kisa-30582b1c5b25"
       ],
       "similar": [
         "2025-11-18-lges",
@@ -24945,8 +24655,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-12372ce7ba0c"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-04-06-changeok-tteok",
@@ -24985,21 +24694,19 @@
         "general-intrusion",
         "credential-stuffing"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
-        "2026-12-03-avalon",
         "2026-12-04-greatbooks",
+        "2026-12-03-avalon",
         "2026-12-10-taling"
       ],
       "similarMeta": [
         {
-          "id": "2026-12-03-avalon",
+          "id": "2026-12-04-greatbooks",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-04-greatbooks",
+          "id": "2026-12-03-avalon",
           "why": "같은 분야·공격"
         },
         {
@@ -25027,7 +24734,7 @@
       ],
       "advisories": [
         "kisa-30582b1c5b25",
-        "kisa-7c432c240e04"
+        "kisa-6d02f7b63d9e"
       ],
       "similar": [
         "2026-12-15-psk",
@@ -25108,7 +24815,6 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
         "kisa-fd3a47d657d9"
       ],
       "similar": [
@@ -25190,8 +24896,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-11-05-seoul-volunteer",
@@ -25232,13 +24937,12 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-ad0d96b7ca44"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2026-12-12-goodoc-dump",
-        "2026-07-08-sejong-hospital",
-        "2026-12-14-onlinepharm"
+        "2026-12-14-onlinepharm",
+        "2026-07-08-sejong-hospital"
       ],
       "similarMeta": [
         {
@@ -25246,12 +24950,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-07-08-sejong-hospital",
-          "why": "같은 분야"
-        },
-        {
           "id": "2026-12-14-onlinepharm",
           "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-07-08-sejong-hospital",
+          "why": "같은 분야"
         }
       ],
       "by": "gemini-decision-2"
@@ -25278,7 +24982,7 @@
       "similar": [
         "2026-02-13-poongsan",
         "2026-08-26-calt",
-        "2026-04-17-mofa"
+        "2026-02-13-dasan"
       ],
       "similarMeta": [
         {
@@ -25290,8 +24994,8 @@
           "why": "같은 분야"
         },
         {
-          "id": "2026-04-17-mofa",
-          "why": "같은 공격 유형"
+          "id": "2026-02-13-dasan",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -25312,8 +25016,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-f702d73151d0",
-        "kisa-3904075d8711"
+        "kisa-3904075d8711",
+        "kisa-f702d73151d0"
       ],
       "similar": [
         "2026-07-09-locknlock",
@@ -25349,10 +25053,7 @@
         "supply-chain-vendor",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-09-12-hyundai-supplier",
         "2026-12-18-rolex",
@@ -25390,9 +25091,7 @@
         "sensitive-pii-leak",
         "ransomware-extortion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-04-06-changeok-tteok",
         "2026-12-09-lynk",
@@ -25431,8 +25130,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-ad0d96b7ca44"
+        "kisa-018819b6c751",
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2025-01-02-minenv-source",
@@ -25474,8 +25173,7 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-48af1e162579"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-06-11-vitech-system",
@@ -25512,8 +25210,7 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-ad0d96b7ca44"
+        "kisa-03f1968fe4be"
       ],
       "similar": [
         "2026-11-10-bn147150",
@@ -25635,6 +25332,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
+        "kev-cve-2026-142748",
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
@@ -25674,8 +25372,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2025-06-25-mustit",
@@ -25795,8 +25492,8 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-6d02f7b63d9e"
+        "kisa-6d02f7b63d9e",
+        "kisa-01f20aee3495"
       ],
       "similar": [
         "2026-02-25-aju-pharm",
@@ -25836,7 +25533,7 @@
       ],
       "advisories": [
         "kisa-30582b1c5b25",
-        "kisa-01f20aee3495"
+        "kisa-6d02f7b63d9e"
       ],
       "similar": [
         "2026-04-09-kukje-pharm",
@@ -25876,8 +25573,7 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-7c432c240e04",
-        "kisa-6d02f7b63d9e"
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2026-09-23-sfa-engineering",
@@ -25958,8 +25654,8 @@
       ],
       "similar": [
         "2026-03-12-samsung-cnt-ssf-shop",
-        "2026-09-23-febc",
-        "2026-07-09-kakaostyle"
+        "2026-07-09-kakaostyle",
+        "2026-09-23-febc"
       ],
       "similarMeta": [
         {
@@ -25967,12 +25663,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-09-23-febc",
-          "why": "같은 공격 유형"
-        },
-        {
           "id": "2026-07-09-kakaostyle",
           "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-09-23-febc",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -26074,12 +25770,12 @@
       ],
       "advisories": [
         "kisa-03f1968fe4be",
-        "kisa-972f1da1123d"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-03-22-nr-capital",
-        "2026-12-11-globalga",
-        "2026-11-05-ds209356"
+        "2026-12-14-nowsnet",
+        "2026-12-11-globalga"
       ],
       "similarMeta": [
         {
@@ -26087,11 +25783,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-11-globalga",
-          "why": "같은 분야·공격"
+          "id": "2026-12-14-nowsnet",
+          "why": "같은 공격 유형"
         },
         {
-          "id": "2026-11-05-ds209356",
+          "id": "2026-12-11-globalga",
           "why": "같은 분야·공격"
         }
       ],
@@ -26151,22 +25847,21 @@
         "supply-chain-vendor"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
-        "2026-09-14-resume9",
         "2026-03-30-businesspeople",
+        "2026-09-14-resume9",
         "2026-10-08-case-146295-5"
       ],
       "similarMeta": [
         {
-          "id": "2026-09-14-resume9",
-          "why": "같은 분야·공격"
-        },
-        {
           "id": "2026-03-30-businesspeople",
           "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-09-14-resume9",
+          "why": "같은 분야·공격"
         },
         {
           "id": "2026-10-08-case-146295-5",
@@ -26192,9 +25887,7 @@
         "sensitive-pii-leak",
         "cloud-db-misconfig"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-11-935mall",
         "2026-05-11-soomgo",
@@ -26233,7 +25926,7 @@
       ],
       "advisories": [
         "kisa-2702154cdc63",
-        "kisa-6d02f7b63d9e"
+        "kisa-01f20aee3495"
       ],
       "similar": [
         "2026-11-06-woosung",
@@ -26315,7 +26008,7 @@
       ],
       "similar": [
         "2026-11-28-ds209823",
-        "2026-08-26-daehang-hospital",
+        "2026-12-18-straumann-korea",
         "2026-05-21-wonjin-plastic"
       ],
       "similarMeta": [
@@ -26324,7 +26017,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-08-26-daehang-hospital",
+          "id": "2026-12-18-straumann-korea",
           "why": "같은 분야·공격"
         },
         {
@@ -26390,8 +26083,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-22-najuda",
@@ -26468,8 +26160,8 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-6d02f7b63d9e",
-        "kisa-7c432c240e04"
+        "kisa-30582b1c5b25",
+        "kisa-d8398868b630"
       ],
       "similar": [
         "2026-11-26-ds209763",
@@ -26505,9 +26197,7 @@
         "general-intrusion",
         "cloud-db-misconfig"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2026-10-23-simpol",
         "2026-11-15-ds209523",
@@ -26550,7 +26240,7 @@
       "similar": [
         "2026-11-14-ds209540",
         "2025-10-17-onnara",
-        "2026-12-19-airportfm"
+        "2026-12-25-sorisaem"
       ],
       "similarMeta": [
         {
@@ -26562,8 +26252,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-19-airportfm",
-          "why": "같은 분야"
+          "id": "2026-12-25-sorisaem",
+          "why": "유사 침해 패턴"
         }
       ],
       "by": "gemini-decision-2"
@@ -26708,8 +26398,7 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-afb31bb9bfa9",
-        "kisa-ad0d96b7ca44"
+        "kisa-afb31bb9bfa9"
       ],
       "similar": [
         "2026-03-02-nts-second-theft",
@@ -26790,7 +26479,7 @@
       ],
       "advisories": [
         "kisa-30582b1c5b25",
-        "kisa-6d02f7b63d9e"
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2026-02-06-yulgok",
@@ -26906,8 +26595,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-48af1e162579"
+        "kisa-48af1e162579",
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-02-13-shinhan-bank",
@@ -27024,8 +26713,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-48af1e162579"
+        "kisa-48af1e162579",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-02-13-hana-financial",
@@ -27064,19 +26753,13 @@
         "sensitive-pii-leak",
         "web-sqli-webshell"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
-        "2026-11-27-ds209827",
         "2026-11-28-ds209823",
-        "2026-10-08-case-146295-5"
+        "2026-10-08-case-146295-5",
+        "2026-12-18-straumann-korea"
       ],
       "similarMeta": [
-        {
-          "id": "2026-11-27-ds209827",
-          "why": "같은 공격 유형"
-        },
         {
           "id": "2026-11-28-ds209823",
           "why": "같은 분야·공격"
@@ -27084,6 +26767,10 @@
         {
           "id": "2026-10-08-case-146295-5",
           "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-18-straumann-korea",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -27141,8 +26828,8 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-48af1e162579",
-        "kisa-e893241f819d"
+        "kisa-e893241f819d",
+        "kisa-570cbf90a3f6"
       ],
       "similar": [
         "2026-02-07-dapa",
@@ -27219,9 +26906,7 @@
         "ransomware-outage",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2026-02-25-sungwoo",
         "2026-12-15-psk",
@@ -27297,8 +26982,8 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-ce6e3f2836c1",
-        "kisa-6ba3c58750b2"
+        "kisa-6ba3c58750b2",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-14-k-eta",
@@ -27337,8 +27022,7 @@
         "crypto-theft"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-90165b8bb5f3"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-07-16-nhn-commerce-godomall",
@@ -27377,8 +27061,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-7c432c240e04",
-        "kisa-30582b1c5b25"
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2026-01-27-cnuh",
@@ -27417,8 +27100,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-e893241f819d"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-01-27-knuh",
@@ -27500,8 +27182,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-fd3a47d657d9",
-        "kisa-ad0d96b7ca44"
+        "kisa-ad0d96b7ca44",
+        "kisa-fd3a47d657d9"
       ],
       "similar": [
         "2026-11-14-hallym",
@@ -27580,7 +27262,6 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-3904075d8711",
         "kisa-78b3e2a2c348"
       ],
       "similar": [
@@ -27744,7 +27425,7 @@
       ],
       "advisories": [
         "kisa-01f20aee3495",
-        "kisa-30582b1c5b25"
+        "kisa-6d02f7b63d9e"
       ],
       "similar": [
         "2026-12-25-yonsei-2",
@@ -27826,13 +27507,11 @@
         "general-intrusion",
         "sensitive-pii-leak"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-11-14-universities",
         "2026-12-04-greatbooks",
-        "2026-07-24-daejin-univ"
+        "2026-11-22-ds209659"
       ],
       "similarMeta": [
         {
@@ -27844,8 +27523,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-07-24-daejin-univ",
-          "why": "같은 분야·공격"
+          "id": "2026-11-22-ds209659",
+          "why": "유사 침해 패턴"
         }
       ],
       "by": "gemini-decision-2"
@@ -27868,21 +27547,21 @@
       ],
       "advisories": [
         "kisa-90165b8bb5f3",
-        "kisa-182d6867f146"
+        "kisa-3904075d8711"
       ],
       "similar": [
-        "2026-08-18-cheongdam-u",
         "2026-01-06-small-sites",
+        "2026-08-18-cheongdam-u",
         "2026-08-18-sseda-academy"
       ],
       "similarMeta": [
         {
-          "id": "2026-08-18-cheongdam-u",
-          "why": "같은 공격 유형"
-        },
-        {
           "id": "2026-01-06-small-sites",
           "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-08-18-cheongdam-u",
+          "why": "같은 공격 유형"
         },
         {
           "id": "2026-08-18-sseda-academy",
@@ -27908,8 +27587,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-90165b8bb5f3"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-23-korean-air-pnr",
@@ -27949,8 +27627,8 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-352484df5f95",
-        "kisa-fd3a47d657d9"
+        "kisa-fd3a47d657d9",
+        "kisa-76c0895b539f"
       ],
       "similar": [
         "2026-09-23-nr-capital",
@@ -27990,7 +27668,7 @@
       ],
       "advisories": [
         "kisa-01f20aee3495",
-        "kisa-7c432c240e04"
+        "kisa-2702154cdc63"
       ],
       "similar": [
         "2026-12-25-yonsei-2",
@@ -28029,8 +27707,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-ad0d96b7ca44"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2025-12-24-asiana",
@@ -28070,8 +27747,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-182d6867f146"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2025-12-29-korean-air-staff",
@@ -28112,9 +27788,7 @@
         "sensitive-pii-leak",
         "ransomware-extortion"
       ],
-      "advisories": [
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2025-10-13-creatorlink",
         "2025-12-17-circle-chart",
@@ -28150,8 +27824,7 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-182d6867f146"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-03-12-samsung-cnt-ssf-shop",
@@ -28191,8 +27864,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2025-12-24-kcsa",
@@ -28271,8 +27943,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-6d02f7b63d9e",
-        "kisa-7c432c240e04"
+        "kisa-7c432c240e04",
+        "kisa-30582b1c5b25"
       ],
       "similar": [
         "2026-12-15-psk",
@@ -28310,10 +27982,7 @@
         "crypto-theft",
         "finance-gov-strict"
       ],
-      "advisories": [
-        "kisa-f702d73151d0",
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2025-03-04-wemix",
         "2026-10-26-prabank",
@@ -28394,7 +28063,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-972f1da1123d",
+        "kisa-03f1968fe4be",
         "kisa-6ba3c58750b2"
       ],
       "similar": [
@@ -28433,9 +28102,7 @@
         "general-intrusion",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-03-11-under-armour",
         "2026-12-11-cu",
@@ -28515,7 +28182,7 @@
       ],
       "advisories": [
         "kisa-7c432c240e04",
-        "kisa-01f20aee3495"
+        "kisa-6d02f7b63d9e"
       ],
       "similar": [
         "2026-06-29-doosan-bobcat",
@@ -28555,13 +28222,12 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-30582b1c5b25",
-        "kisa-7c432c240e04"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2025-08-12-dragonfly",
-        "2026-11-20-ds209647",
-        "2026-12-14-bonif"
+        "2026-12-14-bonif",
+        "2026-11-20-ds209647"
       ],
       "similarMeta": [
         {
@@ -28569,12 +28235,12 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-20-ds209647",
-          "why": "같은 분야"
-        },
-        {
           "id": "2026-12-14-bonif",
           "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-20-ds209647",
+          "why": "같은 분야"
         }
       ],
       "by": "gemini-decision-2"
@@ -28595,8 +28261,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-2702154cdc63"
+        "kisa-2702154cdc63",
+        "kisa-01f20aee3495"
       ],
       "similar": [
         "2026-12-04-hwasun",
@@ -28714,8 +28380,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-182d6867f146"
+        "kev-cve-2026-142748"
       ],
       "similar": [
         "2026-11-10-bn147152",
@@ -28802,8 +28467,8 @@
       ],
       "similar": [
         "2026-12-07-lgcns",
-        "2026-12-25-naver-cloud",
-        "2026-07-08-sejong-hospital"
+        "2026-07-08-sejong-hospital",
+        "2026-04-06-changeok-tteok"
       ],
       "similarMeta": [
         {
@@ -28811,11 +28476,11 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-12-25-naver-cloud",
+          "id": "2026-07-08-sejong-hospital",
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-07-08-sejong-hospital",
+          "id": "2026-04-06-changeok-tteok",
           "why": "같은 공격 유형"
         }
       ],
@@ -28839,12 +28504,12 @@
       ],
       "advisories": [
         "kisa-03f1968fe4be",
-        "kisa-6ba3c58750b2"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-03-26-geps",
         "2026-12-18-mois-ai-lab",
-        "2026-11-14-ds209524"
+        "2026-12-21-jeonbuk-agencies"
       ],
       "similarMeta": [
         {
@@ -28856,7 +28521,7 @@
           "why": "같은 분야"
         },
         {
-          "id": "2026-11-14-ds209524",
+          "id": "2026-12-21-jeonbuk-agencies",
           "why": "같은 분야·공격"
         }
       ],
@@ -28917,8 +28582,8 @@
         "supply-chain-vendor"
       ],
       "advisories": [
-        "kisa-7c432c240e04",
-        "kisa-6d02f7b63d9e"
+        "kisa-6d02f7b63d9e",
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2026-06-11-vitech-system",
@@ -29158,7 +28823,7 @@
       ],
       "advisories": [
         "kisa-01f20aee3495",
-        "kisa-6d02f7b63d9e"
+        "kisa-30582b1c5b25"
       ],
       "similar": [
         "2026-03-23-kiswire",
@@ -29325,7 +28990,7 @@
       "similar": [
         "2026-11-21-samsung-sec",
         "2026-09-09-tosspayments",
-        "2026-11-22-kepco"
+        "2026-12-10-lotte-on"
       ],
       "similarMeta": [
         {
@@ -29337,7 +29002,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-22-kepco",
+          "id": "2026-12-10-lotte-on",
           "why": "같은 공격 유형"
         }
       ],
@@ -29435,6 +29100,7 @@
         "web-sqli-webshell"
       ],
       "advisories": [
+        "kev-cve-2026-142748",
         "kisa-7c432c240e04"
       ],
       "similar": [
@@ -29474,8 +29140,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-7c432c240e04",
-        "kisa-12372ce7ba0c"
+        "kev-cve-2026-142748",
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2025-06-09-yes24",
@@ -29554,8 +29220,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-ad0d96b7ca44"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-10-08-case-146295-1",
@@ -29594,8 +29259,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-30582b1c5b25",
-        "kisa-6d02f7b63d9e"
+        "kev-cve-2026-142748",
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2025-10-02-miraen-seohae",
@@ -29635,8 +29300,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-07-15-nike-korea",
@@ -29675,8 +29339,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-182d6867f146",
-        "kisa-78b3e2a2c348"
+        "kisa-182d6867f146"
       ],
       "similar": [
         "2026-10-30-ds209204",
@@ -29715,7 +29378,8 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-6d02f7b63d9e"
+        "kev-cve-2026-142748",
+        "kisa-7c432c240e04"
       ],
       "similar": [
         "2025-08-11-yes24-2",
@@ -29754,8 +29418,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-e893241f819d",
-        "kisa-12372ce7ba0c"
+        "kisa-e893241f819d"
       ],
       "similar": [
         "2026-12-14-k-eta",
@@ -29793,9 +29456,7 @@
         "finance-gov-strict",
         "general-intrusion"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-07-busanparking",
         "2026-01-30-bike-seoul",
@@ -29985,8 +29646,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-182d6867f146"
+        "kisa-3904075d8711",
+        "kisa-f702d73151d0"
       ],
       "similar": [
         "2026-11-10-bn147152",
@@ -30106,7 +29767,7 @@
       ],
       "advisories": [
         "kisa-03f1968fe4be",
-        "kisa-fd3a47d657d9"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-13-pac",
@@ -30147,7 +29808,7 @@
       ],
       "advisories": [
         "kisa-f702d73151d0",
-        "kisa-03f1968fe4be"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-05-freet",
@@ -30226,8 +29887,8 @@
         "web-sqli-webshell"
       ],
       "advisories": [
-        "kisa-554ae6d2a971",
-        "kisa-90165b8bb5f3"
+        "kisa-90165b8bb5f3",
+        "kisa-182d6867f146"
       ],
       "similar": [
         "2026-04-23-duo",
@@ -30307,8 +29968,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-e893241f819d"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2025-05-09-mastern",
@@ -30347,8 +30007,8 @@
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-90165b8bb5f3"
+        "kisa-7c432c240e04",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-04-22-kosi",
@@ -30386,10 +30046,7 @@
         "crypto-theft",
         "finance-gov-strict"
       ],
-      "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-78b3e2a2c348"
-      ],
+      "advisories": [],
       "similar": [
         "2025-11-27-upbit",
         "2026-10-26-prabank",
@@ -30467,8 +30124,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-78b3e2a2c348"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2025-01-07-gs25",
@@ -30507,8 +30163,7 @@
         "credential-stuffing"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c",
-        "kisa-78b3e2a2c348"
+        "kisa-12372ce7ba0c"
       ],
       "similar": [
         "2025-02-27-gs-shop",
@@ -30553,7 +30208,7 @@
       "similar": [
         "2026-09-23-seolhaeone",
         "2026-09-09-gojin-motors",
-        "2026-12-04-hwasun"
+        "2026-12-25-sorisaem"
       ],
       "similarMeta": [
         {
@@ -30565,8 +30220,8 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-12-04-hwasun",
-          "why": "같은 공격 유형"
+          "id": "2026-12-25-sorisaem",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -30608,6 +30263,429 @@
         {
           "id": "2025-11-19-seah-besteel",
           "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "231a7bff25f550260f2c": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 8.4만 명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348",
+        "kisa-352484df5f95"
+      ],
+      "similar": [
+        "2026-12-24-glowpick",
+        "2026-08-07-dpk-bluewave",
+        "2025-02-27-gs-shop"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-24-glowpick",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-08-07-dpk-bluewave",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2025-02-27-gs-shop",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "0439947bbb4677a52a5c": {
+      "severity": "major",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-10k-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "확인 규모: 40만 건",
+        "민감정보 유출: 여권번호",
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-10-30-douzone-209211-7",
+        "2026-10-04-welcome-savings",
+        "2026-11-02-hybe"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-10-30-douzone-209211-7",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-10-04-welcome-savings",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-02-hybe",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "4fa50bc864fbd024abf3": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [
+        "확인 규모: 40만 건",
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "finance-gov-strict",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-90165b8bb5f3"
+      ],
+      "similar": [
+        "2026-12-14-k-eta",
+        "2026-11-23-douzone-147443-54",
+        "2026-12-25-customs"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-14-k-eta",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-23-douzone-147443-54",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-25-customs",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "83730290855b7820323c": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "서버·내부망 침입",
+      "facts": [],
+      "playbooks": [
+        "general-intrusion",
+        "web-sqli-webshell"
+      ],
+      "advisories": [],
+      "similar": [
+        "2025-05-09-mastern",
+        "2026-11-14-ds209524",
+        "2026-07-20-knda"
+      ],
+      "similarMeta": [
+        {
+          "id": "2025-05-09-mastern",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-14-ds209524",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-07-20-knda",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "866f68bc6677a1d63d4e": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [],
+      "playbooks": [
+        "finance-gov-strict",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-fd3a47d657d9",
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-12-18-mois-ai-lab",
+        "2026-11-06-douzone-209353-28",
+        "2026-11-11-douzone-209512-29"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-18-mois-ai-lab",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-06-douzone-209353-28",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-11-douzone-209512-29",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "95eb7cd14b4bad5aaedb": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "vector": "클라우드·DB 권한/설정 침해",
+      "facts": [],
+      "playbooks": [
+        "cloud-db-misconfig",
+        "finance-gov-strict"
+      ],
+      "advisories": [
+        "kisa-48af1e162579",
+        "kisa-d8398868b630"
+      ],
+      "similar": [
+        "2026-12-06-nhn-gwangju",
+        "2026-11-14-ds209524",
+        "2026-12-07-lgcns"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-06-nhn-gwangju",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-14-ds209524",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-07-lgcns",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "8be8bc5cf437378cfbbd": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 4건",
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "network-vpn-edge"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-09-23-seolhaeone",
+        "2026-12-20-mediage",
+        "2026-11-13-douzone-147248-42"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-09-23-seolhaeone",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-20-mediage",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-13-douzone-147248-42",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "f17cc17b194b9bb001b1": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [],
+      "playbooks": [
+        "finance-gov-strict",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-570cbf90a3f6"
+      ],
+      "similar": [
+        "2026-11-14-ds209524",
+        "2026-07-20-knda",
+        "2026-04-06-changeok-tteok"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-14-ds209524",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-07-20-knda",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-04-06-changeok-tteok",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2a78c772ebc0d6b716cf": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 225명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "supply-chain-vendor"
+      ],
+      "advisories": [
+        "kisa-12372ce7ba0c"
+      ],
+      "similar": [
+        "2026-12-07-dhl-survey",
+        "2026-08-07-dpk-bluewave",
+        "2026-10-07-kia-union"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-07-dhl-survey",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-08-07-dpk-bluewave",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-10-07-kia-union",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "59d0e57ee0de24ce0832": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "클라우드·DB 권한/설정 침해",
+      "facts": [
+        "확인 규모: 1,621건"
+      ],
+      "playbooks": [
+        "cloud-db-misconfig",
+        "web-sqli-webshell"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-11-kia-shop",
+        "2026-10-31-bn146908",
+        "2026-12-02-opsnow"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-11-kia-shop",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-10-31-bn146908",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-02-opsnow",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "7443147466cdfc1318f2": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [],
+      "playbooks": [
+        "finance-gov-strict",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348",
+        "kisa-d8398868b630"
+      ],
+      "similar": [
+        "2026-11-03-ds209277",
+        "2026-12-10-samsung-vdi",
+        "2026-10-29-bithumb"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-03-ds209277",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-10-samsung-vdi",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2026-10-29-bithumb",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -30704,13 +30782,13 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-2702154cdc63",
-        "kisa-30582b1c5b25"
+        "kisa-30582b1c5b25",
+        "kisa-2702154cdc63"
       ],
       "similar": [
         "2026-12-07-sungwoo",
         "2026-09-30-wooshin-systems-gentlemen",
-        "2026-11-26-ds209764"
+        "2026-12-15-psk"
       ],
       "similarMeta": [
         {
@@ -30722,8 +30800,8 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-26-ds209764",
-          "why": "같은 공격 유형"
+          "id": "2026-12-15-psk",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -31362,7 +31440,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c"
+        "kisa-12372ce7ba0c",
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-11-cu",
@@ -31830,7 +31909,7 @@
       "similar": [
         "2025-05-26-kblife",
         "2026-10-31-douzone-209212-8",
-        "2026-11-06-ds209348"
+        "2026-08-26-mira-partners"
       ],
       "similarMeta": [
         {
@@ -31842,7 +31921,7 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-11-06-ds209348",
+          "id": "2026-08-26-mira-partners",
           "why": "같은 분야·공격"
         }
       ],
@@ -32803,7 +32882,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-12372ce7ba0c"
+        "kisa-12372ce7ba0c",
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2025-10-17-onnara",
@@ -32966,21 +33046,21 @@
         "kisa-12372ce7ba0c"
       ],
       "similar": [
+        "2026-12-24-dktechin",
         "2026-11-13-kakaowork",
-        "2026-12-17-makeshop",
-        "2026-12-17-fanbox"
+        "2026-12-17-makeshop"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-24-dktechin",
+          "why": "같은 공격 유형"
+        },
         {
           "id": "2026-11-13-kakaowork",
           "why": "같은 공격 유형"
         },
         {
           "id": "2026-12-17-makeshop",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-12-17-fanbox",
           "why": "같은 분야·공격"
         }
       ],
@@ -33003,18 +33083,18 @@
       ],
       "advisories": [],
       "similar": [
+        "2026-12-24-gist",
         "2026-09-17-kakaogames",
-        "2026-09-09-mewpot",
         "2025-03-08-incruit"
       ],
       "similarMeta": [
         {
-          "id": "2026-09-17-kakaogames",
+          "id": "2026-12-24-gist",
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-09-09-mewpot",
-          "why": "같은 분야·공격"
+          "id": "2026-09-17-kakaogames",
+          "why": "같은 공격 유형"
         },
         {
           "id": "2025-03-08-incruit",
@@ -33042,11 +33122,15 @@
         "kisa-ad0d96b7ca44"
       ],
       "similar": [
+        "2026-12-24-gist",
         "2026-09-17-kakaogames",
-        "2026-11-18-ds209788",
-        "2026-09-23-gabia"
+        "2026-11-18-ds209788"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-24-gist",
+          "why": "같은 공격 유형"
+        },
         {
           "id": "2026-09-17-kakaogames",
           "why": "같은 공격 유형"
@@ -33054,10 +33138,6 @@
         {
           "id": "2026-11-18-ds209788",
           "why": "같은 공격 유형"
-        },
-        {
-          "id": "2026-09-23-gabia",
-          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -33119,21 +33199,21 @@
         "kisa-01f20aee3495"
       ],
       "similar": [
+        "2026-12-25-sorisaem",
         "2026-12-04-hwasun",
-        "2026-11-22-ds209659",
-        "2026-11-10-bn147152"
+        "2026-11-22-ds209659"
       ],
       "similarMeta": [
+        {
+          "id": "2026-12-25-sorisaem",
+          "why": "같은 분야·공격"
+        },
         {
           "id": "2026-12-04-hwasun",
           "why": "같은 공격 유형"
         },
         {
           "id": "2026-11-22-ds209659",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-11-10-bn147152",
           "why": "같은 분야·공격"
         }
       ],
@@ -33156,8 +33236,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-90165b8bb5f3",
-        "kisa-ad0d96b7ca44"
+        "kisa-90165b8bb5f3"
       ],
       "similar": [
         "2026-12-25-customs",
@@ -33234,13 +33313,12 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-3904075d8711",
-        "kisa-afb31bb9bfa9"
+        "kisa-3904075d8711"
       ],
       "similar": [
         "2025-11-22-wins-technet",
         "2025-12-24-kcsa",
-        "2026-03-05-bupyeong-onnara"
+        "2026-10-18-smart-a10"
       ],
       "similarMeta": [
         {
@@ -33252,8 +33330,8 @@
           "why": "같은 분야"
         },
         {
-          "id": "2026-03-05-bupyeong-onnara",
-          "why": "같은 공격 유형"
+          "id": "2026-10-18-smart-a10",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -33280,8 +33358,8 @@
       ],
       "similar": [
         "2026-12-25-jungwon",
-        "2026-11-13-douzone-147248-41",
-        "2026-12-09-kdu-student"
+        "2026-12-19-u1-univ",
+        "2026-11-13-douzone-147248-41"
       ],
       "similarMeta": [
         {
@@ -33289,11 +33367,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-11-13-douzone-147248-41",
+          "id": "2026-12-19-u1-univ",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-09-kdu-student",
+          "id": "2026-11-13-douzone-147248-41",
           "why": "같은 분야·공격"
         }
       ],
@@ -33356,8 +33434,7 @@
         "sensitive-pii-leak"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-10-04-kepco-employees",
@@ -33473,8 +33550,7 @@
         "general-intrusion"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-12372ce7ba0c"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
         "2026-12-25-customs",
@@ -33554,8 +33630,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-30582b1c5b25"
+        "kev-cve-2026-142748",
+        "kisa-01f20aee3495"
       ],
       "similar": [
         "2026-12-25-yonsei-2",
@@ -33632,8 +33708,8 @@
         "ransomware-extortion"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-30582b1c5b25"
+        "kisa-30582b1c5b25",
+        "kisa-01f20aee3495"
       ],
       "similar": [
         "2025-12-28-inha",
@@ -33672,9 +33748,7 @@
         "general-intrusion",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-ad0d96b7ca44"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-25-customs",
         "2026-11-14-yellow-umbrella",
@@ -33752,8 +33826,8 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-01f20aee3495",
-        "kisa-7c432c240e04"
+        "kev-cve-2026-142748",
+        "kisa-01f20aee3495"
       ],
       "similar": [
         "2026-12-25-yonsei-2",
@@ -33798,8 +33872,8 @@
       ],
       "similar": [
         "2026-10-13-malgnsoft",
-        "2026-06-29-kfia",
-        "2026-10-30-douzone-209236-14"
+        "2026-10-30-douzone-209236-14",
+        "2026-10-31-anthropic-claude"
       ],
       "similarMeta": [
         {
@@ -33807,11 +33881,11 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-06-29-kfia",
+          "id": "2026-10-30-douzone-209236-14",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-10-30-douzone-209236-14",
+          "id": "2026-10-31-anthropic-claude",
           "why": "같은 분야·공격"
         }
       ],
@@ -33954,8 +34028,8 @@
       ],
       "similar": [
         "2026-12-23-ish",
-        "2026-12-23-seoulpaik",
-        "2026-12-24-snuh"
+        "2026-12-24-inje-paik",
+        "2026-12-23-seoulpaik"
       ],
       "similarMeta": [
         {
@@ -33963,11 +34037,11 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-23-seoulpaik",
+          "id": "2026-12-24-inje-paik",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-24-snuh",
+          "id": "2026-12-23-seoulpaik",
           "why": "같은 분야·공격"
         }
       ],
@@ -33988,12 +34062,12 @@
       ],
       "advisories": [
         "kisa-7c432c240e04",
-        "kisa-30582b1c5b25"
+        "kisa-6d02f7b63d9e"
       ],
       "similar": [
         "2026-11-10-bn147152",
         "2026-11-25-ds209775",
-        "2026-03-23-kiswire"
+        "2026-12-25-sorisaem"
       ],
       "similarMeta": [
         {
@@ -34005,7 +34079,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-03-23-kiswire",
+          "id": "2026-12-25-sorisaem",
           "why": "같은 분야·공격"
         }
       ],
@@ -34027,7 +34101,8 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-570cbf90a3f6"
+        "kisa-570cbf90a3f6",
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-17-qanda",
@@ -34143,8 +34218,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-6ba3c58750b2",
-        "kisa-90165b8bb5f3"
+        "kisa-6ba3c58750b2"
       ],
       "similar": [
         "2026-11-22-kepco",
@@ -34183,8 +34257,7 @@
         "network-vpn-edge"
       ],
       "advisories": [
-        "kisa-78b3e2a2c348",
-        "kisa-d8398868b630"
+        "kisa-78b3e2a2c348"
       ],
       "similar": [
         "2026-12-10-samsung-vdi",
@@ -34222,9 +34295,7 @@
         "general-intrusion",
         "network-vpn-edge"
       ],
-      "advisories": [
-        "kisa-12372ce7ba0c"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-23-homeplus",
         "2026-07-09-locknlock",
@@ -34261,9 +34332,7 @@
         "general-intrusion",
         "cloud-db-misconfig"
       ],
-      "advisories": [
-        "kisa-570cbf90a3f6"
-      ],
+      "advisories": [],
       "similar": [
         "2026-12-17-qanda",
         "2026-10-22-yonsei",
@@ -34343,13 +34412,13 @@
         "kisa-90165b8bb5f3"
       ],
       "similar": [
-        "2025-05-13-dior",
+        "2026-03-11-i-scream-media",
         "2026-12-01-nh-sec",
-        "2026-03-11-i-scream-media"
+        "2025-05-13-dior"
       ],
       "similarMeta": [
         {
-          "id": "2025-05-13-dior",
+          "id": "2026-03-11-i-scream-media",
           "why": "같은 공격 유형"
         },
         {
@@ -34357,7 +34426,7 @@
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-03-11-i-scream-media",
+          "id": "2025-05-13-dior",
           "why": "같은 공격 유형"
         }
       ],
@@ -34419,8 +34488,7 @@
         "cloud-db-misconfig"
       ],
       "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-fd3a47d657d9"
+        "kisa-e893241f819d"
       ],
       "similar": [
         "2026-12-21-smartcara",
@@ -34461,7 +34529,7 @@
       ],
       "advisories": [
         "kisa-01f20aee3495",
-        "kisa-30582b1c5b25"
+        "kisa-6d02f7b63d9e"
       ],
       "similar": [
         "2026-09-23-sfa-engineering",
@@ -34505,7 +34573,7 @@
       "similar": [
         "2026-12-17-mypool",
         "2026-11-18-ds209626",
-        "2026-12-22-readtalk"
+        "2026-11-16-ds209554"
       ],
       "similarMeta": [
         {
@@ -34517,7 +34585,7 @@
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-22-readtalk",
+          "id": "2026-11-16-ds209554",
           "why": "같은 분야·공격"
         }
       ],
@@ -34729,6 +34797,14 @@
     }
   },
   "advisories": {
+    "kisa-018819b6c751": {
+      "title": "MongoDB 제품 보안 업데이트 권고",
+      "publisher": "KISA 보호나라",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73346",
+      "publishedAt": "2026-12-29",
+      "action": "공지 내 영향 버전 확인 및 최신 보안 패치 즉시 적용",
+      "cve": null
+    },
     "kisa-352484df5f95": {
       "title": "ServiceNow 제품 보안 업데이트 권고",
       "publisher": "KISA 보호나라",
@@ -34782,14 +34858,6 @@
       "publisher": "KISA 보호나라",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
       "publishedAt": "2026-12-21",
-      "action": "공지 내 영향 버전 확인 및 최신 보안 패치 즉시 적용",
-      "cve": null
-    },
-    "kisa-0879b8f2909b": {
-      "title": "Fortinet 제품 보안 업데이트 권고",
-      "publisher": "KISA 보호나라",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73335",
-      "publishedAt": "2026-12-18",
       "action": "공지 내 영향 버전 확인 및 최신 보안 패치 즉시 적용",
       "cve": null
     },
@@ -34865,6 +34933,14 @@
       "action": "영향 장비·소프트웨어 버전 점검 및 패치·접근통제 적용",
       "cve": "CVE-2026-76144"
     },
+    "kisa-620df2d7a946": {
+      "title": "CVE-2026-76147 | 지니언스 Genian NAC/ZTNA 원격 코드 실행",
+      "publisher": "KISA 취약점",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000302&searchWrd=&menuNo=205023&pageIndex=1&categoryCode=&nttId=72275",
+      "publishedAt": "2026-11-04",
+      "action": "영향 장비·소프트웨어 버전 점검 및 패치·접근통제 적용",
+      "cve": "CVE-2026-76147"
+    },
     "kisa-90165b8bb5f3": {
       "title": "CVE-2026-76145 | 지니언스 Genian SSL PNS 권한 관리 미흡",
       "publisher": "KISA 취약점",
@@ -34910,6 +34986,14 @@
       "publisher": "KISA 보고서·가이드",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000127&searchWrd=&menuNo=205021&pageIndex=1&categoryCode=&nttId=72167",
       "publishedAt": "2026-08-21",
+      "action": "보고서 내 침해지표(IoC) 및 보안수칙 점검",
+      "cve": null
+    },
+    "kisa-76c0895b539f": {
+      "title": "사이버 위협 동향 보고서(2026년 상반기)",
+      "publisher": "KISA 보고서·가이드",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000127&searchWrd=&menuNo=205021&pageIndex=1&categoryCode=&nttId=72145",
+      "publishedAt": "2026-07-30",
       "action": "보고서 내 침해지표(IoC) 및 보안수칙 점검",
       "cve": null
     },
