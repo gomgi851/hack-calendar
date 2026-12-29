@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:54:05.648Z",
+  "updatedAt": "2026-12-29T21:15:44.866Z",
   "items": {
     "2026-12-27-fleetune": {
       "severity": "minor",
@@ -30267,6 +30267,84 @@
       ],
       "by": "gemini-decision-2"
     },
+    "6b8ecfe659313a9b12f7": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 주민등록번호"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "finance-gov-strict"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-11-23-douzone-147443-54",
+        "2026-12-10-court",
+        "2026-12-19-airportfm"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-23-douzone-147443-54",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-10-court",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-19-airportfm",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "bc61949492febf059c9b": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [],
+      "playbooks": [
+        "finance-gov-strict",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348",
+        "kisa-ce6e3f2836c1"
+      ],
+      "similar": [
+        "2026-11-25-kicc",
+        "2026-11-03-ds209277",
+        "2026-11-07-mirae-sec"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-25-kicc",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-03-ds209277",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-07-mirae-sec",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
     "231a7bff25f550260f2c": {
       "severity": "caution",
       "category": "commerce",
@@ -30343,47 +30421,6 @@
         },
         {
           "id": "2026-11-02-hybe",
-          "why": "같은 분야·공격"
-        }
-      ],
-      "by": "gemini-decision-2"
-    },
-    "4fa50bc864fbd024abf3": {
-      "severity": "major",
-      "category": "government",
-      "attack": "leak",
-      "reasons": [
-        "strict-scale-10k"
-      ],
-      "vector": "금융·공공기관 침해",
-      "facts": [
-        "확인 규모: 40만 건",
-        "피해 범위·경위 조사 중"
-      ],
-      "playbooks": [
-        "finance-gov-strict",
-        "web-sqli-webshell"
-      ],
-      "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-90165b8bb5f3"
-      ],
-      "similar": [
-        "2026-12-14-k-eta",
-        "2026-11-23-douzone-147443-54",
-        "2026-12-25-customs"
-      ],
-      "similarMeta": [
-        {
-          "id": "2026-12-14-k-eta",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-11-23-douzone-147443-54",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-12-25-customs",
           "why": "같은 분야·공격"
         }
       ],
@@ -30496,6 +30533,45 @@
         {
           "id": "2026-12-07-lgcns",
           "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "fb6487412afbab0c7e9b": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [
+        "확인 규모: 997명"
+      ],
+      "playbooks": [
+        "finance-gov-strict",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-03f1968fe4be"
+      ],
+      "similar": [
+        "2026-12-01-nh-sec",
+        "2026-12-06-prosecution",
+        "2026-11-03-ds209277"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-01-nh-sec",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-06-prosecution",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-03-ds209277",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -30841,6 +30917,45 @@
         {
           "id": "2026-10-23-korean-air-pnr",
           "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "d2ee7dd7e32ce98a8ab3": {
+      "severity": "major",
+      "category": "government",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [
+        "확인 규모: 39.8만 건"
+      ],
+      "playbooks": [
+        "finance-gov-strict",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-90165b8bb5f3"
+      ],
+      "similar": [
+        "2026-12-14-k-eta",
+        "2026-11-14-ds209524",
+        "2026-09-21-haneul-edu"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-14-k-eta",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2026-11-14-ds209524",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-09-21-haneul-edu",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
