@@ -32898,6 +32898,214 @@
         "by": "gemini-decision-2"
       }
     },
+    "9ed33142ecbe1d6c362b": {
+      "hash": "a5d91f006949be85",
+      "assessment": {
+        "severity": "caution",
+        "category": "government",
+        "attack": "theft",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "vector": "가상자산·부정결제 탈취",
+        "facts": [],
+        "playbooks": [
+          "crypto-theft",
+          "finance-gov-strict"
+        ],
+        "advisories": [
+          "kisa-48af1e162579",
+          "kisa-ad0d96b7ca44"
+        ],
+        "similar": [
+          "2026-02-27-nts",
+          "2026-12-18-mois-ai-lab",
+          "2026-01-22-gwangju-prosecution"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-02-27-nts",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-18-mois-ai-lab",
+            "why": "같은 분야"
+          },
+          {
+            "id": "2026-01-22-gwangju-prosecution",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "79978d6b479270d96bd8": {
+      "hash": "b96d2ffea16f6015",
+      "assessment": {
+        "severity": "caution",
+        "category": "government",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [],
+        "playbooks": [
+          "finance-gov-strict",
+          "network-vpn-edge"
+        ],
+        "advisories": [
+          "kisa-ad0d96b7ca44"
+        ],
+        "similar": [
+          "2026-11-14-ds209524",
+          "2026-07-20-knda",
+          "2026-12-18-mois-ai-lab"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-11-14-ds209524",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-07-20-knda",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-18-mois-ai-lab",
+            "why": "같은 분야"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "e0f0fa564584f4570df1": {
+      "hash": "f9238fe9bcc09cb0",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "ransomware",
+        "reasons": [
+          "general-ransomware",
+          "claimed-cap"
+        ],
+        "vector": "랜섬웨어·다크웹 유출 주장",
+        "facts": [
+          "공격자 주장 단계(기관 공식 미확인)"
+        ],
+        "playbooks": [
+          "ransomware-extortion",
+          "cloud-db-misconfig"
+        ],
+        "advisories": [
+          "kisa-2702154cdc63",
+          "kisa-30582b1c5b25"
+        ],
+        "similar": [
+          "2026-12-07-sungwoo",
+          "2026-09-30-wooshin-systems-gentlemen",
+          "2026-11-26-ds209764"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-07-sungwoo",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-09-30-wooshin-systems-gentlemen",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-26-ds209764",
+            "why": "같은 공격 유형"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "3f92bb5d7f12558e8c9d": {
+      "hash": "e805d52cb6c037de",
+      "assessment": {
+        "severity": "minor",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-small-contact"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 1,621건"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "web-sqli-webshell"
+        ],
+        "advisories": [
+          "kisa-78b3e2a2c348"
+        ],
+        "similar": [
+          "2026-10-31-bn146908",
+          "2026-11-30-creverse",
+          "2026-10-23-korean-air-pnr"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-10-31-bn146908",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-30-creverse",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-10-23-korean-air-pnr",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "257ad7984f2f3e39c806": {
+      "hash": "46638ff7ce9bc561",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "ransomware",
+        "reasons": [
+          "general-ransomware"
+        ],
+        "vector": "랜섬웨어 침해",
+        "facts": [],
+        "playbooks": [
+          "ransomware-outage",
+          "ransomware-extortion"
+        ],
+        "advisories": [
+          "kisa-7c432c240e04",
+          "kisa-6d02f7b63d9e"
+        ],
+        "similar": [
+          "2026-11-22-ds209659",
+          "2026-08-18-higen-rnm",
+          "2026-11-07-case-209379-1"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-11-22-ds209659",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-08-18-higen-rnm",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-07-case-209379-1",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "222038f358ae3852ec39": {
       "hash": "f2dd9a74663de6ad",
       "assessment": {
