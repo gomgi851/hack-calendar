@@ -1,6 +1,357 @@
 {
-  "updatedAt": "2026-12-28T09:13:53+09:00",
+  "updatedAt": "2026-12-29T12:12:41+09:00",
   "items": [
+    {
+      "id": "2612.42463",
+      "url": "https://arxiv.org/abs/2612.42463",
+      "title": "BinVulGen: Automatic Generation of Vulnerability Datasets by Certified Injection of Defects Using LLMs",
+      "summary": "LLM을 활용해 컴파일 가능하고 취약점이 검증된 취약성 데이터셋을 자동 생성하는 기법을 제안함",
+      "topic": "ai",
+      "authors": [
+        "Sima Arasteh",
+        "Pegah Jandaghi",
+        "Aaron Portnoy",
+        "Mukund Raghothaman",
+        "Christophe Hauser"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "2612.41615",
+      "url": "https://arxiv.org/abs/2612.41615",
+      "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
+      "summary": "코딩 에이전트의 하위 에이전트 위임이 보안 리스크에 미치는 영향을 모델별로 분석함",
+      "topic": "ai",
+      "authors": [
+        "Veysel Alevcan",
+        "Nuno Mateus-Coelho",
+        "Luís Miguel Campos"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "2612.41698",
+      "url": "https://arxiv.org/abs/2612.41698",
+      "title": "Lightweight Audio Deepfake Detection with Robust Cross-Dataset Generalization",
+      "summary": "교차 데이터셋 일반화 성능이 뛰어난 경량화된 오디오 딥페이크 탐지 시스템을 제안함",
+      "topic": "ai",
+      "authors": [
+        "Wei-Chieh Peng",
+        "Ming-Feng Tsai",
+        "Chun-I Fan",
+        "Tomohiro Morikawa"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "2612.41719",
+      "url": "https://arxiv.org/abs/2612.41719",
+      "title": "Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection",
+      "summary": "블랙박스 간접 프롬프트 인젝션에서 실행 피드백 격차 문제를 식별하고 해결책을 제안함",
+      "topic": "ai",
+      "authors": [
+        "Zhengqing Liu",
+        "Han Fang",
+        "Zehua Ma",
+        "Kejiang Chen",
+        "Weiming Zhang",
+        "Nenghai Yu"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "2612.41728",
+      "url": "https://arxiv.org/abs/2612.41728",
+      "title": "What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection",
+      "summary": "IoT 침입탐지 경보에 부착된 설명이 원본 기기 정보를 노출하는 프라이버시 위험을 측정함",
+      "topic": "privacy",
+      "authors": [
+        "Abdurrahman Tolay"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "2612.41762",
+      "url": "https://arxiv.org/abs/2612.41762",
+      "title": "ALERTA: Alert-to-Response LLM Engine for Role-Aligned Threat Analysis",
+      "summary": "보안 경보 분석과 대응을 위한 역할 정렬형 LLM 기반 검색 증강 프레임워크를 제안함",
+      "topic": "ai",
+      "authors": [
+        "Amine Tellache",
+        "Abdelaziz Amara Korba",
+        "Amdjed Mokhtari",
+        "Horea Moldovan",
+        "Yacine Ghamri-Doudane"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "2612.41825",
+      "url": "https://arxiv.org/abs/2612.41825",
+      "title": "Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows",
+      "summary": "크로스 도메인 에이전트 워크플로우를 위한 원자적 양방향 흐름 계약 및 기능을 제안함",
+      "topic": "ai",
+      "authors": [
+        "Ting Liu"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "2612.41835",
+      "url": "https://arxiv.org/abs/2612.41835",
+      "title": "The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model",
+      "summary": "공유 혼합 전문가 모델을 사용하는 AI 에이전트 간의 타이밍 부채널 취약점을 발견함",
+      "topic": "ai",
+      "authors": [
+        "Fatih Bulut"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "2612.41973",
+      "url": "https://arxiv.org/abs/2612.41973",
+      "title": "Partition-and-Merge Attention: Sequence-Axis Obfuscation for Private LLM Inference",
+      "summary": "대규모 언어 모델의 프라이버시 보호 추론을 위해 시퀀스 축 난독화 기법을 제안함",
+      "topic": "privacy",
+      "authors": [
+        "Wenzhuo Zheng",
+        "Zhengyi Li",
+        "Ziyu Xiao",
+        "Yangjie Zhou",
+        "Fan Zhang",
+        "Yuxuan Jiang"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "2612.42211",
+      "url": "https://arxiv.org/abs/2612.42211",
+      "title": "Death Is Not the End: A Longitudinal Study on the Impact of Automatic Updates on Container Vulnerability Lifespans",
+      "summary": "컨테이너 생태계에서 자동 업데이트가 취약점 수명 주기에 미치는 영향을 분석함",
+      "topic": "cloud",
+      "authors": [
+        "Simge Tekin",
+        "Octavian Suciu",
+        "Sungsu Kwag",
+        "Yonghwi Kwon",
+        "Tudor Dumitras"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "2612.42349",
+      "url": "https://arxiv.org/abs/2612.42349",
+      "title": "LLM-Based High-Precision Detection of Vulnerable Method APIs in Third-Party Libraries",
+      "summary": "서드파티 라이브러리의 취약한 메서드 API를 고정밀로 탐지하는 새로운 LLM 기반 접근법을 제안함",
+      "topic": "vuln",
+      "authors": [
+        "Geng Li",
+        "Wang Lingxiang",
+        "Raymond Lin",
+        "Na Meng",
+        "Ying Zhang"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "2612.41217",
+      "url": "https://arxiv.org/abs/2612.41217",
+      "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+      "summary": "AI 코딩 에이전트가 실행하는 미제출 임시 소프트웨어의 보안 취약점과 위험을 분석함",
+      "topic": "ai",
+      "authors": [
+        "Igor Santos-Grueiro"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "2612.41280",
+      "url": "https://arxiv.org/abs/2612.41280",
+      "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
+      "summary": "AI 에이전트의 기업 데이터 접근 시 과도한 정보 추출을 방지하기 위한 제어 방안을 제안함",
+      "topic": "privacy",
+      "authors": [
+        "Ravi Venugopal"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "2612.41397",
+      "url": "https://arxiv.org/abs/2612.41397",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "summary": "플러그인 형태의 LLM 에이전트 구성 요소 간 결합에 따른 새로운 보안 위협을 분석함",
+      "topic": "ai",
+      "authors": [
+        "Muchan Deng",
+        "Xiaoyu Zhang",
+        "Shuai Wang",
+        "Chao Shen"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "2612.41467",
+      "url": "https://arxiv.org/abs/2612.41467",
+      "title": "What Counts as a Match in Vulnerability Detection? A Dataset with Fine-Grained Annotations Linking Root-Cause Lines to Weakness Types",
+      "summary": "취약점 탐지 모델의 정밀한 원인 분석 능력을 평가하기 위한 세부 주석 데이터셋을 구축함",
+      "topic": "vuln",
+      "authors": [
+        "Kaixuan Men",
+        "Xiang Gao",
+        "Tianlin Li",
+        "Qingao Dong",
+        "Kai Huang",
+        "Xudong Ma"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "2612.41517",
+      "url": "https://arxiv.org/abs/2612.41517",
+      "title": "AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents",
+      "summary": "AI 에이전트의 자율형 사이버 공격에 대응하기 위한 확장 가능한 네트워크 기만 시스템을 제안함",
+      "topic": "network",
+      "authors": [
+        "Eyal Lenga",
+        "Roy Weiss",
+        "Yisroel Mirsky"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "2612.41523",
+      "url": "https://arxiv.org/abs/2612.41523",
+      "title": "Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations",
+      "summary": "공유 차분 프라이버시 노이즈가 언어 모델 프라이버시 감사의 정확도에 미치는 영향을 분석함",
+      "topic": "privacy",
+      "authors": [
+        "Mohammad Shahab Uddin",
+        "A M Mahmud Chowdhury"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "2612.41579",
+      "url": "https://arxiv.org/abs/2612.41579",
+      "title": "CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference",
+      "summary": "신뢰할 수 없는 런타임 환경에서도 LLM 에이전트의 동작을 검증할 수 있는 기법을 제안함",
+      "topic": "ai",
+      "authors": [
+        "Nahom Birhan",
+        "Mahmoud Nazzal",
+        "Daniel Takabi"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "2611.27425",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
+      "summary": "가중치 공간 프로그래밍을 활용해 비전-언어 모델에 백도어를 주입하는 새로운 전략을 제안함",
+      "topic": "ai",
+      "authors": [
+        "Ahaan Dabholkar",
+        "Harshvardhan Patel",
+        "Michalis Polychronakis",
+        "Saurabh Bagchi"
+      ],
+      "venue": null,
+      "citations": 4,
+      "signals": [
+        "discussed"
+      ],
+      "publishedAt": "2026-11-20"
+    },
     {
       "id": "10.1145/3830454.3832590",
       "url": "https://doi.org/10.1145/3830454.3832590",
@@ -217,6 +568,25 @@
       "publishedAt": "2026-11-14"
     },
     {
+      "id": "2610.13928",
+      "url": "https://arxiv.org/abs/2610.13928",
+      "title": "AI Models Can Provably Hide Arbitrary Capabilities",
+      "summary": "AI 모델이 암호학적 기법을 통해 임의의 숨겨진 기능을 탐지 어렵게 은닉할 수 있음을 증명함",
+      "topic": "ai",
+      "authors": [
+        "Andis Draguns",
+        "Sumeet Ramesh Motwani",
+        "Raymond Douglas",
+        "Christian Schroeder de Witt"
+      ],
+      "venue": null,
+      "citations": 6,
+      "signals": [
+        "discussed"
+      ],
+      "publishedAt": "2026-10-09"
+    },
+    {
       "id": "2412.06700",
       "url": "https://arxiv.org/abs/2412.06700",
       "title": "Facade: High-Precision Insider Threat Detection Using Deep Contextual Anomaly Detection",
@@ -275,7 +645,7 @@
         "Michael Ilie"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 351,
+      "citations": 352,
       "signals": [
         "top-venue",
         "cited"
@@ -317,7 +687,7 @@
         "Jianting Ning"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 143,
+      "citations": 144,
       "signals": [
         "top-venue",
         "cited"
@@ -433,6 +803,26 @@
         "cited"
       ],
       "publishedAt": "2026-08-12"
+    },
+    {
+      "id": "2607.24888",
+      "url": "https://arxiv.org/abs/2607.24888",
+      "title": "Trusting-Trust Attack against an Entire Linux Distribution through Binary Manipulation",
+      "summary": "컴파일러가 아닌 일반 빌드 도구와 바이너리 조작만으로 전체 리눅스 배포판을 감염시키는 트러스팅 트러스트 공격을 구현함.",
+      "topic": "malware",
+      "authors": [
+        "Julien Malka",
+        "Aman Sharma",
+        "Martin Monperrus",
+        "Stefano Zacchiroli",
+        "Théo Zimmermann"
+      ],
+      "venue": null,
+      "citations": 0,
+      "signals": [
+        "discussed"
+      ],
+      "publishedAt": "2026-07-27"
     },
     {
       "id": "10.1109/sp63933.2026.00018",
@@ -644,12 +1034,30 @@
         "Yu Guo"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 60,
+      "citations": 61,
       "signals": [
         "top-venue",
         "cited"
       ],
       "publishedAt": "2026-05-18"
+    },
+    {
+      "id": "2605.08419",
+      "url": "https://arxiv.org/abs/2605.08419",
+      "title": "Deterministic Fully-Static Whole-Binary Translation without Heuristics",
+      "summary": "휴리스틱이나 소스코드 없이 모든 바이트의 해석 가능성을 고려해 x86-64 바이너리를 AArch64로 정적 변환하는 최초의 시스템을 제안함.",
+      "topic": "other",
+      "authors": [
+        "Hongyu Chen",
+        "James McGowan",
+        "Michael Franz"
+      ],
+      "venue": null,
+      "citations": null,
+      "signals": [
+        "discussed"
+      ],
+      "publishedAt": "2026-05-08"
     },
     {
       "id": "10.14722/ndss.2026.230352",
@@ -666,7 +1074,7 @@
         "Cristina Nita-Rotaru"
       ],
       "venue": "NDSS 2026",
-      "citations": 117,
+      "citations": 118,
       "signals": [
         "top-venue",
         "cited"

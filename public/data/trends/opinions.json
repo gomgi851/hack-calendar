@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-28T09:14:15+09:00",
+  "updatedAt": "2026-12-29T12:13:02+09:00",
   "items": [
+    {
+      "id": "7cf33e882419ffef1503",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148289",
+      "title": "[특별기고] AI 해킹 시대, 시스템이 멈춰도 국민의 일상은 지켜야 한다",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T17:02:31+09:00"
+    },
+    {
+      "id": "b26f14124285353867e1",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210554",
+      "title": "[전문가 칼럼] AI는 공격을 싸게 만들었다...안전한 소프트웨어는 공격을 다시 비싸게 만들 수 있다",
+      "titleKo": null,
+      "author": null,
+      "publisher": "데일리시큐",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2026-12-28T16:53:50+09:00"
+    },
+    {
+      "id": "5b0a63b9778fec85ac60",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148269",
+      "title": "[한국정보공학기술사 보안을 論하다–54] 속도를 줄이지 않는 보안: 멈추는 법이 아니라 방향을 트는 법을 배우다",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2026-12-28T14:55:55+09:00"
+    },
     {
       "id": "caaac288352487c8a15e",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210532",
@@ -198,17 +231,6 @@
       "region": "kr",
       "topic": "other",
       "publishedAt": "2026-12-09T10:29:59+09:00"
-    },
-    {
-      "id": "c97988958c928f7355e3",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147786",
-      "title": "[한국정보보호학회 칼럼] ‘지금 수확해 나중에 해독’하는 양자 위협... 국가 연구망·데이터 전환 시급하다",
-      "titleKo": null,
-      "author": null,
-      "publisher": "보안뉴스",
-      "region": "kr",
-      "topic": "crypto",
-      "publishedAt": "2026-12-04T15:53:00+09:00"
     },
     {
       "id": "f5b54c566e91fcde9bdc",
