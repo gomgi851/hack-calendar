@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T05:19:10+09:00",
+  "updatedAt": "2026-12-31T05:24:05+09:00",
   "items": [
+    {
+      "id": "e5832f0cfed3e18b1165",
+      "title": "이공계 취업교육 플랫폼 ‘렛유인’ 해킹…회원관리 기능 접근통제 미흡으로 개인정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210611",
+      "publishedAt": "2026-12-31T04:55:37+09:00",
+      "category": null
+    },
     {
       "id": "734d9d252f8356f1a6ff",
       "title": "복지수당 밀리고 출생신고 막혔다, 지구촌 연말 ‘해킹 쇼크’",
@@ -88,6 +96,14 @@
       "url": "https://www.techm.kr/news/articleView.html?idxno=158796",
       "publishedAt": "2026-12-30T15:11:28+09:00",
       "category": "finance"
+    },
+    {
+      "id": "2ee895b7f9931821fabd",
+      "title": "골프 전문 플랫폼 골마켓 해킹…회원 아이디·비밀번호 등 개인정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210603",
+      "publishedAt": "2026-12-30T14:32:34+09:00",
+      "category": null
     },
     {
       "id": "b84113bdb768456b376e",
@@ -202,14 +218,6 @@
       "category": "other"
     },
     {
-      "id": "ebdad9d2bafc5cac598b",
-      "title": "네오위즈 '피망' 회원번호·연계정보 등 유출…5만7천명 규모(종합)",
-      "publisher": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230032151017",
-      "publishedAt": "2026-12-30T09:42:26+09:00",
-      "category": null
-    },
-    {
       "id": "a6f47b497c82be600c81",
       "title": "[카드뉴스] \"이력서 본문도 안 열었는데 털렸다\"… 이수시스템 해킹으로 드러난 '파일명'의 함정",
       "publisher": "보안뉴스",
@@ -274,6 +282,14 @@
       "category": null
     },
     {
+      "id": "2ecba13de068a9a9249a",
+      "title": "동원·오뚜기 이어 매일유업·팔도까지…유통가 덮친 '공급망 해킹' 공포",
+      "publisher": "테크M",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158756",
+      "publishedAt": "2026-12-29T18:32:05+09:00",
+      "category": null
+    },
+    {
       "id": "db94b1a08ab321643c70",
       "title": "매일유업·팔도까지 콜센터 해킹 피해…식품 업계 개인정보 '줄줄이' 유출",
       "publisher": "뉴스저널리즘",
@@ -288,6 +304,14 @@
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210587",
       "publishedAt": "2026-12-29T18:20:11+09:00",
       "category": null
+    },
+    {
+      "id": "57da4bbf97c9f363cd03",
+      "title": "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148333",
+      "publishedAt": "2026-12-29T18:04:18+09:00",
+      "category": "other"
     },
     {
       "id": "83730290855b7820323c",
@@ -424,6 +448,14 @@
       "url": "https://www.boannews.com/news/articleView.html?idxno=148320",
       "publishedAt": "2026-12-29T15:15:29+09:00",
       "category": "other"
+    },
+    {
+      "id": "eb57279d0c64e7d094e1",
+      "title": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148318",
+      "publishedAt": "2026-12-29T15:06:55+09:00",
+      "category": "commerce"
     },
     {
       "id": "8edd117d0772600eefa7",

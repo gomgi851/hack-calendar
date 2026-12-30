@@ -1,6 +1,1135 @@
 {
-  "updatedAt": "2026-12-30T20:19:11.568Z",
+  "updatedAt": "2026-12-30T20:24:58.629Z",
   "items": {
+    "2026-12-30-letuin": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [],
+      "playbooks": [
+        "general-intrusion",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-12-04-greatbooks",
+        "2026-09-20-mkyu",
+        "2026-12-25-liveklass"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-04-greatbooks",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-09-20-mkyu",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-25-liveklass",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-30-sne": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 계좌·카드·금융정보"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "supply-chain-vendor"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-11-13-douzone-147248-45",
+        "2026-12-07-sejongfood",
+        "2026-12-08-meatbox"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-13-douzone-147248-45",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-07-sejongfood",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-08-meatbox",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-30-hana-indonesia": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-loss-1b"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [
+        "확인 규모: 14억 원",
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "finance-gov-strict",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-12-10-samsung-vdi",
+        "2026-04-06-changeok-tteok",
+        "2026-11-27-jeonbuk-bank"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-10-samsung-vdi",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-04-06-changeok-tteok",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-27-jeonbuk-bank",
+          "why": "같은 분야"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-30-metaencryptor": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware",
+        "claimed-cap"
+      ],
+      "vector": "랜섬웨어·다크웹 유출 주장",
+      "facts": [
+        "공격자 주장 단계(기관 공식 미확인)"
+      ],
+      "playbooks": [
+        "ransomware-extortion",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-6d02f7b63d9e",
+        "kisa-7c432c240e04"
+      ],
+      "similar": [
+        "2026-11-07-case-209379-1",
+        "2026-11-07-case-209379-3",
+        "2026-11-07-case-209379-4"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-07-case-209379-1",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-07-case-209379-3",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-07-case-209379-4",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-riss": {
+      "severity": "caution",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "암호화 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-12372ce7ba0c"
+      ],
+      "similar": [
+        "2026-12-19-archaeology",
+        "2026-12-04-greatbooks",
+        "2026-11-25-ds209732"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-19-archaeology",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-04-greatbooks",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-25-ds209732",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-hikorea": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-scale-10k"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [
+        "확인 규모: 38.6만 건"
+      ],
+      "playbooks": [
+        "finance-gov-strict",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-90165b8bb5f3"
+      ],
+      "similar": [
+        "2026-12-14-k-eta",
+        "2026-11-28-epost",
+        "2026-09-07-hwahae"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-14-k-eta",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-28-epost",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-09-07-hwahae",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-kg-steel": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [
+        "민감정보 유출: 주민등록번호, 계좌·카드·금융정보, 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "supply-chain-vendor",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-fd3a47d657d9"
+      ],
+      "similar": [
+        "2026-12-14-nowsnet",
+        "2026-12-14-shinbo",
+        "2026-09-01-sk-innovation"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-14-nowsnet",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-14-shinbo",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-09-01-sk-innovation",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-pmang": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k",
+        "negated-info"
+      ],
+      "vector": "클라우드·DB 권한/설정 침해",
+      "facts": [
+        "확인 규모: 5.7만 명",
+        "미포함 확인: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "cloud-db-misconfig",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348",
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-12-02-ncdinos",
+        "2026-12-02-opsnow",
+        "2026-12-08-payco"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-02-ncdinos",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-02-opsnow",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-08-payco",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-toss-securities": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-account-card"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "확인 규모: 997명",
+        "민감정보 유출: 계좌·카드·금융정보"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "finance-gov-strict"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348",
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-12-27-toss",
+        "2026-12-28-kyobo-sec",
+        "2026-11-07-mirae-sec"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-27-toss",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-28-kyobo-sec",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-07-mirae-sec",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-glowpick-scrape": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 8.4만 명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "supply-chain-vendor"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-12-24-glowpick",
+        "2026-12-16-viver",
+        "2026-12-01-nh-sec"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-24-glowpick",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-16-viver",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-01-nh-sec",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-id-hospital": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 의료·진료정보"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "supply-chain-vendor"
+      ],
+      "advisories": [
+        "kisa-d7af77b04d4d",
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-08-26-daehang-hospital",
+        "2026-05-21-wonjin-plastic",
+        "2026-11-28-ds209823"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-08-26-daehang-hospital",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-05-21-wonjin-plastic",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-28-ds209823",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-golmarket": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "암호화 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "credential-stuffing"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-12-22-macance",
+        "2026-12-04-greatbooks",
+        "2026-10-08-bn146281"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-22-macance",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-04-greatbooks",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-10-08-bn146281",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-retailtech": {
+      "severity": "major",
+      "category": "other",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransom-down"
+      ],
+      "vector": "랜섬웨어·시스템 마비",
+      "facts": [
+        "서비스·업무 중단 또는 긴급 차단 확인",
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "ransomware-outage",
+        "network-vpn-edge"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-17-gwangan",
+        "2025-01-06-hitejinro",
+        "2026-12-14-nowsnet"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-17-gwangan",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2025-01-06-hitejinro",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-14-nowsnet",
+          "why": "같은 분야"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-hotseasoner": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "intrusion",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 주민등록번호, 계좌·카드·금융정보, 비밀번호·인증서",
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "ransomware-extortion"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-12372ce7ba0c"
+      ],
+      "similar": [
+        "2026-10-22-metree",
+        "2026-12-22-matong",
+        "2026-12-08-jumpo"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-10-22-metree",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2026-12-22-matong",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2026-12-08-jumpo",
+          "why": "같은 분야"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-apr": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "intrusion",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 의료·진료정보, 비밀번호·인증서",
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "general-intrusion"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-04-06-changeok-tteok",
+        "2026-12-04-nate",
+        "2026-12-28-elandmall"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-04-06-changeok-tteok",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-04-nate",
+          "why": "유사 침해 패턴"
+        },
+        {
+          "id": "2026-12-28-elandmall",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-ottogi": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [
+        "확인 규모: 1,621건"
+      ],
+      "playbooks": [
+        "supply-chain-vendor",
+        "network-vpn-edge"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-29-maeil",
+        "2026-12-28-dongwon",
+        "2026-12-29-wadiz"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-29-maeil",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-28-dongwon",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-wadiz",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-maeil": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [
+        "확인 규모: 1,711건"
+      ],
+      "playbooks": [
+        "supply-chain-vendor",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-28-dongwon",
+        "2026-12-29-ottogi",
+        "2026-12-29-wadiz"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-28-dongwon",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-ottogi",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-wadiz",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-paldo": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [
+        "확인 규모: 225명"
+      ],
+      "playbooks": [
+        "supply-chain-vendor",
+        "general-intrusion"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-29-wadiz",
+        "2026-12-29-maeil",
+        "2026-12-29-ottogi"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-29-wadiz",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-maeil",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-ottogi",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-samyang-call": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [],
+      "playbooks": [
+        "supply-chain-vendor",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-12-29-wadiz",
+        "2026-12-29-ottogi",
+        "2026-12-29-paldo"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-29-wadiz",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-ottogi",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-paldo",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-29-wadiz": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [],
+      "playbooks": [
+        "supply-chain-vendor",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-29-ottogi",
+        "2026-12-29-maeil",
+        "2026-12-29-paldo"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-29-ottogi",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-maeil",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-paldo",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-28-matrixcloud": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "vector": "클라우드·DB 권한/설정 침해",
+      "facts": [
+        "확인 규모: 2.4만 건"
+      ],
+      "playbooks": [
+        "cloud-db-misconfig",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-6ba3c58750b2",
+        "kisa-3904075d8711"
+      ],
+      "similar": [
+        "2026-12-29-maeil",
+        "2026-12-29-ottogi",
+        "2026-12-28-dongwon"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-29-maeil",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-29-ottogi",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-28-dongwon",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-28-dongwon": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [
+        "확인 규모: 5,168건"
+      ],
+      "playbooks": [
+        "supply-chain-vendor",
+        "network-vpn-edge"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-29-maeil",
+        "2026-12-29-ottogi",
+        "2026-12-29-paldo"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-29-maeil",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-ottogi",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-paldo",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-28-kma": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 14만 명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-12372ce7ba0c",
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-11-06-kdha",
+        "2026-08-26-daehang-hospital",
+        "2026-12-25-medistaff"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-06-kdha",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-08-26-daehang-hospital",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-25-medistaff",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-28-cu-school": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 4.8만 명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "network-vpn-edge"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-23-watcha",
+        "2026-11-23-kurly",
+        "2026-12-11-kia-shop"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-23-watcha",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-23-kurly",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-11-kia-shop",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-28-kyobo-sec": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "확인 규모: 992명",
+        "민감정보 유출: 주민등록번호"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "finance-gov-strict"
+      ],
+      "advisories": [
+        "kisa-12372ce7ba0c"
+      ],
+      "similar": [
+        "2026-12-29-toss-securities",
+        "2026-11-07-mirae-sec",
+        "2026-12-01-nh-sec"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-29-toss-securities",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-07-mirae-sec",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-01-nh-sec",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-28-gc-biopharma": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "ransomware",
+      "reasons": [
+        "general-ransomware"
+      ],
+      "vector": "랜섬웨어 침해",
+      "facts": [],
+      "playbooks": [
+        "ransomware-outage",
+        "ransomware-extortion"
+      ],
+      "advisories": [
+        "kisa-01f20aee3495",
+        "kisa-2702154cdc63"
+      ],
+      "similar": [
+        "2026-11-06-woosung",
+        "2026-11-07-case-209379-1",
+        "2026-04-09-kukje-pharm"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-06-woosung",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-07-case-209379-1",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-04-09-kukje-pharm",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-28-elandmall": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "서버·내부망 침입",
+      "facts": [
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-12372ce7ba0c"
+      ],
+      "similar": [
+        "2026-10-22-metree",
+        "2026-12-29-apr",
+        "2026-12-22-inix"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-10-22-metree",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2026-12-29-apr",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-22-inix",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-28-friendli": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain",
+        "negated-info"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "미포함 확인: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "credential-stuffing"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-11-14-dooray",
+        "2026-12-24-gist",
+        "2026-09-14-resume9"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-14-dooray",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-24-gist",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-09-14-resume9",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-28-lgcns-support": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-48af1e162579"
+      ],
+      "similar": [
+        "2026-12-07-lgcns",
+        "2026-12-14-nowsnet",
+        "2026-11-26-ds209785"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-07-lgcns",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2026-12-14-nowsnet",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-26-ds209785",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
     "2026-12-27-fleetune": {
       "severity": "minor",
       "category": "other",
@@ -70,6 +1199,437 @@
         {
           "id": "2026-12-24-twc",
           "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-twosome": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [
+        "민감정보 유출: 주민등록번호"
+      ],
+      "playbooks": [
+        "supply-chain-vendor",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2025-04-23-ks-job",
+        "2026-11-08-dear-u",
+        "2026-12-29-wadiz"
+      ],
+      "similarMeta": [
+        {
+          "id": "2025-04-23-ks-job",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-08-dear-u",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-wadiz",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-toss": {
+      "severity": "major",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-password-cert"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "확인 규모: 4,507명",
+        "민감정보 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "finance-gov-strict"
+      ],
+      "advisories": [
+        "kisa-03f1968fe4be",
+        "kisa-fd3a47d657d9"
+      ],
+      "similar": [
+        "2026-12-29-toss-securities",
+        "2026-11-13-socar",
+        "2026-09-28-bok"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-29-toss-securities",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-13-socar",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-09-28-bok",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-kakao-cloud": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "클라우드·DB 권한/설정 침해",
+      "facts": [
+        "민감정보 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "cloud-db-misconfig",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-11-24-ds209769",
+        "2026-12-27-zikida",
+        "2026-12-23-rebellions"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-24-ds209769",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-27-zikida",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-23-rebellions",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-orion": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [
+        "확인 규모: 2,440건",
+        "민감정보 유출: 주민등록번호, 여권번호, 계좌·카드·금융정보"
+      ],
+      "playbooks": [
+        "supply-chain-vendor",
+        "sensitive-pii-leak"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-10-10-socar-api",
+        "2026-09-07-hwahae",
+        "2026-12-11-globalga"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-10-10-socar-api",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-09-07-hwahae",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-11-globalga",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-misomall": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "암호화 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "sensitive-pii-leak"
+      ],
+      "advisories": [
+        "kisa-12372ce7ba0c"
+      ],
+      "similar": [
+        "2026-12-14-onlinepharm",
+        "2026-12-25-medistaff",
+        "2026-11-28-ds209823"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-14-onlinepharm",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-25-medistaff",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-28-ds209823",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-foodcare": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-12372ce7ba0c",
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-12-27-fleetune",
+        "2026-12-08-meatbox",
+        "2026-12-02-torder"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-27-fleetune",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-08-meatbox",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-02-torder",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-skylabs": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "확인 규모: 343건",
+        "민감정보 유출: 의료·진료정보"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-10-31-bn146908",
+        "2026-12-18-myongji-hospital",
+        "2026-12-14-onlinepharm"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-10-31-bn146908",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-18-myongji-hospital",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-14-onlinepharm",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-advantech-kr": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [],
+      "playbooks": [
+        "general-intrusion",
+        "supply-chain-vendor"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-fd3a47d657d9"
+      ],
+      "similar": [
+        "2026-12-22-ardian",
+        "2026-12-18-rolex",
+        "2026-12-22-ikea"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-22-ardian",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-18-rolex",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-22-ikea",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-prop": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [],
+      "playbooks": [
+        "general-intrusion",
+        "ransomware-extortion"
+      ],
+      "advisories": [
+        "kisa-03f1968fe4be",
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-12-24-hilokal",
+        "2026-12-29-kg-steel",
+        "2025-04-23-ks-job"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-24-hilokal",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-kg-steel",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2025-04-23-ks-job",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-27-smilegate-am": {
+      "severity": "caution",
+      "category": "finance",
+      "attack": "leak",
+      "reasons": [
+        "strict-small-leak"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [
+        "확인 규모: 21명"
+      ],
+      "playbooks": [
+        "finance-gov-strict",
+        "crypto-theft"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-12-16-smilegate",
+        "2026-11-30-kofia",
+        "2025-09-21-asset-managers"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-16-smilegate",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-30-kofia",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2025-09-21-asset-managers",
+          "why": "같은 분야"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-26-giftcoin": {
+      "severity": "caution",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-10-29-sk-planet",
+        "2026-12-01-publog",
+        "2026-11-14-yellow-umbrella"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-10-29-sk-planet",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-01-publog",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-14-yellow-umbrella",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -314,6 +1874,123 @@
         {
           "id": "2026-09-23-boryung-cordblood",
           "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-25-medistaff": {
+      "severity": "caution",
+      "category": "medical",
+      "attack": "leak",
+      "reasons": [
+        "general-scale-10k"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "확인 규모: 6.5만 명",
+        "민감정보 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "ransomware-outage"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-12-03-airs",
+        "2026-12-27-misomall",
+        "2026-12-28-kma"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-03-airs",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-27-misomall",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-28-kma",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-25-mu-online": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain",
+        "negated-info"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "미포함 확인: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "credential-stuffing"
+      ],
+      "advisories": [
+        "kisa-d7af77b04d4d"
+      ],
+      "similar": [
+        "2026-12-23-rebellions",
+        "2026-12-18-mumonarch",
+        "2026-12-08-meatbox"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-23-rebellions",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-18-mumonarch",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-08-meatbox",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-25-fisheries": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "서버·내부망 침입",
+      "facts": [
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "network-vpn-edge"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-11-25-ds209732",
+        "2026-12-24-tmaxsoft",
+        "2026-12-21-hankyung"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-25-ds209732",
+          "why": "유사 침해 패턴"
+        },
+        {
+          "id": "2026-12-24-tmaxsoft",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-21-hankyung",
+          "why": "같은 분야"
         }
       ],
       "by": "gemini-decision-2"
@@ -596,27 +2273,27 @@
       "by": "gemini-decision-2"
     },
     "2026-12-24-knet": {
-      "severity": "caution",
+      "severity": "major",
       "category": "finance",
       "attack": "leak",
       "reasons": [
-        "strict-encrypted",
-        "strict-default-caution",
-        "negated-info"
+        "strict-scale-10k",
+        "encrypted-info"
       ],
       "vector": "금융·공공기관 침해",
       "facts": [
+        "확인 규모: 35.5만 건",
         "암호화 유출: 계좌·카드·금융정보",
         "서비스·업무 중단 또는 긴급 차단 확인",
         "미포함 확인: 의료·진료정보"
       ],
       "playbooks": [
         "finance-gov-strict",
-        "sensitive-pii-leak"
+        "ransomware-outage"
       ],
       "advisories": [
         "kisa-ad0d96b7ca44",
-        "kisa-90165b8bb5f3"
+        "kisa-03f1968fe4be"
       ],
       "similar": [
         "2026-12-24-snuh",
@@ -805,25 +2482,25 @@
       "category": "education",
       "attack": "ransomware",
       "reasons": [
-        "general-ransom-down"
+        "general-scale-1m"
       ],
       "vector": "랜섬웨어·시스템 마비",
       "facts": [
-        "서비스·업무 중단 또는 긴급 차단 확인",
-        "피해 범위·경위 조사 중"
+        "확인 규모: 361만 건",
+        "서비스·업무 중단 또는 긴급 차단 확인"
       ],
       "playbooks": [
         "ransomware-outage",
         "network-vpn-edge"
       ],
       "advisories": [
-        "kev-cve-2026-142748",
-        "kisa-01f20aee3495"
+        "kisa-7c432c240e04",
+        "kisa-30582b1c5b25"
       ],
       "similar": [
         "2025-12-28-inha",
         "2026-10-22-yonsei",
-        "2026-12-06-lg-ensol"
+        "2026-08-06-eduspa-dragonforce"
       ],
       "similarMeta": [
         {
@@ -835,8 +2512,8 @@
           "why": "같은 분야"
         },
         {
-          "id": "2026-12-06-lg-ensol",
-          "why": "같은 공격 유형"
+          "id": "2026-08-06-eduspa-dragonforce",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -1034,6 +2711,126 @@
         {
           "id": "2026-09-23-seolhaeone",
           "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-24-jainwon": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "암호화 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "sensitive-pii-leak"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-90165b8bb5f3"
+      ],
+      "similar": [
+        "2026-03-30-businesspeople",
+        "2026-09-18-ninehire",
+        "2026-12-19-kuru"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-03-30-businesspeople",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-09-18-ninehire",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-19-kuru",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-24-samsung-ds": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [
+        "확인 규모: 1,625건",
+        "민감정보 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "supply-chain-vendor",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348"
+      ],
+      "similar": [
+        "2026-12-28-matrixcloud",
+        "2025-12-29-korean-air-staff",
+        "2026-10-23-korean-air-pnr"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-28-matrixcloud",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2025-12-29-korean-air-staff",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-10-23-korean-air-pnr",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-24-tmaxsoft": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "intrusion",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "vector": "서버·내부망 침입",
+      "facts": [
+        "암호화 유출: 비밀번호·인증서",
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-23-tmax",
+        "2026-10-18-smart-a10",
+        "2026-12-22-matong"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-23-tmax",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2026-10-18-smart-a10",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-22-matong",
+          "why": "유사 침해 패턴"
         }
       ],
       "by": "gemini-decision-2"
@@ -1872,6 +3669,43 @@
         },
         {
           "id": "2026-09-09-tosspayments",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-22-typica": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 2,101건"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "crypto-theft"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-29-ottogi",
+        "2026-11-14-bunjang",
+        "2026-12-29-maeil"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-29-ottogi",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-14-bunjang",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-29-maeil",
           "why": "같은 분야·공격"
         }
       ],
@@ -3775,6 +5609,45 @@
       ],
       "by": "gemini-decision-2"
     },
+    "2026-12-18-stay-management": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "intrusion",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "서버·내부망 침입",
+      "facts": [
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-12-22-inix",
+        "2026-11-15-ds209523",
+        "2026-12-05-haevichi"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-22-inix",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-15-ds209523",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-05-haevichi",
+          "why": "같은 분야"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
     "2026-12-17-fanbox": {
       "severity": "caution",
       "category": "commerce",
@@ -4314,21 +6187,21 @@
         "kisa-78b3e2a2c348"
       ],
       "similar": [
+        "2026-11-18-ds209626",
         "2026-10-03-bn146196",
-        "2026-12-09-kdu-student",
-        "2026-11-18-ds209626"
+        "2026-12-17-mypool"
       ],
       "similarMeta": [
+        {
+          "id": "2026-11-18-ds209626",
+          "why": "같은 분야·공격"
+        },
         {
           "id": "2026-10-03-bn146196",
           "why": "같은 분야·공격"
         },
         {
-          "id": "2026-12-09-kdu-student",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-11-18-ds209626",
+          "id": "2026-12-17-mypool",
           "why": "같은 분야·공격"
         }
       ],
@@ -5889,6 +7762,43 @@
       ],
       "by": "gemini-decision-2"
     },
+    "2026-12-11-kyowon-wells": {
+      "severity": "minor",
+      "category": "commerce",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "공급망·협력사·외주 경유",
+      "facts": [
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "supply-chain-vendor",
+        "network-vpn-edge"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-11-14-bunjang",
+        "2026-12-04-nate",
+        "2026-11-26-ds209785"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-14-bunjang",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-04-nate",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-11-26-ds209785",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
     "2026-12-10-court": {
       "severity": "caution",
       "category": "government",
@@ -6273,6 +8183,43 @@
         {
           "id": "2026-12-11-kia-shop",
           "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-10-isu-system": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [],
+      "playbooks": [
+        "general-intrusion",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-fd3a47d657d9"
+      ],
+      "similar": [
+        "2026-12-04-segye",
+        "2026-11-02-hybe",
+        "2026-12-12-nestle"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-04-segye",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-02-hybe",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-12-nestle",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -7707,6 +9654,45 @@
       ],
       "by": "gemini-decision-2"
     },
+    "2026-12-07-seoul-tram": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "intrusion",
+      "reasons": [
+        "general-sensitive",
+        "encrypted-info"
+      ],
+      "vector": "서버·내부망 침입",
+      "facts": [
+        "암호화 유출: 비밀번호·인증서",
+        "피해 범위·경위 조사 중"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "web-sqli-webshell"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-10-18-smart-a10",
+        "2026-12-18-stay-management",
+        "2026-12-22-inix"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-10-18-smart-a10",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-18-stay-management",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-22-inix",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
     "2026-12-06-lg-ensol": {
       "severity": "major",
       "category": "other",
@@ -8569,6 +10555,43 @@
         {
           "id": "2026-03-12-intuitive-surgical",
           "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "2026-12-04-save-children": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-unknown-plain"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [],
+      "playbooks": [
+        "general-intrusion",
+        "cloud-db-misconfig"
+      ],
+      "advisories": [
+        "kisa-554ae6d2a971"
+      ],
+      "similar": [
+        "2026-06-29-kfia",
+        "2026-12-04-greatbooks",
+        "2026-12-30-letuin"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-06-29-kfia",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-04-greatbooks",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-30-letuin",
+          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
@@ -13759,38 +15782,37 @@
       "attack": "leak",
       "reasons": [
         "strict-scale-10k",
-        "strict-rrn"
+        "strict-rrn",
+        "strict-medical"
       ],
       "vector": "민감정보 포함 유출",
       "facts": [
         "확인 규모: 36.2만 명",
-        "민감정보 유출: 주민등록번호",
-        "피해 범위·경위 조사 중"
+        "민감정보 유출: 주민등록번호, 여권번호, 의료·진료정보"
       ],
       "playbooks": [
         "sensitive-pii-leak",
         "finance-gov-strict"
       ],
       "advisories": [
-        "kisa-ad0d96b7ca44",
-        "kisa-78b3e2a2c348"
+        "kisa-ad0d96b7ca44"
       ],
       "similar": [
-        "2026-12-11-globalga",
-        "2026-11-05-ds209351",
-        "2026-12-03-simon"
+        "2026-12-27-orion",
+        "2026-09-29-mouda",
+        "2026-11-03-ds209277"
       ],
       "similarMeta": [
         {
-          "id": "2026-12-11-globalga",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-11-05-ds209351",
+          "id": "2026-12-27-orion",
           "why": "같은 공격 유형"
         },
         {
-          "id": "2026-12-03-simon",
+          "id": "2026-09-29-mouda",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-03-ds209277",
           "why": "같은 분야·공격"
         }
       ],
@@ -30633,6 +32655,46 @@
       ],
       "by": "gemini-decision-2"
     },
+    "2ee895b7f9931821fabd": {
+      "severity": "caution",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-sensitive"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 비밀번호·인증서"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "general-intrusion"
+      ],
+      "advisories": [
+        "kisa-78b3e2a2c348",
+        "kisa-d8398868b630"
+      ],
+      "similar": [
+        "2026-12-29-golmarket",
+        "2026-04-18-leeandlee-cc",
+        "2026-07-30-cheonryong-cc"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-29-golmarket",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-04-18-leeandlee-cc",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-07-30-cheonryong-cc",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
     "b84113bdb768456b376e": {
       "severity": "caution",
       "category": "finance",
@@ -30984,46 +33046,6 @@
         {
           "id": "2026-10-02-busan-bank",
           "why": "같은 분야·공격"
-        }
-      ],
-      "by": "gemini-decision-2"
-    },
-    "ebdad9d2bafc5cac598b": {
-      "severity": "caution",
-      "category": "other",
-      "attack": "leak",
-      "reasons": [
-        "general-scale-10k"
-      ],
-      "vector": "외부 침입·정보 유출",
-      "facts": [
-        "확인 규모: 5.7만 명"
-      ],
-      "playbooks": [
-        "general-intrusion",
-        "sensitive-pii-leak"
-      ],
-      "advisories": [
-        "kisa-03f1968fe4be",
-        "kisa-972f1da1123d"
-      ],
-      "similar": [
-        "2026-10-21-nolbal",
-        "2026-12-12-pulmuone",
-        "2026-12-05-freet"
-      ],
-      "similarMeta": [
-        {
-          "id": "2026-10-21-nolbal",
-          "why": "같은 공격 유형"
-        },
-        {
-          "id": "2026-12-12-pulmuone",
-          "why": "같은 공격 유형"
-        },
-        {
-          "id": "2026-12-05-freet",
-          "why": "같은 공격 유형"
         }
       ],
       "by": "gemini-decision-2"
