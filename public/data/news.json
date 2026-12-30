@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-30T11:45:02+09:00",
+  "updatedAt": "2026-12-30T20:56:50+09:00",
   "items": [
+    {
+      "id": "f45812c0c2e3ac077de0",
+      "title": "티빙, 연계정보 유출로 과태료 1125만원…\"1년 넘게 안전조치 안 해\"",
+      "publisher": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=05077446645683768",
+      "publishedAt": "2026-12-30T18:21:22+09:00",
+      "category": null
+    },
+    {
+      "id": "276eaf35643c24167a01",
+      "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230166300002",
+      "publishedAt": "2026-12-30T18:08:00+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "6851d999811899ffb230",
+      "title": "연계정보 1323만건 유출⋯방미통위, 티빙에 과태료 1125만원",
+      "publisher": "아이뉴스24",
+      "url": "https://www.inews24.com/view/9993643",
+      "publishedAt": "2026-12-30T18:01:07+09:00",
+      "category": null
+    },
+    {
+      "id": "d52b1907bc61a25a0d14",
+      "title": "비텐서, 520억원 규모 TAO 이동⋯해킹 의혹에 거래소 4곳 입출금 중단",
+      "publisher": "블록미디어",
+      "url": "https://www.blockmedia.co.kr/archives/1185210?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-30T17:30:23+09:00",
+      "category": null
+    },
+    {
+      "id": "a0b3feb5b61452614e6c",
+      "title": "성탄절 새벽 주정부 뚫려 주민정보 샜다…美와이오밍, 주방위군 투입",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261230_0003929854",
+      "publishedAt": "2026-12-30T16:38:17+09:00",
+      "category": "government"
+    },
+    {
+      "id": "edd42e14034c376f7147",
+      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148367",
+      "publishedAt": "2026-12-30T16:30:41+09:00",
+      "category": null
+    },
+    {
+      "id": "d4b02b81873b10b1ba5c",
+      "title": "연쇄 민간 클라우드 기업 해킹, 고객사 피해 줄이려면",
+      "publisher": "바이라인네트워크",
+      "url": "https://byline.network/2026/12/30-663/",
+      "publishedAt": "2026-12-30T15:58:42+09:00",
+      "category": "other"
+    },
+    {
+      "id": "0ccd1ff900190fbfa30e",
+      "title": "토스, '4507명 개인정보 유출' 美 보안업체와 계약 해지 검토",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612300922510712",
+      "publishedAt": "2026-12-30T15:45:12+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "156abcf0ba5cc5f7fe09",
+      "title": "미니맥스, AI 모의 공격에 내부망 뚫려...보안 체계 전면 개편",
+      "publisher": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219004",
+      "publishedAt": "2026-12-30T13:45:12+09:00",
+      "category": null
+    },
+    {
+      "id": "1603fc1ce104781b8067",
+      "title": "해킹 당한 시트릭스, 전 고객사에 인증정보 교체 요구 '파장'",
+      "publisher": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67610",
+      "publishedAt": "2026-12-30T13:21:03+09:00",
+      "category": null
+    },
+    {
+      "id": "5c662cccb15246fa4eca",
+      "title": "리테일테크 랜섬웨어 감염…운영 중단된 업무시스템 2곳 데이터베이스 암호화",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210599",
+      "publishedAt": "2026-12-30T12:41:31+09:00",
+      "category": null
+    },
+    {
+      "id": "37341877bb170f36987c",
+      "title": "KG스틸 업무시스템 3곳 해킹…주민등록번호·계좌번호 등 개인정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210598",
+      "publishedAt": "2026-12-30T12:32:15+09:00",
+      "category": null
+    },
+    {
+      "id": "a4e696aab8f3eff5b153",
+      "title": "CU 점주·근무자 4만8469명 정보 유출·조회…위탁업체 위솝의 다른 고객사 피해 여부는",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210596",
+      "publishedAt": "2026-12-30T12:23:25+09:00",
+      "category": null
+    },
+    {
+      "id": "4f7d0bda7b4efc09be61",
+      "title": "네이버·카카오 등 '정보유출·서비스 장애 면책' 약관 고친다",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230071800002",
+      "publishedAt": "2026-12-30T12:00:12+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "95205183e605f1a48949",
+      "title": "한 달간 새나간 에스앤이컴퍼니 거래처 정보···통장 사본까지 유출",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029981",
+      "publishedAt": "2026-12-30T11:50:31+09:00",
+      "category": null
+    },
     {
       "id": "e24b901e233638a8dd13",
       "title": "[속보] 노란우산, 개인정보 추가 유출…주민번호·외국인등록번호 등",
