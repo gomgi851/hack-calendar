@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-30T06:15:43+09:00",
+  "updatedAt": "2026-12-30T11:45:02+09:00",
   "items": [
+    {
+      "id": "e24b901e233638a8dd13",
+      "title": "[속보] 노란우산, 개인정보 추가 유출…주민번호·외국인등록번호 등",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230091000030",
+      "publishedAt": "2026-12-30T11:36:24+09:00",
+      "category": null
+    },
+    {
+      "id": "376a5a177156b4b8d8f3",
+      "title": "메디스태프, '6만 4,984명' 개인정보 유출…성함·휴대폰·면허번호·이메일 등",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029976",
+      "publishedAt": "2026-12-30T11:26:51+09:00",
+      "category": null
+    },
+    {
+      "id": "00315c6a53e442da6afe",
+      "title": "숙소 예약관리 스테이매니지먼트, 이름·전화번호·결제금액 등 7종 유출 가능성",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029974",
+      "publishedAt": "2026-12-30T11:25:25+09:00",
+      "category": null
+    },
+    {
+      "id": "7e7ceb981c9fb7f225b7",
+      "title": "공격 징후 포착하고도 1만4175명 정보 유출…우리은행 보안체계 도마",
+      "publisher": "뉴스저널리즘",
+      "url": "https://www.ngetnews.com/news/articleView.html?idxno=557557",
+      "publishedAt": "2026-12-30T11:10:08+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "6ca58d5c972b8cd2d867",
+      "title": "시트릭스 기기 관리 클라우드 뚫려... 피해 고객 인증 정보·키 “모두 노출로 취급”",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148351",
+      "publishedAt": "2026-12-30T11:00:00+09:00",
+      "category": "other"
+    },
+    {
+      "id": "ebdad9d2bafc5cac598b",
+      "title": "네오위즈 '피망' 회원번호·연계정보 등 유출…5만7천명 규모(종합)",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230032151017",
+      "publishedAt": "2026-12-30T09:42:26+09:00",
+      "category": null
+    },
+    {
+      "id": "a6f47b497c82be600c81",
+      "title": "[카드뉴스] \"이력서 본문도 안 열었는데 털렸다\"… 이수시스템 해킹으로 드러난 '파일명'의 함정",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148348",
+      "publishedAt": "2026-12-30T09:34:10+09:00",
+      "category": null
+    },
+    {
+      "id": "d89dd94d16485df567e7",
+      "title": "‘명탐정 코난’ 출판사 日 쇼가쿠칸 해킹… 228만명 유출",
+      "publisher": "IT조선",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004431",
+      "publishedAt": "2026-12-30T09:28:43+09:00",
+      "category": null
+    },
     {
       "id": "6b8ecfe659313a9b12f7",
       "title": "인천지방법원, 개인정보 유출···남의 사건 서류 잘못 스캔해 끼워",
