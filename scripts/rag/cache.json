@@ -32901,6 +32901,91 @@
         "by": "gemini-decision-2"
       }
     },
+    "5c3e2a0d354a89ca2da5": {
+      "hash": "45d657906f8e3ab3",
+      "assessment": {
+        "severity": "major",
+        "category": "finance",
+        "attack": "intrusion",
+        "reasons": [
+          "strict-loss-1b"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [
+          "확인 규모: 150억 원",
+          "서비스·업무 중단 또는 긴급 차단 확인",
+          "피해 범위·경위 조사 중"
+        ],
+        "playbooks": [
+          "finance-gov-strict",
+          "crypto-theft"
+        ],
+        "advisories": [],
+        "similar": [
+          "2026-12-14-daol",
+          "2026-11-14-ds209540",
+          "2026-10-28-miraeasset-am"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-14-daol",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-14-ds209540",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-10-28-miraeasset-am",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "b84113bdb768456b376e": {
+      "hash": "fc91ec03b6ae5ab6",
+      "assessment": {
+        "severity": "caution",
+        "category": "finance",
+        "attack": "leak",
+        "reasons": [
+          "strict-default-caution"
+        ],
+        "vector": "금융·공공기관 침해",
+        "facts": [
+          "서비스·업무 중단 또는 긴급 차단 확인"
+        ],
+        "playbooks": [
+          "finance-gov-strict",
+          "general-intrusion"
+        ],
+        "advisories": [
+          "kisa-48af1e162579",
+          "kisa-78b3e2a2c348"
+        ],
+        "similar": [
+          "2026-12-17-woori-bank",
+          "2026-11-06-ds209388",
+          "2026-11-24-ds209765"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-17-woori-bank",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-06-ds209388",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-11-24-ds209765",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "5c662cccb15246fa4eca": {
       "hash": "c2dcdc1198fdfa14",
       "assessment": {

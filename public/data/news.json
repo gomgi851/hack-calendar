@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:38:24+09:00",
+  "updatedAt": "2026-12-31T05:19:10+09:00",
   "items": [
     {
       "id": "734d9d252f8356f1a6ff",
@@ -8,6 +8,14 @@
       "url": "https://www.chosun.com/economy/tech_it/2026/12/31/6L5XG2TC4NHY5AW5S5NOBQLQHY/",
       "publishedAt": "2026-12-31T00:52:00+09:00",
       "category": null
+    },
+    {
+      "id": "89ed4935c20bf10b71f9",
+      "title": "삼진제약, 업무서버 불법 접근 확인…개인정보 유출 우려 안내",
+      "publisher": "메디파나뉴스",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=425514",
+      "publishedAt": "2026-12-30T19:13:24+09:00",
+      "category": "medical"
     },
     {
       "id": "f45812c0c2e3ac077de0",
@@ -72,6 +80,30 @@
       "url": "https://www.fnnews.com/news/202612300922510712",
       "publishedAt": "2026-12-30T15:45:12+09:00",
       "category": "finance"
+    },
+    {
+      "id": "5c3e2a0d354a89ca2da5",
+      "title": "비트텐서(TAO) 150억원 규모 해킹 의심 정황…업비트·빗썸 입출금 중단",
+      "publisher": "테크M",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158796",
+      "publishedAt": "2026-12-30T15:11:28+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "b84113bdb768456b376e",
+      "title": "우리은행, 개인정보 유출 12시간 전 공격 탐지…서비스 중단까지 40시간",
+      "publisher": "메디컬투데이",
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634320",
+      "publishedAt": "2026-12-30T14:15:02+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "05b93ed8d63ee5e833fd",
+      "title": "동원·매일·오뚜기·팔도·삼양사까지…식품업계 뚫린 콜센터 해킹",
+      "publisher": "메디컬투데이",
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634334",
+      "publishedAt": "2026-12-30T14:13:55+09:00",
+      "category": null
     },
     {
       "id": "156abcf0ba5cc5f7fe09",
