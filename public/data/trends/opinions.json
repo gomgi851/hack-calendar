@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-29T12:13:02+09:00",
+  "updatedAt": "2026-12-30T10:36:03+09:00",
   "items": [
+    {
+      "id": "e8054ee0f96a6d90124b",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210592",
+      "title": "[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다",
+      "titleKo": null,
+      "author": null,
+      "publisher": "데일리시큐",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T01:31:49+09:00"
+    },
+    {
+      "id": "04c222560d4bd8b274a4",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148321",
+      "title": "[테크칼럼] 외부 업체에 맡긴 키로 들어오는 공격... 12월 API 키 사고와 대응 방안",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2026-12-29T17:17:40+09:00"
+    },
+    {
+      "id": "20c1422d7858d4c801cc",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148308",
+      "title": "[배종찬의 보안 빅데이터] 흉악범죄보다 무서운 AI 범죄의 경제적 습격",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2026-12-29T14:00:00+09:00"
+    },
     {
       "id": "7cf33e882419ffef1503",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148289",
@@ -220,17 +253,6 @@
       "region": "kr",
       "topic": "other",
       "publishedAt": "2026-12-10T16:38:07+09:00"
-    },
-    {
-      "id": "91a3d2f10b4a661dc397",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147877",
-      "title": "[배종찬의 보안 빅데이터] LG에너지솔루션 ‘해킹 셧다운’의 뼈아픈 경고",
-      "titleKo": null,
-      "author": null,
-      "publisher": "보안뉴스",
-      "region": "kr",
-      "topic": "other",
-      "publishedAt": "2026-12-09T10:29:59+09:00"
     },
     {
       "id": "f5b54c566e91fcde9bdc",
