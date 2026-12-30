@@ -1,6 +1,46 @@
 {
   "version": 2,
   "entries": {
+    "2026-12-30-samjin": {
+      "hash": "f55307d4d873cd33",
+      "assessment": {
+        "severity": "minor",
+        "category": "medical",
+        "attack": "intrusion",
+        "reasons": [
+          "general-unknown-plain"
+        ],
+        "vector": "서버·내부망 침입",
+        "facts": [
+          "피해 범위·경위 조사 중"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "web-sqli-webshell"
+        ],
+        "advisories": [],
+        "similar": [
+          "2026-12-29-hotseasoner",
+          "2026-12-29-apr",
+          "2026-11-28-ds209823"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-29-hotseasoner",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-12-29-apr",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-11-28-ds209823",
+            "why": "같은 분야"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "2026-12-30-letuin": {
       "hash": "4d4287e4fd2c9c06",
       "assessment": {
