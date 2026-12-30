@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-30-samjin",
+    "org": "삼진제약",
+    "category": "medical",
+    "attack": "intrusion",
+    "date": "2026-12-30",
+    "occurredAt": "2026-12-27",
+    "title": "업무서버 침입, 이름·이메일 유출 가능성",
+    "summary": "웹서비스 취약점을 노려 데이터베이스에 비정상 접근이 있었다. 실제 유출 여부는 조사 중이다.",
+    "affected": null,
+    "status": "investigating",
+    "sources": [
+      {
+        "title": "삼진제약, 업무서버 불법 접근 확인…개인정보 유출 우려 안내",
+        "publisher": "메디파나뉴스",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=425514",
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-letuin",
     "org": "렛유인",
     "category": "education",
