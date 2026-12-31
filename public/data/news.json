@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-31T05:24:05+09:00",
+  "updatedAt": "2026-12-31T10:06:15+09:00",
   "items": [
+    {
+      "id": "60861ae35f85ddcb0a08",
+      "title": "티빙, 개인정보 보안 무시하다 유출 터졌는데…과태료 고작 1125만원",
+      "publisher": "매일경제",
+      "url": "https://www.mk.co.kr/news/it/12246708",
+      "publishedAt": "2026-12-31T09:46:17+09:00",
+      "category": null
+    },
+    {
+      "id": "55143f621e162f42d47a",
+      "title": "박종복 은행연합회장 “개인정보 유출 계기로 정보보호체계 재점검” [신년사]",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2667247",
+      "publishedAt": "2026-12-31T09:46:00+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "8c2ad25779b1890e4abd",
+      "title": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210627",
+      "publishedAt": "2026-12-31T09:05:50+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "a80dccffedb4777bafc1",
+      "title": "동대문엽기떡볶이 웹서버 해킹…치명적 IIS 취약점 악용, 주민등록번호 유출 가능성",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210624",
+      "publishedAt": "2026-12-31T08:40:28+09:00",
+      "category": null
+    },
+    {
+      "id": "66d1b475fb284bc3574d",
+      "title": "웹젠 글로벌 게임 ‘썬 클래식’ 해킹…이용자 아이디·이메일 유출 확인",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210623",
+      "publishedAt": "2026-12-31T08:38:54+09:00",
+      "category": "commerce"
+    },
+    {
+      "id": "03b3f0101330fd315e77",
+      "title": "AI 해킹에 뚫린 기업 결제망… 中 대형은행, 수동 승인 부활",
+      "publisher": "IT조선",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004538",
+      "publishedAt": "2026-12-31T08:35:04+09:00",
+      "category": "finance"
+    },
     {
       "id": "e5832f0cfed3e18b1165",
       "title": "이공계 취업교육 플랫폼 ‘렛유인’ 해킹…회원관리 기능 접근통제 미흡으로 개인정보 유출",
