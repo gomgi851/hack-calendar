@@ -13,7 +13,7 @@ jobs:
   collect:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45 # 공지가 바뀌면 전체를 다시 판정한다(5건당 4.5초)
     permissions:
       contents: write
       actions: write
