@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-31T10:06:15+09:00",
+  "updatedAt": "2026-12-31T15:40:29+09:00",
   "items": [
+    {
+      "id": "ff71a8b926f63fefe625",
+      "title": "올해 아시아 은행 4곳서 해킹에 266억원 털려",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231107500009",
+      "publishedAt": "2026-12-31T15:23:00+09:00",
+      "category": "finance"
+    },
+    {
+      "id": "2ef2d2b1b0b39ec973bd",
+      "title": "국민체육진흥공단, 개인정보 유출…강사 주민번호·선수등록번호 포함",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030060",
+      "publishedAt": "2026-12-31T14:42:02+09:00",
+      "category": "government"
+    },
+    {
+      "id": "00dbee68a7aae8c6525a",
+      "title": "렛유인에듀, 렛유인 불법 접근에 회원 명단 유출…이메일 추가 유출 조사 中",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030056",
+      "publishedAt": "2026-12-31T14:25:02+09:00",
+      "category": null
+    },
+    {
+      "id": "c0b70f088fea01aee2e2",
+      "title": "전세계 AI發 사이버 공격 우려…美 4개주 비상사태·佛 국회 사이트 마비",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/world/2026/12/31/2026123113375818226",
+      "publishedAt": "2026-12-31T14:24:11+09:00",
+      "category": null
+    },
+    {
+      "id": "93ce64ad89009c6b1b4b",
+      "title": "대장홍대선, 계양역까지 뚫린다지만…재원·인허가 등 '개통 시차' 과제",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/202612313470i",
+      "publishedAt": "2026-12-31T13:35:04+09:00",
+      "category": null
+    },
+    {
+      "id": "79070168ec3a81de3602",
+      "title": "알뜰폰 또 침해…유니컴즈 모빙, 비번 변경·유심 319건 유출",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030048",
+      "publishedAt": "2026-12-31T12:30:33+09:00",
+      "category": null
+    },
+    {
+      "id": "7aaec8d195a21785ec27",
+      "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148378",
+      "publishedAt": "2026-12-31T12:22:01+09:00",
+      "category": null
+    },
+    {
+      "id": "70867a510c2dfc460b32",
+      "title": "10대 중 7대는 장롱 속…고질적 병폐 '개인정보 유출' 공포 [700만 중고폰 시장 현주소上]",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2645752",
+      "publishedAt": "2026-12-31T10:11:00+09:00",
+      "category": null
+    },
     {
       "id": "60861ae35f85ddcb0a08",
       "title": "티빙, 개인정보 보안 무시하다 유출 터졌는데…과태료 고작 1125만원",
