@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-31T15:40:29+09:00",
+  "updatedAt": "2026-12-31T18:30:55+09:00",
   "items": [
+    {
+      "id": "6be1f187a1701635d2b4",
+      "title": "hy 전자서명 시스템 뚫렸다…임직원 등 2만4000명 개인정보 유출",
+      "publisher": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261231_0003931838",
+      "publishedAt": "2026-12-31T18:01:55+09:00",
+      "category": "other"
+    },
+    {
+      "id": "c75fc33093b884f9f4dc",
+      "title": "KFC코리아, 외부 해킹에 개인정보 유출.. 전·현직 임직원 정보 털려",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612311702164331",
+      "publishedAt": "2026-12-31T17:05:34+09:00",
+      "category": null
+    },
+    {
+      "id": "28f01f5fd58f08b9ce09",
+      "title": "액토즈소프트 파이널판타지14, 이메일·ID 등 개인정보 유출 가능성",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030066",
+      "publishedAt": "2026-12-31T16:51:29+09:00",
+      "category": null
+    },
+    {
+      "id": "8bd64523e0903f0d641b",
+      "title": "2026년 세계 가상화폐 해킹 피해 12조원... '사상 최대'",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612311622239676",
+      "publishedAt": "2026-12-31T16:29:46+09:00",
+      "category": null
+    },
+    {
+      "id": "661d159b044d65717d9a",
+      "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
+      "publishedAt": "2026-12-31T16:18:11+09:00",
+      "category": null
+    },
+    {
+      "id": "6bb64a08638e3529c0ac",
+      "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210633",
+      "publishedAt": "2026-12-31T16:10:52+09:00",
+      "category": null
+    },
     {
       "id": "ff71a8b926f63fefe625",
       "title": "올해 아시아 은행 4곳서 해킹에 266억원 털려",

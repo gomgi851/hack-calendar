@@ -35052,6 +35052,91 @@
         "by": "gemini-decision-2"
       }
     },
+    "6be1f187a1701635d2b4": {
+      "hash": "f384c74f47f61d3d",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 2.4만 명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "ransomware-outage"
+        ],
+        "advisories": [
+          "kisa-03f1968fe4be"
+        ],
+        "similar": [
+          "2026-10-04-kepco-employees",
+          "2026-12-23-homeplus",
+          "2026-11-13-bn147269"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-10-04-kepco-employees",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-12-23-homeplus",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-11-13-bn147269",
+            "why": "같은 공격 유형"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "661d159b044d65717d9a": {
+      "hash": "782c84ed3144bb4a",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-sensitive"
+        ],
+        "vector": "민감정보 포함 유출",
+        "facts": [
+          "민감정보 유출: 주민등록번호, 의료·진료정보"
+        ],
+        "playbooks": [
+          "sensitive-pii-leak",
+          "general-intrusion"
+        ],
+        "advisories": [
+          "kisa-ad0d96b7ca44",
+          "kisa-90165b8bb5f3"
+        ],
+        "similar": [
+          "2026-12-27-twosome",
+          "2026-11-13-douzone-147248-48",
+          "2026-12-28-lgcns-support"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-27-twosome",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-11-13-douzone-147248-48",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-28-lgcns-support",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "ff71a8b926f63fefe625": {
       "hash": "720f2c3088e26bc7",
       "assessment": {
