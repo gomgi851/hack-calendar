@@ -35052,6 +35052,91 @@
         "by": "gemini-decision-2"
       }
     },
+    "d4c13bb6dabf68d3115a": {
+      "hash": "f0bbb5e62d76b3d7",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-sensitive"
+        ],
+        "vector": "민감정보 포함 유출",
+        "facts": [
+          "민감정보 유출: 계좌·카드·금융정보"
+        ],
+        "playbooks": [
+          "sensitive-pii-leak",
+          "web-sqli-webshell"
+        ],
+        "advisories": [
+          "kisa-ad0d96b7ca44"
+        ],
+        "similar": [
+          "2025-04-23-ks-job",
+          "2026-12-04-segye",
+          "2026-12-31-kspo"
+        ],
+        "similarMeta": [
+          {
+            "id": "2025-04-23-ks-job",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-04-segye",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-31-kspo",
+            "why": "같은 공격 유형"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "dcc34d3aa63c257aedf2": {
+      "hash": "dcf2ffbd74030473",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 2.4만 명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "ransomware-outage"
+        ],
+        "advisories": [
+          "kisa-03f1968fe4be",
+          "kisa-fd3a47d657d9"
+        ],
+        "similar": [
+          "2026-10-04-kepco-employees",
+          "2026-12-23-homeplus",
+          "2025-05-02-albamon"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-10-04-kepco-employees",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-12-23-homeplus",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2025-05-02-albamon",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "6be1f187a1701635d2b4": {
       "hash": "f384c74f47f61d3d",
       "assessment": {

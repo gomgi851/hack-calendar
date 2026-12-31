@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-31T18:30:55+09:00",
+  "updatedAt": "2027-01-01T02:56:45+09:00",
   "items": [
+    {
+      "id": "d4c13bb6dabf68d3115a",
+      "title": "경기도, 장애인기회소득 개인정보 유출…장애 유형·통장 사본 포함",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030069",
+      "publishedAt": "2026-12-31T22:17:45+09:00",
+      "category": null
+    },
+    {
+      "id": "de7eb5aeddc0baaf7b49",
+      "title": "[단독] 현대차·기아 협력사, 다크웹에 등장…해커 “5.3TB 데이터 탈취” 주장",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210638",
+      "publishedAt": "2026-12-31T20:35:38+09:00",
+      "category": null
+    },
+    {
+      "id": "033c372db5c26fb3f844",
+      "title": "[단독]볼보차코리아 해킹에 뚫렸다…고객 이름·연락처 유출 가능성",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/industry/2026/12/31/2026123119480969084",
+      "publishedAt": "2026-12-31T20:00:06+09:00",
+      "category": null
+    },
+    {
+      "id": "56503f0a36e9484abe8f",
+      "title": "소노호텔앤리조트 고객 개인정보 유출…피해 규모 조사 중",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20133301",
+      "publishedAt": "2026-12-31T18:45:56+09:00",
+      "category": null
+    },
+    {
+      "id": "dcc34d3aa63c257aedf2",
+      "title": "hy 전자서명 시스템서 개인정보 유출…임직원·매니저 약 2만 4000명",
+      "publisher": "서울경제",
+      "url": "https://www.sedaily.com/article/20133293",
+      "publishedAt": "2026-12-31T18:28:15+09:00",
+      "category": "other"
+    },
     {
       "id": "6be1f187a1701635d2b4",
       "title": "hy 전자서명 시스템 뚫렸다…임직원 등 2만4000명 개인정보 유출",
