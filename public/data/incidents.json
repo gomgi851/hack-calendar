@@ -1,5 +1,48 @@
 [
   {
+    "id": "2026-12-31-kspo",
+    "org": "국민체육진흥공단",
+    "category": "government",
+    "attack": "leak",
+    "date": "2026-12-31",
+    "occurredAt": "2026-12-27",
+    "title": "강사료·장학금 대상자 주소·지급액 유출",
+    "summary": "대표 홈페이지가 침해돼 암호화된 주민등록번호와 선수등록번호, 국민참여메뉴 이용자 연락처도 유출됐다. 유출 인원은 공개되지 않았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "국민체육진흥공단, 개인정보 유출…강사 주민번호·선수등록번호 포함",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030060",
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-mobing",
+    "org": "모빙",
+    "category": "telecom",
+    "attack": "intrusion",
+    "date": "2026-12-31",
+    "occurredAt": "2026-12-29",
+    "title": "회원 비밀번호 일괄 변경, 유심 주문 319건 유출",
+    "summary": "고객 291명의 이름·전화번호·배송지와 주문 메모가 유출됐다. 메모에 공동현관 비밀번호를 적었다면 바꿔야 한다.",
+    "affected": {
+      "count": 291,
+      "unit": "명"
+    },
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "알뜰폰 또 침해…유니컴즈 모빙, 비번 변경·유심 319건 유출",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030048",
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-samjin",
     "org": "삼진제약",
     "category": "medical",
@@ -35,6 +78,12 @@
         "title": "이공계 취업교육 플랫폼 ‘렛유인’ 해킹…회원관리 기능 접근통제 미흡으로 개인정보 유출",
         "publisher": "데일리시큐",
         "url": "https://www.dailysecu.com/news/articleView.html?idxno=210611",
+        "publishedAt": "2026-12-31"
+      },
+      {
+        "title": "렛유인에듀, 렛유인 불법 접근에 회원 명단 유출…이메일 추가 유출 조사 中",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030056",
         "publishedAt": "2026-12-31"
       }
     ]
@@ -116,6 +165,12 @@
         "publisher": "내외경제TV",
         "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029898",
         "publishedAt": "2026-12-29"
+      },
+      {
+        "title": "개인정보보호 인증 받은 RISS도 해킹…공공기관 개인정보 보호수준 평가 실효성 주목",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210626",
+        "publishedAt": "2026-12-31"
       }
     ]
   },
@@ -139,6 +194,12 @@
         "publisher": "데일리시큐",
         "url": "https://www.dailysecu.com/news/articleView.html?idxno=210591",
         "publishedAt": "2026-12-29"
+      },
+      {
+        "title": "출입국 시스템 해킹으로 개인정보 39만8,000건 유출 추정…법무부, 320억 원 투입해 전면 재구축",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210628",
+        "publishedAt": "2026-12-31"
       }
     ]
   },
@@ -159,6 +220,12 @@
         "publisher": "데일리시큐",
         "url": "https://www.dailysecu.com/news/articleView.html?idxno=210598",
         "publishedAt": "2026-12-30"
+      },
+      {
+        "title": "KG스틸, 외부 공격으로 사내 일부 시스템 개인정보 유출",
+        "publisher": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148377",
+        "publishedAt": "2026-12-31"
       }
     ]
   },
@@ -657,6 +724,26 @@
     ]
   },
   {
+    "id": "2026-12-28-sun-classic",
+    "org": "웹젠 썬 클래식",
+    "category": "other",
+    "attack": "leak",
+    "date": "2026-12-28",
+    "occurredAt": null,
+    "title": "글로벌 이용자 계정 아이디·이메일 유출",
+    "summary": "12월 초 외부 침입이 있었고 25일 유출을 확인했다. 비밀번호와 결제정보가 유출된 증거는 발견되지 않았다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "웹젠 글로벌 게임 ‘썬 클래식’ 해킹…이용자 아이디·이메일 유출 확인",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210623",
+        "publishedAt": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-fleetune",
     "org": "플릿튠",
     "category": "other",
@@ -736,6 +823,12 @@
         "publisher": "지디넷코리아",
         "url": "https://zdnet.co.kr/view/?no=20261227204816",
         "publishedAt": "2026-12-27"
+      },
+      {
+        "title": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
+        "publisher": "데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210627",
+        "publishedAt": "2026-12-31"
       }
     ]
   },
@@ -915,6 +1008,32 @@
     ]
   },
   {
+    "id": "2026-12-27-tosspayments",
+    "org": "토스페이먼츠",
+    "category": "finance",
+    "attack": "leak",
+    "date": "2026-12-27",
+    "occurredAt": "2026-12-24",
+    "title": "테스트 상점 인증키로 결제·정산 내역 무단 조회",
+    "summary": "이름·사용자 아이디·가려진 카드번호 등이 유출됐다. 공개 저장소에 올라간 샘플 파일에서 키가 노출된 것으로 추정된다.",
+    "affected": null,
+    "status": "confirmed",
+    "sources": [
+      {
+        "title": "토스 또 털렸다…임직원 정보까지 유출, 1000만 얼굴은 괜찮나",
+        "publisher": "한국신용신문",
+        "url": "https://www.creditnews.kr/news/articleView.html?idxno=34043",
+        "publishedAt": "2026-12-27"
+      },
+      {
+        "title": "토스에 이어 토스증권도…잇단 개인정보 유출에 보안 관리 실태 의문",
+        "publisher": "한국아이닷컴",
+        "url": "https://www.hankooki.com/news/articleView.html?idxno=351815",
+        "publishedAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-giftcoin",
     "org": "블루칩스 기프트코인",
     "category": "commerce",
@@ -1049,6 +1168,12 @@
         "publisher": "보안뉴스",
         "url": "https://www.boannews.com/news/articleView.html?idxno=148245",
         "publishedAt": "2026-12-25"
+      },
+      {
+        "title": "마인드로직 \"대학 멀티LLM 개인정보 유출 無, 별도 DB 분리\"",
+        "publisher": "내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030021",
+        "publishedAt": "2026-12-30"
       }
     ]
   },
@@ -1406,8 +1531,8 @@
     "attack": "ransomware",
     "date": "2026-12-24",
     "occurredAt": "2026-12-24",
-    "title": "두 달 만에 다시 공격받아 홈페이지 접속 불가",
-    "summary": "랜섬웨어로 추정되는 공격으로 홈페이지와 학사정보시스템이 멈췄고 일부 구성원의 정보가 유출됐다. 공격 조직이 주장하는 361만 건 탈취는 확인되지 않았다.",
+    "title": "두 달 만에 또 해킹, 주민번호·병역정보 유출",
+    "summary": "교직원 계좌번호와 학적·연락처도 유출됐고, 공격 조직이 주장하는 361만 건 탈취는 확인되지 않았다. 1월 1일 0시부터 4일 오전 8시까지 학사포털 등 주요 시스템이 멈춘다.",
     "affected": null,
     "status": "confirmed",
     "sources": [
@@ -1434,6 +1559,12 @@
         "publisher": "보안뉴스",
         "url": "https://www.boannews.com/news/articleView.html?idxno=148267",
         "publishedAt": "2026-12-28"
+      },
+      {
+        "title": "연세대 해킹에 주민번호·병역정보 유출…윤동섭 총장 사과",
+        "publisher": "간호사신문",
+        "url": "https://www.nursenews.co.kr/news/articleView.html?idxno=49817",
+        "publishedAt": "2026-12-31"
       }
     ]
   },
@@ -1612,6 +1743,12 @@
         "publisher": "데일리시큐",
         "url": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
         "publishedAt": "2026-12-27"
+      },
+      {
+        "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
+        "publisher": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=148378",
+        "publishedAt": "2026-12-31"
       }
     ]
   },
