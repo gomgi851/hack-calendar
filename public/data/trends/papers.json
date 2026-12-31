@@ -1,6 +1,341 @@
 {
-  "updatedAt": "2026-12-30T10:35:12+09:00",
+  "updatedAt": "2026-12-31T10:18:20+09:00",
   "items": [
+    {
+      "id": "2612.45723",
+      "url": "https://arxiv.org/abs/2612.45723",
+      "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+      "summary": "다중 에이전트 시스템에서 권한 확장 및 공격 전파를 평가하기 위한 프레임워크를 제안함",
+      "topic": "ai",
+      "authors": [
+        "Nahom Birhan",
+        "Nanzi Yang",
+        "Daniel Takabi"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.45896",
+      "url": "https://arxiv.org/abs/2612.45896",
+      "title": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
+      "summary": "LLM 쇼핑 에이전트의 도메인 특화 위협을 측정하기 위한 새로운 커머스 벤치마크를 제안함",
+      "topic": "ai",
+      "authors": [
+        "Eman Maali",
+        "Matthew Wicker"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46006",
+      "url": "https://arxiv.org/abs/2612.46006",
+      "title": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
+      "summary": "시각적 간접 프롬프트 주입 공격을 방어하기 위해 취약성을 이용한 경량 보조 모델 가드를 제안함",
+      "topic": "ai",
+      "authors": [
+        "Weikai Lu",
+        "Ziqian Zeng",
+        "Jiatai Zhou",
+        "Huiping Zhuang",
+        "Cen Chen"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46206",
+      "url": "https://arxiv.org/abs/2612.46206",
+      "title": "XBench: Benchmarking Cross-Paradigm Generalization in AI-Generated Image Detection",
+      "summary": "다양한 생성러와 패러다임에 따른 AI 생성 이미지 탐지기의 일반화 성능을 평가하는 벤치마크를 제안함",
+      "topic": "ai",
+      "authors": [
+        "Yu Pan",
+        "Jia Wu",
+        "Liwei Yao",
+        "Senyuan Shi",
+        "Zeheng Wang",
+        "Jiayu Zhang"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46376",
+      "url": "https://arxiv.org/abs/2612.46376",
+      "title": "Benchmark Choices Can Reverse Detector Rankings: A Measurement Study of Network Intrusion Detection",
+      "summary": "네트워크 침입 탐지 시스템 평가 시 벤치마크 선택이 탐지기 순위를 역전시킬 수 있음을 측정함",
+      "topic": "network",
+      "authors": [
+        "Zeeshan Zulkifl Shah",
+        "Muhammad Ikram",
+        "Mohamed Ali Kaafar",
+        "Hassan Asghar",
+        "Ahmed Salman"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46388",
+      "url": "https://arxiv.org/abs/2612.46388",
+      "title": "An Empirical Study of Machine Unlearning in Visual Malware Family Classification",
+      "summary": "시각적 악성코드 분류 도메인에서 기계 학습 잊기 기술의 적용 가능성과 효과를 실증적으로 연구함",
+      "topic": "malware",
+      "authors": [
+        "Muhammed Shafi KP",
+        "Hadeel Ismail",
+        "Rasha Ubaid",
+        "Vinod P.",
+        "Serena Nicolazzo",
+        "Antonino Nocera"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46389",
+      "url": "https://arxiv.org/abs/2612.46389",
+      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+      "summary": "LLM 에이전트의 프롬프트 소독 기능을 악용하여 무결성 및 가용성을 침해하는 공격 기법을 분석함",
+      "topic": "ai",
+      "authors": [
+        "Weixian Deng",
+        "Zhiwei Xu",
+        "Xiaolin Peng",
+        "Tian Qiu",
+        "Jiabao Gao",
+        "Zirui Li"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46407",
+      "url": "https://arxiv.org/abs/2612.46407",
+      "title": "Anonymous Authorization and Multilevel Delegation for Autonomous Agents",
+      "summary": "자율 에이전트 간의 프라이버시를 보호하면서 예산과 권한을 검증하는 익명 위임 시스템을 제안함",
+      "topic": "privacy",
+      "authors": [
+        "Zhi Lu",
+        "Da Kuang"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46434",
+      "url": "https://arxiv.org/abs/2612.46434",
+      "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
+      "summary": "리포지토리 적응형 쿼리 합성 방식을 통해 모델 컨텍스트 프로토콜 서버의 취약점을 탐지하는 도구를 제안함",
+      "topic": "ai",
+      "authors": [
+        "Shiwu Zhao",
+        "Yeting Li",
+        "Xingchen Chen",
+        "Ze Jin",
+        "Guoqiang Zheng",
+        "Yuheng Xie"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46653",
+      "url": "https://arxiv.org/abs/2612.46653",
+      "title": "Tuned to Fail: Attacker-Readable Blind Spots from Tuning Public Detection Rules",
+      "summary": "공개된 탐지 규칙의 예외 처리 설정 중 상당수가 공격자에 의해 악용될 수 있음을 측정함",
+      "topic": "vuln",
+      "authors": [
+        "Sudaroli Dhananjeyan"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46720",
+      "url": "https://arxiv.org/abs/2612.46720",
+      "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
+      "summary": "자기 개선 에이전트의 프롬프트 편집으로 인한 미검증 동작 변화를 감지하기 위해 감사된 인증서 기법을 제안함",
+      "topic": "ai",
+      "authors": [
+        "Shivam Akhauri"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46914",
+      "url": "https://arxiv.org/abs/2612.46914",
+      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+      "summary": "멀티 테넌트 에이전트 메모리에서 유효한 조각들로부터 거짓 이벤트를 구성하는 회상 취약점을 분석함",
+      "topic": "ai",
+      "authors": [
+        "Aditya Jain",
+        "Anmol Pandey",
+        "Liang Chen"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.46938",
+      "url": "https://arxiv.org/abs/2612.46938",
+      "title": "When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates",
+      "summary": "음성 딥페이크 탐지에서 인코더 깊이 축소가 추론 지연을 줄이고 탐지 성능에 미치는 영향을 분석함",
+      "topic": "ai",
+      "authors": [
+        "Yuheng Zhang",
+        "Yuxuan Zhou",
+        "Xinshuai Guo",
+        "Tianchi Xu",
+        "Fan Mo",
+        "Shu-Tao Xia"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.47034",
+      "url": "https://arxiv.org/abs/2612.47034",
+      "title": "LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models",
+      "summary": "취약점 탐지를 위해 소형 언어 모델을 LoRA로 미세조정하고 성능을 비교 평가함",
+      "topic": "vuln",
+      "authors": [
+        "Chamara Vishwajith",
+        "Viranga Weerabandara",
+        "Kavindu Rathnayaka",
+        "Dheera Warnakulasuriya"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.47153",
+      "url": "https://arxiv.org/abs/2612.47153",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "summary": "탈중앙화 LLM 추론 환경에서 트로이목마 워커가 방어 모니터를 우회하고 방해 공작을 수행할 수 있음을 보임",
+      "topic": "ai",
+      "authors": [
+        "Niccolò Ronchetti"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "2612.45480",
+      "url": "https://arxiv.org/abs/2612.45480",
+      "title": "Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity",
+      "summary": "쿼리 기반 블랙박스 적대적 공격을 방어하기 위해 다양성을 가진 모델 변이 분포를 학습하는 방어 기법을 제안함",
+      "topic": "ai",
+      "authors": [
+        "Guoming Wu",
+        "Lannan Luo",
+        "Qiang Zeng"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "2612.45632",
+      "url": "https://arxiv.org/abs/2612.45632",
+      "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
+      "summary": "코딩 에이전트 세션 정보 유출을 통해 비공개 리포지토리 구조가 얼마나 복원될 수 있는지 평가하는 벤치마크를 제안함",
+      "topic": "cloud",
+      "authors": [
+        "Yi Sun",
+        "David Budziwojski",
+        "Kevin Mo",
+        "Yangruibo Ding"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "2612.45647",
+      "url": "https://arxiv.org/abs/2612.45647",
+      "title": "ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection",
+      "summary": "네트워크 침입 탐지를 위해 재학습 없이 여러 LLM의 결정을 결합하는 앙상블 프레임워크를 제안함",
+      "topic": "network",
+      "authors": [
+        "Mustafa Abdallah"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-28"
+    },
     {
       "id": "2611.27425",
       "url": "https://arxiv.org/abs/2611.27425",
@@ -14,7 +349,7 @@
         "Saurabh Bagchi"
       ],
       "venue": null,
-      "citations": 4,
+      "citations": 5,
       "signals": [
         "discussed"
       ],
@@ -79,7 +414,7 @@
         "Nael Abu‐Ghazaleh"
       ],
       "venue": "ACM CCS 2026",
-      "citations": 23,
+      "citations": 24,
       "signals": [
         "top-venue",
         "cited"
@@ -185,7 +520,7 @@
         "Shuai Wang"
       ],
       "venue": "ACM CCS 2026",
-      "citations": 26,
+      "citations": 27,
       "signals": [
         "top-venue",
         "cited"
@@ -248,7 +583,7 @@
         "Christian Schroeder de Witt"
       ],
       "venue": null,
-      "citations": 6,
+      "citations": 7,
       "signals": [
         "discussed"
       ],
@@ -291,7 +626,7 @@
         "Petros Efstathopoulos"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 22,
+      "citations": 23,
       "signals": [
         "top-venue",
         "cited"
@@ -313,7 +648,7 @@
         "Michael Ilie"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 354,
+      "citations": 361,
       "signals": [
         "top-venue",
         "cited"
@@ -355,7 +690,7 @@
         "Jianting Ning"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 144,
+      "citations": 145,
       "signals": [
         "top-venue",
         "cited"
@@ -399,7 +734,7 @@
         "Cristina Nita-Rotaru"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 41,
+      "citations": 43,
       "signals": [
         "top-venue",
         "cited"
@@ -443,7 +778,7 @@
         "Zhihao Liu"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 100,
+      "citations": 102,
       "signals": [
         "top-venue",
         "cited"
@@ -515,6 +850,28 @@
       "publishedAt": "2026-05-18"
     },
     {
+      "id": "10.1109/sp63933.2026.00042",
+      "url": "https://doi.org/10.1109/sp63933.2026.00042",
+      "title": "Investigating the Impact of Dark Patterns on LLM-Based Web Agents",
+      "summary": "웹 에이전트의 의사결정 과정에 기만적인 사용자 인터페이스 디자인이 미치는 영향을 최초로 연구함",
+      "topic": "web",
+      "authors": [
+        "Devin Ersoy",
+        "Brandon Lee",
+        "Ananth Shreekumar",
+        "Arjun Arunasalam",
+        "Muhammad bin Ibrahim",
+        "Antonio Bianchi"
+      ],
+      "venue": "IEEE S&P 2026",
+      "citations": 41,
+      "signals": [
+        "top-venue",
+        "cited"
+      ],
+      "publishedAt": "2026-05-18"
+    },
+    {
       "id": "10.1109/sp63933.2026.00052",
       "url": "https://doi.org/10.1109/sp63933.2026.00052",
       "title": "Battering RAM: Low-Cost Interposer Attacks on Confidential Computing via Dynamic Memory Aliasing",
@@ -549,7 +906,7 @@
         "Neil Gong"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 63,
+      "citations": 64,
       "signals": [
         "top-venue",
         "cited"
@@ -572,28 +929,6 @@
       ],
       "venue": "IEEE S&P 2026",
       "citations": 70,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-05-18"
-    },
-    {
-      "id": "10.1109/sp63933.2026.00083",
-      "url": "https://doi.org/10.1109/sp63933.2026.00083",
-      "title": "Phoenix: Rowhammer Attacks on DDR5 with Self-Correcting Synchronization",
-      "summary": "DDR5 보호 기법을 역분석해 자기 보정 동기화 기반 로해머 공격을 성공시켰다.",
-      "topic": "vuln",
-      "authors": [
-        "Diego Meyer",
-        "Patrick Jattke",
-        "Michele Marazzi",
-        "Salman Qazi",
-        "Daniel Moghimi",
-        "Kaveh Razavi"
-      ],
-      "venue": "IEEE S&P 2026",
-      "citations": 41,
       "signals": [
         "top-venue",
         "cited"
@@ -636,7 +971,7 @@
         "Neil Zhenqiang Gong"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 69,
+      "citations": 70,
       "signals": [
         "top-venue",
         "cited"
@@ -658,7 +993,7 @@
         "Cécile L. Paris"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 91,
+      "citations": 92,
       "signals": [
         "top-venue",
         "cited"
@@ -680,7 +1015,7 @@
         "Vyas Sekar"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 115,
+      "citations": 116,
       "signals": [
         "top-venue",
         "cited"
@@ -702,7 +1037,7 @@
         "Yu Guo"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 61,
+      "citations": 63,
       "signals": [
         "top-venue",
         "cited"
@@ -764,7 +1099,7 @@
         "Ahmad‐Reza Sadeghi"
       ],
       "venue": "NDSS 2026",
-      "citations": 39,
+      "citations": 40,
       "signals": [
         "top-venue",
         "cited"
@@ -786,7 +1121,7 @@
         "Lichao Sun"
       ],
       "venue": "NDSS 2026",
-      "citations": 279,
+      "citations": 280,
       "signals": [
         "top-venue",
         "cited"
@@ -910,7 +1245,7 @@
         "Luyi Xing"
       ],
       "venue": "NDSS 2026",
-      "citations": 52,
+      "citations": 53,
       "signals": [
         "top-venue",
         "cited"

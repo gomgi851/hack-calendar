@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-30T10:36:03+09:00",
+  "updatedAt": "2026-12-31T10:18:37+09:00",
   "items": [
+    {
+      "id": "ba80099446fc551404aa",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148360",
+      "title": "[기자수첩] 해킹 더 심해질 2027년, ‘일을 위한 일폭탄’ 제거할 ‘사이버 차르’ 기대한다",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2026-12-30T14:00:00+09:00"
+    },
+    {
+      "id": "390ec02b1a650a2d3867",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148331",
+      "title": "[인터뷰] 닫아도 부활하는 사칭 도박... 강원랜드, AI 감시망 고도화",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T12:00:00+09:00"
+    },
+    {
+      "id": "bcc6467d1bf8652d02d8",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148362",
+      "title": "[배종찬의 보안 빅데이터] AI 해킹 공습에 AI 방패가 최선의 카드일까",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2026-12-30T10:54:38+09:00"
+    },
     {
       "id": "e8054ee0f96a6d90124b",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210592",
@@ -211,28 +244,6 @@
       "publishedAt": "2026-12-14T13:12:19+09:00"
     },
     {
-      "id": "c893b8c1d963bbed33c7",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147943",
-      "title": "[한국정보공학기술사 보안을 論하다–53] 당신의 개인정보는 얼마인가?",
-      "titleKo": null,
-      "author": null,
-      "publisher": "보안뉴스",
-      "region": "kr",
-      "topic": "privacy",
-      "publishedAt": "2026-12-14T07:55:00+09:00"
-    },
-    {
-      "id": "f2b09be668af7cb1852e",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147879",
-      "title": "[배종찬의 보안 빅데이터] 해킹당한 내 개인정보는 과연 얼마짜리인가",
-      "titleKo": null,
-      "author": null,
-      "publisher": "보안뉴스",
-      "region": "kr",
-      "topic": "privacy",
-      "publishedAt": "2026-12-12T10:39:00+09:00"
-    },
-    {
       "id": "f2b660a44ba094481194",
       "url": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s",
       "title": "Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s",
@@ -242,17 +253,6 @@
       "region": "global",
       "topic": "privacy",
       "publishedAt": "2026-12-11T06:45:25+09:00"
-    },
-    {
-      "id": "17f237dd2c07529e39a3",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
-      "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
-      "titleKo": null,
-      "author": null,
-      "publisher": "보안뉴스",
-      "region": "kr",
-      "topic": "other",
-      "publishedAt": "2026-12-10T16:38:07+09:00"
     },
     {
       "id": "f5b54c566e91fcde9bdc",
