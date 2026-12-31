@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2027-01-01T02:56:45+09:00",
+  "updatedAt": "2027-01-01T08:40:30+09:00",
   "items": [
+    {
+      "id": "794e0386ce727a9dcc5a",
+      "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224155600017",
+      "publishedAt": "2027-01-01T07:13:02+09:00",
+      "category": null
+    },
+    {
+      "id": "f2922203741e1971ea15",
+      "title": "[뚫는AI 막는AI] ① 제조업 해킹 공포…반도체 공장 멈추면 시간당 1천억대 손실",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228126500003",
+      "publishedAt": "2027-01-01T07:13:00+09:00",
+      "category": "other"
+    },
     {
       "id": "d4c13bb6dabf68d3115a",
       "title": "경기도, 장애인기회소득 개인정보 유출…장애 유형·통장 사본 포함",
