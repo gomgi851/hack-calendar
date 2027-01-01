@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:17:50.515Z",
+  "updatedAt": "2027-01-01T23:46:34.706Z",
   "items": {
     "2026-12-31-kspo": {
       "severity": "major",
@@ -32621,6 +32621,125 @@
       ],
       "by": "gemini-decision-2"
     },
+    "4f281c5396b457ba31f0": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 1,443명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-12372ce7ba0c"
+      ],
+      "similar": [
+        "2026-12-02-univ-18",
+        "2026-12-01-donga-univ",
+        "2026-11-13-bn147269"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-02-univ-18",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-01-donga-univ",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-13-bn147269",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "c8c0565b5997a5457d58": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 1,974명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "web-sqli-webshell"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44",
+        "kisa-88b9bd6cd15f"
+      ],
+      "similar": [
+        "2026-11-14-ds209544",
+        "2026-10-03-bn146196",
+        "2026-12-25-jungwon"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-14-ds209544",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-10-03-bn146196",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-25-jungwon",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "6194f36e8b91ae42ab9e": {
+      "severity": "minor",
+      "category": "education",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 1,974명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "network-vpn-edge"
+      ],
+      "advisories": [
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-11-14-ds209544",
+        "2026-12-19-teps",
+        "2026-12-10-seoultech"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-11-14-ds209544",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-19-teps",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-10-seoultech",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
     "1220dde7fd0af9da171f": {
       "severity": "caution",
       "category": "finance",
@@ -32853,45 +32972,6 @@
         {
           "id": "2026-12-18-mois-ai-lab",
           "why": "같은 분야"
-        }
-      ],
-      "by": "gemini-decision-2"
-    },
-    "102ed9a92b41984fc52f": {
-      "severity": "minor",
-      "category": "other",
-      "attack": "intrusion",
-      "reasons": [
-        "general-small-contact"
-      ],
-      "vector": "서버·내부망 침입",
-      "facts": [
-        "확인 규모: 5건"
-      ],
-      "playbooks": [
-        "general-intrusion",
-        "cloud-db-misconfig"
-      ],
-      "advisories": [
-        "kisa-90165b8bb5f3"
-      ],
-      "similar": [
-        "2026-11-17-ds209628",
-        "2026-11-13-douzone-147248-44",
-        "2025-08-07-order9"
-      ],
-      "similarMeta": [
-        {
-          "id": "2026-11-17-ds209628",
-          "why": "같은 분야·공격"
-        },
-        {
-          "id": "2026-11-13-douzone-147248-44",
-          "why": "같은 분야"
-        },
-        {
-          "id": "2025-08-07-order9",
-          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
@@ -33166,6 +33246,41 @@
         },
         {
           "id": "2026-08-26-calt",
+          "why": "같은 분야·공격"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "a97dd205745c59fa84d0": {
+      "severity": "caution",
+      "category": "government",
+      "attack": "intrusion",
+      "reasons": [
+        "strict-default-caution"
+      ],
+      "vector": "금융·공공기관 침해",
+      "facts": [],
+      "playbooks": [
+        "finance-gov-strict",
+        "network-vpn-edge"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-18-mois-ai-lab",
+        "2026-07-24-military-hospitals",
+        "2026-11-14-ds209524"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-18-mois-ai-lab",
+          "why": "같은 분야"
+        },
+        {
+          "id": "2026-07-24-military-hospitals",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-14-ds209524",
           "why": "같은 분야·공격"
         }
       ],

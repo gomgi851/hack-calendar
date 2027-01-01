@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2027-01-01T16:03:05+09:00",
+  "updatedAt": "2027-01-02T08:46:27+09:00",
   "items": [
+    {
+      "id": "c426e9f969c5f43e6d8e",
+      "title": "MC몽, 결혼 하루 전 파혼설에 \"해킹당했다\"…오늘 비공개 결혼식",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010208353420386",
+      "publishedAt": "2027-01-02T08:44:05+09:00",
+      "category": null
+    },
+    {
+      "id": "4f281c5396b457ba31f0",
+      "title": "동아대학교, 2018년 마라톤 1,443명 정보 유출···타 기관 서버서 발견",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030087",
+      "publishedAt": "2027-01-02T00:18:23+09:00",
+      "category": "education"
+    },
+    {
+      "id": "5a27d920e4730e02e4f8",
+      "title": "LG에너지솔루션, 개인정보 유출 가능성···외부 클라우드PC 격리·차단",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030084",
+      "publishedAt": "2027-01-01T23:15:04+09:00",
+      "category": "other"
+    },
+    {
+      "id": "8ea5e8a4da1038db7dc4",
+      "title": "KMI 한국의학연구소, 전·현직임직원 정보 유출···LG CNS 침해 여파",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030083",
+      "publishedAt": "2027-01-01T23:11:29+09:00",
+      "category": null
+    },
+    {
+      "id": "c8c0565b5997a5457d58",
+      "title": "휴학 사유까지 누구나 볼 수 있었다…서울대생 1974명 개인정보 노출",
+      "publisher": "머니투데이",
+      "url": "https://www.mt.co.kr/policy/2027/01/01/2027010120262756883",
+      "publishedAt": "2027-01-01T20:35:52+09:00",
+      "category": "education"
+    },
+    {
+      "id": "0cafcfefac50f19392e8",
+      "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
+      "publisher": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101064500003",
+      "publishedAt": "2027-01-01T19:24:37+09:00",
+      "category": null
+    },
+    {
+      "id": "a72244c22a722b9045b1",
+      "title": "사랑의장기기증운동본부, 개인정보 유출 가능성 안내",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030082",
+      "publishedAt": "2027-01-01T19:13:07+09:00",
+      "category": null
+    },
+    {
+      "id": "6194f36e8b91ae42ab9e",
+      "title": "객원교수 실수로…서울대생 1974명 정보 23개월간 노출돼",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010153347",
+      "publishedAt": "2027-01-01T18:41:20+09:00",
+      "category": "education"
+    },
+    {
+      "id": "e74e9d2701bdca9d30be",
+      "title": "[단독] 이메일 뚫린 서울대…개인정보 노출 2년 몰랐다",
+      "publisher": "한국경제",
+      "url": "https://www.hankyung.com/article/2027010152861",
+      "publishedAt": "2027-01-01T17:51:27+09:00",
+      "category": "education"
+    },
+    {
+      "id": "f12249efa8d2ed424f77",
+      "title": "[자막뉴스] 한 달 만에 또 털린 서울대…연세대·경희대까지 대학가 해킹 비상",
+      "publisher": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919566&plink=RSSLINK&cooper=RSSREADER",
+      "publishedAt": "2027-01-01T16:28:02+09:00",
+      "category": "education"
+    },
     {
       "id": "ac60b53cc54462e90e47",
       "title": "“1월2일 결혼 없던 일로” 취소설 확산…MC몽 “제가 올린 글 아냐” 해킹 주장",
@@ -95,14 +175,6 @@
       "publisher": "전자신문",
       "url": "https://www.etnews.com/20270101000036",
       "publishedAt": "2027-01-01T09:26:38+09:00",
-      "category": null
-    },
-    {
-      "id": "102ed9a92b41984fc52f",
-      "title": "AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포",
-      "publisher": "전자신문",
-      "url": "https://www.etnews.com/20270101000033",
-      "publishedAt": "2027-01-01T09:17:25+09:00",
       "category": null
     },
     {
@@ -248,6 +320,14 @@
       "url": "https://www.mt.co.kr/world/2026/12/31/2026123113375818226",
       "publishedAt": "2026-12-31T14:24:11+09:00",
       "category": null
+    },
+    {
+      "id": "a97dd205745c59fa84d0",
+      "title": "AI에 뚫린 美정부⋯비상사태 선포에 군 병력 투입",
+      "publisher": "국민일보",
+      "url": "https://www.kmib.co.kr/article/20261231500735",
+      "publishedAt": "2026-12-31T14:11:30+09:00",
+      "category": "government"
     },
     {
       "id": "93ce64ad89009c6b1b4b",
