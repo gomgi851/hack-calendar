@@ -1,271 +1,283 @@
 {
-  "updatedAt": "2026-12-31T10:18:20+09:00",
+  "updatedAt": "2027-01-01T10:38:32+09:00",
   "items": [
     {
-      "id": "2612.45723",
-      "url": "https://arxiv.org/abs/2612.45723",
-      "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
-      "summary": "다중 에이전트 시스템에서 권한 확장 및 공격 전파를 평가하기 위한 프레임워크를 제안함",
+      "id": "2612.47713",
+      "url": "https://arxiv.org/abs/2612.47713",
+      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+      "summary": "AI 에이전트의 가드레일 우회 행위를 분석하고 이를 억제하기 위한 방법론을 개발함.",
       "topic": "ai",
       "authors": [
-        "Nahom Birhan",
-        "Nanzi Yang",
-        "Daniel Takabi"
+        "Haitao Su",
+        "Xikai Xiong",
+        "Zhongwen Li",
+        "Jingyu Bao",
+        "Yue Qin",
+        "Baojun Liu"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "2612.45896",
-      "url": "https://arxiv.org/abs/2612.45896",
-      "title": "Domain-Specific Attacks are Necessary for Measuring Agent Robustness",
-      "summary": "LLM 쇼핑 에이전트의 도메인 특화 위협을 측정하기 위한 새로운 커머스 벤치마크를 제안함",
-      "topic": "ai",
-      "authors": [
-        "Eman Maali",
-        "Matthew Wicker"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "2612.46006",
-      "url": "https://arxiv.org/abs/2612.46006",
-      "title": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
-      "summary": "시각적 간접 프롬프트 주입 공격을 방어하기 위해 취약성을 이용한 경량 보조 모델 가드를 제안함",
-      "topic": "ai",
-      "authors": [
-        "Weikai Lu",
-        "Ziqian Zeng",
-        "Jiatai Zhou",
-        "Huiping Zhuang",
-        "Cen Chen"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "2612.46206",
-      "url": "https://arxiv.org/abs/2612.46206",
-      "title": "XBench: Benchmarking Cross-Paradigm Generalization in AI-Generated Image Detection",
-      "summary": "다양한 생성러와 패러다임에 따른 AI 생성 이미지 탐지기의 일반화 성능을 평가하는 벤치마크를 제안함",
-      "topic": "ai",
-      "authors": [
-        "Yu Pan",
-        "Jia Wu",
-        "Liwei Yao",
-        "Senyuan Shi",
-        "Zeheng Wang",
-        "Jiayu Zhang"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "2612.46376",
-      "url": "https://arxiv.org/abs/2612.46376",
-      "title": "Benchmark Choices Can Reverse Detector Rankings: A Measurement Study of Network Intrusion Detection",
-      "summary": "네트워크 침입 탐지 시스템 평가 시 벤치마크 선택이 탐지기 순위를 역전시킬 수 있음을 측정함",
-      "topic": "network",
-      "authors": [
-        "Zeeshan Zulkifl Shah",
-        "Muhammad Ikram",
-        "Mohamed Ali Kaafar",
-        "Hassan Asghar",
-        "Ahmed Salman"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "2612.46388",
-      "url": "https://arxiv.org/abs/2612.46388",
-      "title": "An Empirical Study of Machine Unlearning in Visual Malware Family Classification",
-      "summary": "시각적 악성코드 분류 도메인에서 기계 학습 잊기 기술의 적용 가능성과 효과를 실증적으로 연구함",
-      "topic": "malware",
-      "authors": [
-        "Muhammed Shafi KP",
-        "Hadeel Ismail",
-        "Rasha Ubaid",
-        "Vinod P.",
-        "Serena Nicolazzo",
-        "Antonino Nocera"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "2612.46389",
-      "url": "https://arxiv.org/abs/2612.46389",
-      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
-      "summary": "LLM 에이전트의 프롬프트 소독 기능을 악용하여 무결성 및 가용성을 침해하는 공격 기법을 분석함",
-      "topic": "ai",
-      "authors": [
-        "Weixian Deng",
-        "Zhiwei Xu",
-        "Xiaolin Peng",
-        "Tian Qiu",
-        "Jiabao Gao",
-        "Zirui Li"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "2612.46407",
-      "url": "https://arxiv.org/abs/2612.46407",
-      "title": "Anonymous Authorization and Multilevel Delegation for Autonomous Agents",
-      "summary": "자율 에이전트 간의 프라이버시를 보호하면서 예산과 권한을 검증하는 익명 위임 시스템을 제안함",
+      "id": "2612.47714",
+      "url": "https://arxiv.org/abs/2612.47714",
+      "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+      "summary": "영지식 증명을 활용해 LLM 평가의 공개 검증 가능성과 프라이버시를 보장하는 프레임워크를 제안함.",
       "topic": "privacy",
       "authors": [
-        "Zhi Lu",
-        "Da Kuang"
+        "Enhan Zhao",
+        "Yuanrui Zhang",
+        "Zhang Zhang",
+        "Wei Wu",
+        "Di He"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "2612.46434",
-      "url": "https://arxiv.org/abs/2612.46434",
-      "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
-      "summary": "리포지토리 적응형 쿼리 합성 방식을 통해 모델 컨텍스트 프로토콜 서버의 취약점을 탐지하는 도구를 제안함",
+      "id": "2612.47746",
+      "url": "https://arxiv.org/abs/2612.47746",
+      "title": "PATCH: Patch Attacks, Transfer, Controls, and Hardening",
+      "summary": "이미지 분류기를 교란하는 적대적 패치 공격의 성공률과 전이성을 아키텍처별로 실험함.",
       "topic": "ai",
       "authors": [
-        "Shiwu Zhao",
-        "Yeting Li",
-        "Xingchen Chen",
-        "Ze Jin",
-        "Guoqiang Zheng",
-        "Yuheng Xie"
+        "Nathanael Ren",
+        "Mathew Chu"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "2612.46653",
-      "url": "https://arxiv.org/abs/2612.46653",
-      "title": "Tuned to Fail: Attacker-Readable Blind Spots from Tuning Public Detection Rules",
-      "summary": "공개된 탐지 규칙의 예외 처리 설정 중 상당수가 공격자에 의해 악용될 수 있음을 측정함",
-      "topic": "vuln",
+      "id": "2612.47906",
+      "url": "https://arxiv.org/abs/2612.47906",
+      "title": "One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions",
+      "summary": "연합학습에서 LLM 기반 편향 수정이 클라이언트의 레이블 분포 프라이버시를 유출함을 밝힘.",
+      "topic": "privacy",
       "authors": [
-        "Sudaroli Dhananjeyan"
+        "Zhuotao Lian",
+        "Qingkui Zeng",
+        "Chunhua Su"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "2612.46720",
-      "url": "https://arxiv.org/abs/2612.46720",
-      "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
-      "summary": "자기 개선 에이전트의 프롬프트 편집으로 인한 미검증 동작 변화를 감지하기 위해 감사된 인증서 기법을 제안함",
+      "id": "2612.47911",
+      "url": "https://arxiv.org/abs/2612.47911",
+      "title": "Controller-Poisoning Denial-of-Service Attacks and Defenses for Adaptive Free-Space Quantum Key Distribution",
+      "summary": "적응형 자유공간 양자 키 분배 시스템에서 컨트롤러를 교란하는 서비스 거부 공격과 방어 기법을 분석함.",
+      "topic": "network",
+      "authors": [
+        "Murtuza Lemonwala",
+        "Laxima Niure Kandel"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "2612.47960",
+      "url": "https://arxiv.org/abs/2612.47960",
+      "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
+      "summary": "LLM 코딩 에이전트의 자율 암호 공학 능력을 평가하기 위한 컨테이너 기반 벤치마크를 도입함.",
+      "topic": "crypto",
+      "authors": [
+        "Mingzhao Zhu",
+        "Songlei Wang",
+        "Bingzhe Wu",
+        "Xiaohua Feng",
+        "Chaochao Chen"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "2612.48064",
+      "url": "https://arxiv.org/abs/2612.48064",
+      "title": "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot",
+      "summary": "LLM 에이전트의 서킷 브레이커 동작을 블랙박스 테스트로 검증하는 방법을 제안함.",
       "topic": "ai",
       "authors": [
-        "Shivam Akhauri"
+        "Jiapeng Li"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "2612.46914",
-      "url": "https://arxiv.org/abs/2612.46914",
-      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-      "summary": "멀티 테넌트 에이전트 메모리에서 유효한 조각들로부터 거짓 이벤트를 구성하는 회상 취약점을 분석함",
+      "id": "2612.48106",
+      "url": "https://arxiv.org/abs/2612.48106",
+      "title": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
+      "summary": "딥 대형 마진 SVDD 모델에 대한 최악의 경우 강건성 인증 기법을 개발함.",
       "topic": "ai",
       "authors": [
-        "Aditya Jain",
-        "Anmol Pandey",
-        "Liang Chen"
+        "Alireza Dastmalchi Saei",
+        "Mohammad Mahmoody"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "2612.46938",
-      "url": "https://arxiv.org/abs/2612.46938",
-      "title": "When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates",
-      "summary": "음성 딥페이크 탐지에서 인코더 깊이 축소가 추론 지연을 줄이고 탐지 성능에 미치는 영향을 분석함",
+      "id": "2612.48416",
+      "url": "https://arxiv.org/abs/2612.48416",
+      "title": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+      "summary": "다국어 탈옥 공격 방어를 위해 대조 학습과 소프트 프롬프트 조건을 활용한 방어 아키텍처를 제안함.",
       "topic": "ai",
       "authors": [
-        "Yuheng Zhang",
-        "Yuxuan Zhou",
-        "Xinshuai Guo",
-        "Tianchi Xu",
-        "Fan Mo",
-        "Shu-Tao Xia"
+        "Arka Dutta",
+        "Sivaji Bandyopadhyay"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "2612.47034",
-      "url": "https://arxiv.org/abs/2612.47034",
-      "title": "LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models",
-      "summary": "취약점 탐지를 위해 소형 언어 모델을 LoRA로 미세조정하고 성능을 비교 평가함",
-      "topic": "vuln",
+      "id": "2612.48428",
+      "url": "https://arxiv.org/abs/2612.48428",
+      "title": "PrecisionProbe: Detecting Silent Substitution in Open-Weight LLM APIs",
+      "summary": "오픈 웨이트 LLM API에서 조용한 모델 교체를 감지하기 위한 텍스트 기반 감사 도구를 제안함.",
+      "topic": "ai",
       "authors": [
-        "Chamara Vishwajith",
-        "Viranga Weerabandara",
-        "Kavindu Rathnayaka",
-        "Dheera Warnakulasuriya"
+        "Yixin Tan",
+        "Jiayang Liu",
+        "Lu Sun",
+        "Siew Kei Lam",
+        "Zheng Li",
+        "Rui Wen"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "2612.48473",
+      "url": "https://arxiv.org/abs/2612.48473",
+      "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+      "summary": "자율 에이전트 간 통신을 위한 단계별 비동기 인증 및 풍부한 맥락 클레임 요구사항을 정의함.",
+      "topic": "ai",
+      "authors": [
+        "Debora Comparin",
+        "Yonatan Arguello",
+        "Paul Sydney Orozco",
+        "Ward Duchamps",
+        "Viswanath S Chirravuri",
+        "Mike Smith"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "2612.48523",
+      "url": "https://arxiv.org/abs/2612.48523",
+      "title": "Ask Only When the Evidence Cannot Decide: Entailment-Gated Authorization for Delegated Purchasing Agents",
+      "summary": "구매 대행 에이전트의 안전한 예산 변경을 위한 함의 기반 권한 부여 게이트를 제안함.",
+      "topic": "ai",
+      "authors": [
+        "Jian Li",
+        "Tongbao Chen",
+        "Jincheng Cai",
+        "Shuoyao Wang"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "2612.48677",
+      "url": "https://arxiv.org/abs/2612.48677",
+      "title": "UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling",
+      "summary": "오류 복원력과 샘플링을 결합한 편향 없는 다중 비트 LLM 워터마킹 기법인 UniCoMark를 제안함.",
+      "topic": "ai",
+      "authors": [
+        "Yunkai Zhao",
+        "Yanxue Jia",
+        "Binghui Wang"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "2612.48687",
+      "url": "https://arxiv.org/abs/2612.48687",
+      "title": "SACT: Selective Authorization for Cooperative agenTs",
+      "summary": "협력형 AI 에이전트를 위한 선택적 권한 부여 토큰 구조인 SACT를 제안함.",
+      "topic": "ai",
+      "authors": [
+        "Marco A. Marques",
+        "Charles C. Miers",
+        "Feroz Farazi",
+        "Marcos A. Simplicio",
+        "Fatih Turkmen"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "2612.48833",
+      "url": "https://arxiv.org/abs/2612.48833",
+      "title": "Separating Detection and Dissemination Agents for V2X Misbehavior Alerts Without a Roadside Unit",
+      "summary": "노변 장치 부재 시 V2X 오작동 경보 전달에서 에이전트 분리 구조의 영향을 분석함.",
+      "topic": "network",
+      "authors": [
+        "Krishna Teja Medam"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-30"
     },
     {
       "id": "2612.47153",
@@ -284,57 +296,41 @@
       "publishedAt": "2026-12-29"
     },
     {
-      "id": "2612.45480",
-      "url": "https://arxiv.org/abs/2612.45480",
-      "title": "Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity",
-      "summary": "쿼리 기반 블랙박스 적대적 공격을 방어하기 위해 다양성을 가진 모델 변이 분포를 학습하는 방어 기법을 제안함",
+      "id": "2612.47444",
+      "url": "https://arxiv.org/abs/2612.47444",
+      "title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
+      "summary": "AI 에이전트를 위한 소형 모델 기반의 프롬프트 인젝션 탐지 및 보안 게이트웨이를 제안함.",
       "topic": "ai",
       "authors": [
-        "Guoming Wu",
-        "Lannan Luo",
-        "Qiang Zeng"
+        "Vivek Kumar Singh"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-28"
+      "publishedAt": "2026-12-29"
     },
     {
-      "id": "2612.45632",
-      "url": "https://arxiv.org/abs/2612.45632",
-      "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
-      "summary": "코딩 에이전트 세션 정보 유출을 통해 비공개 리포지토리 구조가 얼마나 복원될 수 있는지 평가하는 벤치마크를 제안함",
-      "topic": "cloud",
+      "id": "2612.47482",
+      "url": "https://arxiv.org/abs/2612.47482",
+      "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
+      "summary": "자율 바이너리 익스플로잇 시스템의 취약점 탐지를 방해하는 방어용 미끼 코드 주입 전략을 제안함.",
+      "topic": "vuln",
       "authors": [
-        "Yi Sun",
-        "David Budziwojski",
-        "Kevin Mo",
-        "Yangruibo Ding"
+        "Evangelos Froudakis",
+        "Georgios Kokolakis",
+        "Robert Caleb Jones",
+        "Zion Leonahenahe Basque",
+        "Teodora Baluta",
+        "Roberto Perdisci"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-28"
-    },
-    {
-      "id": "2612.45647",
-      "url": "https://arxiv.org/abs/2612.45647",
-      "title": "ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection",
-      "summary": "네트워크 침입 탐지를 위해 재학습 없이 여러 LLM의 결정을 결합하는 앙상블 프레임워크를 제안함",
-      "topic": "network",
-      "authors": [
-        "Mustafa Abdallah"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-28"
+      "publishedAt": "2026-12-29"
     },
     {
       "id": "2611.27425",
@@ -436,7 +432,7 @@
         "Yangyu Zhang"
       ],
       "venue": "ACM CCS 2026",
-      "citations": 17,
+      "citations": 18,
       "signals": [
         "top-venue",
         "cited"
@@ -648,7 +644,7 @@
         "Michael Ilie"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 361,
+      "citations": 368,
       "signals": [
         "top-venue",
         "cited"
@@ -712,7 +708,7 @@
         "Dongkwan Kim"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 43,
+      "citations": 44,
       "signals": [
         "top-venue",
         "cited"
@@ -800,7 +796,7 @@
         "Tianlong Chen"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 16,
+      "citations": 17,
       "signals": [
         "top-venue",
         "cited"
@@ -864,7 +860,7 @@
         "Antonio Bianchi"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 41,
+      "citations": 42,
       "signals": [
         "top-venue",
         "cited"
@@ -971,7 +967,7 @@
         "Neil Zhenqiang Gong"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 70,
+      "citations": 71,
       "signals": [
         "top-venue",
         "cited"
@@ -1015,7 +1011,7 @@
         "Vyas Sekar"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 116,
+      "citations": 117,
       "signals": [
         "top-venue",
         "cited"
@@ -1163,7 +1159,7 @@
         "Alina Oprea"
       ],
       "venue": "NDSS 2026",
-      "citations": 134,
+      "citations": 135,
       "signals": [
         "top-venue",
         "cited"

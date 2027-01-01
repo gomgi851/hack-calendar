@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T10:18:37+09:00",
+  "updatedAt": "2027-01-01T10:38:48+09:00",
   "items": [
+    {
+      "id": "dd8e6b66c6a49c757792",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148379",
+      "title": "[배종찬의 보안 빅데이터] 생활가전까지 위협하는 자율해킹 AI의 습격",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "ai",
+      "publishedAt": "2027-01-01T10:20:00+09:00"
+    },
     {
       "id": "ba80099446fc551404aa",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148360",
@@ -231,17 +242,6 @@
       "region": "global",
       "topic": "privacy",
       "publishedAt": "2026-12-15T07:01:02+09:00"
-    },
-    {
-      "id": "fb6aa35a15f35e56f339",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147964",
-      "title": "[이슈칼럼] 망분리로 돌아가면 안전해질까 - AI 공격 시대, 보호와 회복력의 결합",
-      "titleKo": null,
-      "author": null,
-      "publisher": "보안뉴스",
-      "region": "kr",
-      "topic": "ai",
-      "publishedAt": "2026-12-14T13:12:19+09:00"
     },
     {
       "id": "f2b660a44ba094481194",
