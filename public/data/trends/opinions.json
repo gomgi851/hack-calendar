@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T10:38:48+09:00",
+  "updatedAt": "2027-01-02T10:38:06+09:00",
   "items": [
+    {
+      "id": "fb687f960a5630a692fb",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148386",
+      "title": "[데스크 칼럼] ‘CES의 C는 COEX’라더니... 한국관만 맨 뒤로 밀려난 이유",
+      "titleKo": null,
+      "author": null,
+      "publisher": "보안뉴스",
+      "region": "kr",
+      "topic": "other",
+      "publishedAt": "2027-01-02T09:04:08+09:00"
+    },
     {
       "id": "dd8e6b66c6a49c757792",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148379",
@@ -220,17 +231,6 @@
       "region": "kr",
       "topic": "other",
       "publishedAt": "2026-12-16T11:10:01+09:00"
-    },
-    {
-      "id": "ff418bb903c71a8504a5",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148020",
-      "title": "[전승재의 Law & Privacy] AI발 해킹 시대, 개인정보보호법이 예방의 성과를 읽어내려면",
-      "titleKo": null,
-      "author": null,
-      "publisher": "보안뉴스",
-      "region": "kr",
-      "topic": "ai",
-      "publishedAt": "2026-12-15T17:11:06+09:00"
     },
     {
       "id": "f90269eeb6370fe50d7d",

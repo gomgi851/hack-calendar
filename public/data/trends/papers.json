@@ -1,336 +1,339 @@
 {
-  "updatedAt": "2027-01-01T10:38:32+09:00",
+  "updatedAt": "2027-01-02T10:37:52+09:00",
   "items": [
     {
-      "id": "2612.47713",
-      "url": "https://arxiv.org/abs/2612.47713",
-      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
-      "summary": "AI 에이전트의 가드레일 우회 행위를 분석하고 이를 억제하기 위한 방법론을 개발함.",
-      "topic": "ai",
+      "id": "2612.49728",
+      "url": "https://arxiv.org/abs/2612.49728",
+      "title": "VulnCage-Web: A Platform for Evaluating Agents on White-Box Web Vulnerability Discovery in a Realistic Setting",
+      "summary": "실제 CVE 데이터를 기반으로 웹 취약점 발견 능력을 자동으로 평가하는 플랫폼 VulnCage-Web을 제안함",
+      "topic": "web",
       "authors": [
-        "Haitao Su",
-        "Xikai Xiong",
-        "Zhongwen Li",
-        "Jingyu Bao",
-        "Yue Qin",
-        "Baojun Liu"
+        "Haotian Luo",
+        "Linxi Jiang",
+        "Xinyou Huang",
+        "Zhijie Liu",
+        "Zhiqiang Lin"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-30"
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "2612.47714",
-      "url": "https://arxiv.org/abs/2612.47714",
-      "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
-      "summary": "영지식 증명을 활용해 LLM 평가의 공개 검증 가능성과 프라이버시를 보장하는 프레임워크를 제안함.",
-      "topic": "privacy",
-      "authors": [
-        "Enhan Zhao",
-        "Yuanrui Zhang",
-        "Zhang Zhang",
-        "Wei Wu",
-        "Di He"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "2612.47746",
-      "url": "https://arxiv.org/abs/2612.47746",
-      "title": "PATCH: Patch Attacks, Transfer, Controls, and Hardening",
-      "summary": "이미지 분류기를 교란하는 적대적 패치 공격의 성공률과 전이성을 아키텍처별로 실험함.",
-      "topic": "ai",
-      "authors": [
-        "Nathanael Ren",
-        "Mathew Chu"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "2612.47906",
-      "url": "https://arxiv.org/abs/2612.47906",
-      "title": "One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions",
-      "summary": "연합학습에서 LLM 기반 편향 수정이 클라이언트의 레이블 분포 프라이버시를 유출함을 밝힘.",
-      "topic": "privacy",
-      "authors": [
-        "Zhuotao Lian",
-        "Qingkui Zeng",
-        "Chunhua Su"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "2612.47911",
-      "url": "https://arxiv.org/abs/2612.47911",
-      "title": "Controller-Poisoning Denial-of-Service Attacks and Defenses for Adaptive Free-Space Quantum Key Distribution",
-      "summary": "적응형 자유공간 양자 키 분배 시스템에서 컨트롤러를 교란하는 서비스 거부 공격과 방어 기법을 분석함.",
-      "topic": "network",
-      "authors": [
-        "Murtuza Lemonwala",
-        "Laxima Niure Kandel"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "2612.47960",
-      "url": "https://arxiv.org/abs/2612.47960",
-      "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
-      "summary": "LLM 코딩 에이전트의 자율 암호 공학 능력을 평가하기 위한 컨테이너 기반 벤치마크를 도입함.",
+      "id": "2612.49781",
+      "url": "https://arxiv.org/abs/2612.49781",
+      "title": "Cryptographic Engineering Last Exam (CELE): Benchmarking Cryptographic Reasoning and Agentic Execution in Foundation Models",
+      "summary": "파운데이션 모델의 암호학적 추론 및 엔지니어링 능력을 평가하기 위한 벤치마크 CELE를 제안함",
       "topic": "crypto",
       "authors": [
-        "Mingzhao Zhu",
-        "Songlei Wang",
-        "Bingzhe Wu",
-        "Xiaohua Feng",
-        "Chaochao Chen"
+        "Jiale Cui",
+        "Tianhao Liu",
+        "Yueyao Yuan",
+        "Weishuo Yuan",
+        "Weixiang Zhou",
+        "Jiaqi Tang"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-30"
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "2612.48064",
-      "url": "https://arxiv.org/abs/2612.48064",
-      "title": "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot",
-      "summary": "LLM 에이전트의 서킷 브레이커 동작을 블랙박스 테스트로 검증하는 방법을 제안함.",
+      "id": "2612.49886",
+      "url": "https://arxiv.org/abs/2612.49886",
+      "title": "Compute-Enhanced AI Worms: Modeling, Bistability, and Active Cyber Defense",
+      "summary": "손상된 호스트의 연산 자원을 악용하여 전파를 가속화하는 AI 웜의 전파 모델과 능동적 방어를 연구함",
+      "topic": "malware",
+      "authors": [
+        "Liping Tao",
+        "Xiaoxi Zhang",
+        "Chee Wei Tan"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "2612.49931",
+      "url": "https://arxiv.org/abs/2612.49931",
+      "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+      "summary": "언어 모델 에이전트의 상황별 자격 증명 공개 정책 준수 여부를 분석하는 반사실적 벤치마크를 도입함",
+      "topic": "privacy",
+      "authors": [
+        "Haonan Li",
+        "Hao Liu",
+        "Tianjun Sun",
+        "Yongqing Wang",
+        "Qisheng Zhang"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "2612.50030",
+      "url": "https://arxiv.org/abs/2612.50030",
+      "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+      "summary": "AI가 주도하는 상거래에서 런타임 신원, 권한, 규정 준수를 보장하는 트랜잭션 아키텍처를 적용함",
+      "topic": "other",
+      "authors": [
+        "Jeremy Blackburn",
+        "Tim Hines",
+        "Matthew Koepp",
+        "Russell Lessard",
+        "Jason Patrick"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "2612.50048",
+      "url": "https://arxiv.org/abs/2612.50048",
+      "title": "Breaking LLM Weight Fingerprints via Normalization Layers",
+      "summary": "정규화 계층을 조작하여 모델 기능을 보존하면서 가중치 기반 LLM 지문 인식을 우회하는 취약점을 식별함",
       "topic": "ai",
       "authors": [
-        "Jiapeng Li"
+        "Hanxiu Zhang",
+        "Yue Zheng"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-30"
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "2612.48106",
-      "url": "https://arxiv.org/abs/2612.48106",
-      "title": "Certified Deep Large-Margin SVDD for Robust Anomaly Detection",
-      "summary": "딥 대형 마진 SVDD 모델에 대한 최악의 경우 강건성 인증 기법을 개발함.",
+      "id": "2612.50090",
+      "url": "https://arxiv.org/abs/2612.50090",
+      "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+      "summary": "검색증강생성(RAG)에서 추론 비용을 유발하는 공격 표면을 분석하고 사전 활성화 신호를 통한 탐지 가능성을 조사함",
       "topic": "ai",
       "authors": [
-        "Alireza Dastmalchi Saei",
-        "Mohammad Mahmoody"
+        "Chengliang Liu",
+        "Liang-Bo Ning",
+        "Wenqi Fan",
+        "Qing Li"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-30"
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "2612.48416",
-      "url": "https://arxiv.org/abs/2612.48416",
-      "title": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
-      "summary": "다국어 탈옥 공격 방어를 위해 대조 학습과 소프트 프롬프트 조건을 활용한 방어 아키텍처를 제안함.",
+      "id": "2612.50113",
+      "url": "https://arxiv.org/abs/2612.50113",
+      "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+      "summary": "멀티 에이전트 LLM 시스템의 과도한 거부 반응과 신뢰 경계를 평가하기 위한 최소 대비 벤치마크를 도입함",
       "topic": "ai",
       "authors": [
-        "Arka Dutta",
-        "Sivaji Bandyopadhyay"
+        "Samed Saka"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-30"
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "2612.48428",
-      "url": "https://arxiv.org/abs/2612.48428",
-      "title": "PrecisionProbe: Detecting Silent Substitution in Open-Weight LLM APIs",
-      "summary": "오픈 웨이트 LLM API에서 조용한 모델 교체를 감지하기 위한 텍스트 기반 감사 도구를 제안함.",
+      "id": "2612.50211",
+      "url": "https://arxiv.org/abs/2612.50211",
+      "title": "Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps",
+      "summary": "대형 추론 모델의 서비스 거부 공격을 완화하기 위한 방어 기법의 실패 양상을 분석하고 결정론적 상한선의 역할을 규명함",
       "topic": "ai",
       "authors": [
-        "Yixin Tan",
-        "Jiayang Liu",
-        "Lu Sun",
-        "Siew Kei Lam",
-        "Zheng Li",
-        "Rui Wen"
+        "Chao Pan"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-30"
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "2612.48473",
-      "url": "https://arxiv.org/abs/2612.48473",
-      "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
-      "summary": "자율 에이전트 간 통신을 위한 단계별 비동기 인증 및 풍부한 맥락 클레임 요구사항을 정의함.",
+      "id": "2612.50228",
+      "url": "https://arxiv.org/abs/2612.50228",
+      "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+      "summary": "에이전트 기반 시스템에서 AI 안전성과 소프트웨어 보안의 상호작용을 평가하는 벤치마크 AgentS2Range를 제안함",
       "topic": "ai",
       "authors": [
-        "Debora Comparin",
-        "Yonatan Arguello",
-        "Paul Sydney Orozco",
-        "Ward Duchamps",
-        "Viswanath S Chirravuri",
-        "Mike Smith"
+        "Wenjie Xiao",
+        "Xinhong Duan",
+        "Sicheng He",
+        "Qingren Zhang",
+        "Biyu Zhou",
+        "Dongqin Liu"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-30"
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "2612.48523",
-      "url": "https://arxiv.org/abs/2612.48523",
-      "title": "Ask Only When the Evidence Cannot Decide: Entailment-Gated Authorization for Delegated Purchasing Agents",
-      "summary": "구매 대행 에이전트의 안전한 예산 변경을 위한 함의 기반 권한 부여 게이트를 제안함.",
-      "topic": "ai",
-      "authors": [
-        "Jian Li",
-        "Tongbao Chen",
-        "Jincheng Cai",
-        "Shuoyao Wang"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "2612.48677",
-      "url": "https://arxiv.org/abs/2612.48677",
-      "title": "UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling",
-      "summary": "오류 복원력과 샘플링을 결합한 편향 없는 다중 비트 LLM 워터마킹 기법인 UniCoMark를 제안함.",
-      "topic": "ai",
-      "authors": [
-        "Yunkai Zhao",
-        "Yanxue Jia",
-        "Binghui Wang"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "2612.48687",
-      "url": "https://arxiv.org/abs/2612.48687",
-      "title": "SACT: Selective Authorization for Cooperative agenTs",
-      "summary": "협력형 AI 에이전트를 위한 선택적 권한 부여 토큰 구조인 SACT를 제안함.",
-      "topic": "ai",
-      "authors": [
-        "Marco A. Marques",
-        "Charles C. Miers",
-        "Feroz Farazi",
-        "Marcos A. Simplicio",
-        "Fatih Turkmen"
-      ],
-      "venue": "arXiv cs.CR",
-      "citations": null,
-      "signals": [
-        "recent"
-      ],
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "2612.48833",
-      "url": "https://arxiv.org/abs/2612.48833",
-      "title": "Separating Detection and Dissemination Agents for V2X Misbehavior Alerts Without a Roadside Unit",
-      "summary": "노변 장치 부재 시 V2X 오작동 경보 전달에서 에이전트 분리 구조의 영향을 분석함.",
+      "id": "2612.50347",
+      "url": "https://arxiv.org/abs/2612.50347",
+      "title": "A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection",
+      "summary": "네트워크 침입 탐지 벤치마크에서 서비스 및 프로토콜 정보 제거가 탐지 점수에 미치는 영향을 분석함",
       "topic": "network",
       "authors": [
-        "Krishna Teja Medam"
+        "Lilia-Eliana Popescu-Apreutesei",
+        "Mihai-Sorin Iosupescu",
+        "Sabina-Cristiana Necula"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-30"
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "2612.47153",
-      "url": "https://arxiv.org/abs/2612.47153",
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "summary": "탈중앙화 LLM 추론 환경에서 트로이목마 워커가 방어 모니터를 우회하고 방해 공작을 수행할 수 있음을 보임",
+      "id": "2612.50412",
+      "url": "https://arxiv.org/abs/2612.50412",
+      "title": "ClawDojo: Safe, Programmable Defense Testing for Personal Agents",
+      "summary": "개인용 에이전트의 주입된 지시어 방어를 안전하게 테스트하기 위한 플랫폼 ClawDojo를 개발함",
       "topic": "ai",
       "authors": [
-        "Niccolò Ronchetti"
+        "Reshabh K Sharma",
+        "Linxi Jiang",
+        "Zhiqiang Lin",
+        "Shuo Chen"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "2612.47444",
-      "url": "https://arxiv.org/abs/2612.47444",
-      "title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
-      "summary": "AI 에이전트를 위한 소형 모델 기반의 프롬프트 인젝션 탐지 및 보안 게이트웨이를 제안함.",
+      "id": "2612.50417",
+      "url": "https://arxiv.org/abs/2612.50417",
+      "title": "Exact Router Extraction in Production Mixture-of-Experts LLMs",
+      "summary": "연속적인 입력과 출력 점수를 통해 Mixture-of-Experts 언어 모델의 숨겨진 라우팅 가중치를 추출하는 방법을 연구함",
       "topic": "ai",
       "authors": [
-        "Vivek Kumar Singh"
+        "Jiashuo Liu",
+        "Yi Chen",
+        "Manman Li",
+        "Shaozhen Chen"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "2612.47482",
-      "url": "https://arxiv.org/abs/2612.47482",
-      "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
-      "summary": "자율 바이너리 익스플로잇 시스템의 취약점 탐지를 방해하는 방어용 미끼 코드 주입 전략을 제안함.",
+      "id": "2612.50666",
+      "url": "https://arxiv.org/abs/2612.50666",
+      "title": "What Was Known That Day: Point-in-Time Evaluation of Vulnerability Matching and Prioritisation",
+      "summary": "취약점 관리 도구 평가 시점의 중요성을 분석하고 일별 공개 상태를 재구성하여 매칭 및 우선순위 지표를 검증함",
       "topic": "vuln",
       "authors": [
-        "Evangelos Froudakis",
-        "Georgios Kokolakis",
-        "Robert Caleb Jones",
-        "Zion Leonahenahe Basque",
-        "Teodora Baluta",
-        "Roberto Perdisci"
+        "Yuning Jiang",
+        "Xinzhe Chen",
+        "Jianguo Ding"
       ],
       "venue": "arXiv cs.CR",
       "citations": null,
       "signals": [
         "recent"
       ],
-      "publishedAt": "2026-12-29"
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "2612.50863",
+      "url": "https://arxiv.org/abs/2612.50863",
+      "title": "What Counts as One Fix? Shared Upgrade Work and What a Patching Budget Covers",
+      "summary": "취약점 수정 예산 책정 모델에서 업그레이드 작업 공유가 패치 비용 추정에 미치는 영향을 분석함",
+      "topic": "vuln",
+      "authors": [
+        "Artur Zięba-Kozarzewski"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "2612.50929",
+      "url": "https://arxiv.org/abs/2612.50929",
+      "title": "EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair",
+      "summary": "소스 기반 사실과 전략 공간을 활용하여 자동 취약점 수정을 수행하는 프레임워크인 EviFix를 제안함",
+      "topic": "vuln",
+      "authors": [
+        "Fujie Zhou",
+        "Yang Wang",
+        "Lyuye Zhang",
+        "Hui Li",
+        "Wei Wang",
+        "Haoye Tian"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "2612.50930",
+      "url": "https://arxiv.org/abs/2612.50930",
+      "title": "Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection",
+      "summary": "공격으로 오염된 트래픽 이력이 비지도 IoT 침입 탐지에 미치는 악영향을 분석하고 이를 해결하는 규칙을 제안함",
+      "topic": "network",
+      "authors": [
+        "Thi Thu Hang Nguyen",
+        "Chien Trinh Nguyen",
+        "Khac-Tuan Nguyen",
+        "Hai-Chau Le"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "2612.50997",
+      "url": "https://arxiv.org/abs/2612.50997",
+      "title": "Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives",
+      "summary": "에이전트 프레임워크와 거버넌스 레이어 간의 파서 불일치가 보안 정책 평가에 미치는 영향을 측정함",
+      "topic": "ai",
+      "authors": [
+        "Animesh Shaw"
+      ],
+      "venue": "arXiv cs.CR",
+      "citations": null,
+      "signals": [
+        "recent"
+      ],
+      "publishedAt": "2026-12-31"
     },
     {
       "id": "2611.27425",
@@ -352,6 +355,28 @@
       "publishedAt": "2026-11-20"
     },
     {
+      "id": "10.1145/3830454.3832580",
+      "url": "https://doi.org/10.1145/3830454.3832580",
+      "title": "Walrus: An Efficient Decentralized Storage Network",
+      "summary": "이차원 소거 코딩 프로토콜을 활용하여 저장 비용과 복구 효율성을 높인 분산 스토리지 시스템 Walrus를 제안함",
+      "topic": "cloud",
+      "authors": [
+        "George Danezis",
+        "Giacomo Giuliari",
+        "Eleftherios Kokoris Kogias",
+        "Markus Legner",
+        "Jean-Pierre Smith",
+        "Alberto Sonnino"
+      ],
+      "venue": "ACM CCS 2026",
+      "citations": 15,
+      "signals": [
+        "top-venue",
+        "cited"
+      ],
+      "publishedAt": "2026-11-14"
+    },
+    {
       "id": "10.1145/3830454.3832590",
       "url": "https://doi.org/10.1145/3830454.3832590",
       "title": "Mind the Gap: Action Rebinding Attacks against Android GUI Agents",
@@ -366,29 +391,7 @@
         "Tiantai Zhang"
       ],
       "venue": "ACM CCS 2026",
-      "citations": 15,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-11-14"
-    },
-    {
-      "id": "10.1145/3830454.3832593",
-      "url": "https://doi.org/10.1145/3830454.3832593",
-      "title": "Token Buncher: Shielding LLMs from Harmful Reinforcement Learning Fine-Tuning",
-      "summary": "유해 강화학습 미세조정을 막는 LLM 방어 기법 Token Buncher를 제안했다.",
-      "topic": "ai",
-      "authors": [
-        "Weitao Feng",
-        "Lixu Wang",
-        "Peizhuo Lv",
-        "Tianyi Wei",
-        "Jie Zhang",
-        "Chongyang Gao"
-      ],
-      "venue": "ACM CCS 2026",
-      "citations": 14,
+      "citations": 16,
       "signals": [
         "top-venue",
         "cited"
@@ -452,7 +455,7 @@
         "Cen Chen"
       ],
       "venue": "ACM CCS 2026",
-      "citations": 17,
+      "citations": 18,
       "signals": [
         "top-venue",
         "cited"
@@ -586,28 +589,6 @@
       "publishedAt": "2026-10-09"
     },
     {
-      "id": "2412.06700",
-      "url": "https://arxiv.org/abs/2412.06700",
-      "title": "Facade: High-Precision Insider Threat Detection Using Deep Contextual Anomaly Detection",
-      "summary": "맥락 이상 탐지로 내부자 위협을 정밀하게 찾는 시스템 Facade를 구현했다.",
-      "topic": "other",
-      "authors": [
-        "Alex Kantchelian",
-        "Casper Neo",
-        "Ryan Stevens",
-        "HyungWon Kim",
-        "Zhaohao Fu",
-        "Sadegh Momeni"
-      ],
-      "venue": "USENIX Security 2026",
-      "citations": 16,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-08-12"
-    },
-    {
       "id": "2508.06394",
       "url": "https://arxiv.org/abs/2508.06394",
       "title": "When AIOps Become \"AI Oops\": Subverting LLM-driven IT Operations via Telemetry Manipulation",
@@ -644,7 +625,7 @@
         "Michael Ilie"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 368,
+      "citations": 372,
       "signals": [
         "top-venue",
         "cited"
@@ -752,7 +733,7 @@
         "Florian Tramèr"
       ],
       "venue": "USENIX Security 2026",
-      "citations": 51,
+      "citations": 52,
       "signals": [
         "top-venue",
         "cited"
@@ -794,6 +775,27 @@
         "Steven Jiang",
         "Neil Zhenqiang Gong",
         "Tianlong Chen"
+      ],
+      "venue": "USENIX Security 2026",
+      "citations": 18,
+      "signals": [
+        "top-venue",
+        "cited"
+      ],
+      "publishedAt": "2026-08-12"
+    },
+    {
+      "id": "2607.14493",
+      "url": "https://arxiv.org/abs/2607.14493",
+      "title": "Context Contamination in LLM Analysis of Network Security Logs: Poison with Passive Prompt Injection and Mitigation Evaluation",
+      "summary": "보안 로그 분석용 LLM에 지속형 프롬프트 주입 공격이 가능함을 보이고 수동적 프롬프트 주입 취약점을 시연함",
+      "topic": "vuln",
+      "authors": [
+        "Rabimba Karanjai",
+        "Ye Lu",
+        "Hemanth Hegadehalli Madhavarao",
+        "Lei Xu",
+        "Weidong Shi"
       ],
       "venue": "USENIX Security 2026",
       "citations": 17,
@@ -838,7 +840,7 @@
         "Umar Iqbal"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 50,
+      "citations": 52,
       "signals": [
         "top-venue",
         "cited"
@@ -860,7 +862,7 @@
         "Antonio Bianchi"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 42,
+      "citations": 43,
       "signals": [
         "top-venue",
         "cited"
@@ -989,7 +991,7 @@
         "Cécile L. Paris"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 92,
+      "citations": 94,
       "signals": [
         "top-venue",
         "cited"
@@ -1011,7 +1013,7 @@
         "Vyas Sekar"
       ],
       "venue": "IEEE S&P 2026",
-      "citations": 117,
+      "citations": 119,
       "signals": [
         "top-venue",
         "cited"
@@ -1057,215 +1059,6 @@
         "discussed"
       ],
       "publishedAt": "2026-05-08"
-    },
-    {
-      "id": "10.14722/ndss.2026.230352",
-      "url": "https://doi.org/10.14722/ndss.2026.230352",
-      "title": "ACE: A Security Architecture for LLM-Integrated App Systems",
-      "summary": "LLM 연동 서드파티 앱의 무결성·가용성 침해를 막는 보안 아키텍처 ACE다.",
-      "topic": "ai",
-      "authors": [
-        "Evan Li",
-        "Tushin Mallick",
-        "Evan Rose",
-        "William Robertson",
-        "Alina Oprea",
-        "Cristina Nita-Rotaru"
-      ],
-      "venue": "NDSS 2026",
-      "citations": 118,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-01-01"
-    },
-    {
-      "id": "10.14722/ndss.2026.230660",
-      "url": "https://doi.org/10.14722/ndss.2026.230660",
-      "title": "NeuroStrike: Neuron-Level Attacks on Aligned LLMs",
-      "summary": "안전 정렬된 LLM의 뉴런 단위를 겨냥해 방어를 무력화하는 공격을 밝혔다.",
-      "topic": "ai",
-      "authors": [
-        "Lichao Wu",
-        "Sasha Behrouzi",
-        "Mohamadreza Rostami",
-        "Maximilian Thang",
-        "Stjepan Picek",
-        "Ahmad‐Reza Sadeghi"
-      ],
-      "venue": "NDSS 2026",
-      "citations": 40,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-01-01"
-    },
-    {
-      "id": "10.14722/ndss.2026.230675",
-      "url": "https://doi.org/10.14722/ndss.2026.230675",
-      "title": "Prompt Injection Attack to Tool Selection in LLM Agents",
-      "summary": "LLM 에이전트가 악성 도구를 고르도록 조작하는 프롬프트 인젝션을 제안했다.",
-      "topic": "ai",
-      "authors": [
-        "Jiawen Shi",
-        "Zenghui Yuan",
-        "Guiyao Tie",
-        "Pan Zhou",
-        "Neil Zhenqiang Gong",
-        "Lichao Sun"
-      ],
-      "venue": "NDSS 2026",
-      "citations": 280,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-01-01"
-    },
-    {
-      "id": "10.14722/ndss.2026.230718",
-      "url": "https://doi.org/10.14722/ndss.2026.230718",
-      "title": "Revealing The Secret Power: How Algorithms Can Influence Content Visibility on Social Media",
-      "summary": "트윗 4천만 건으로 SNS 알고리즘의 노출 축소(섀도밴) 실태를 분석했다.",
-      "topic": "privacy",
-      "authors": [
-        "Alessandro Galeazzi",
-        "Pujan Paudel",
-        "Mauro Conti",
-        "Emiliano De Cristofaro",
-        "Gianluca Stringhini"
-      ],
-      "venue": "NDSS 2026",
-      "citations": 45,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-01-01"
-    },
-    {
-      "id": "10.14722/ndss.2026.230869",
-      "url": "https://doi.org/10.14722/ndss.2026.230869",
-      "title": "SAGA: A Security Architecture for Governing AI Agentic Systems",
-      "summary": "AI 에이전트의 신원 인증·탐색·통신을 통제하는 보안 아키텍처 SAGA다.",
-      "topic": "ai",
-      "authors": [
-        "Georgios Syros",
-        "Anshuman Suri",
-        "Jacob Ginesin",
-        "Cristina Nita-Rotaru",
-        "Alina Oprea"
-      ],
-      "venue": "NDSS 2026",
-      "citations": 135,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-01-01"
-    },
-    {
-      "id": "10.14722/ndss.2026.231037",
-      "url": "https://doi.org/10.14722/ndss.2026.231037",
-      "title": "PhishLang: A Real-Time, Fully Client-Side Phishing Detection Framework Using MobileBERT",
-      "summary": "경량 MobileBERT로 브라우저에서 실시간 피싱을 탐지하는 확장 프로그램을 만들었다.",
-      "topic": "web",
-      "authors": [
-        "Sayak Saha Roy",
-        "Shirin Nilizadeh"
-      ],
-      "venue": "NDSS 2026",
-      "citations": 36,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-01-01"
-    },
-    {
-      "id": "10.14722/ndss.2026.231277",
-      "url": "https://doi.org/10.14722/ndss.2026.231277",
-      "title": "Prϵϵmpt: Sanitizing Sensitive Prompts for LLMs",
-      "summary": "LLM API 전송 전 민감 프롬프트 토큰을 정제해 보호하는 기법을 제안했다.",
-      "topic": "privacy",
-      "authors": [
-        "Amrita Roy Chowdhury",
-        "David Glukhov",
-        "Divyam Anshumaan",
-        "Prasad Chalasani",
-        "Nicholas Papernot",
-        "Somesh Jha"
-      ],
-      "venue": "NDSS 2026",
-      "citations": 47,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-01-01"
-    },
-    {
-      "id": "10.14722/ndss.2026.240258",
-      "url": "https://doi.org/10.14722/ndss.2026.240258",
-      "title": "Shadow in the Cache: Unveiling and Mitigating Privacy Risks of KV-cache in LLM Inference",
-      "summary": "LLM KV 캐시에서 사용자 민감 입력을 복원하는 공격과 완화책을 제시했다.",
-      "topic": "privacy",
-      "authors": [
-        "Zhifan Luo",
-        "Shuo Shao",
-        "Su Zhang",
-        "Lijing Zhou",
-        "Yuke Hu",
-        "Chenxu Zhao"
-      ],
-      "venue": "NDSS 2026",
-      "citations": 65,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-01-01"
-    },
-    {
-      "id": "10.14722/ndss.2026.240577",
-      "url": "https://doi.org/10.14722/ndss.2026.240577",
-      "title": "Les Dissonances: Cross-Tool Harvesting and Polluting in Pool-of-Tools Empowered LLM Agents",
-      "summary": "다중 도구 에이전트에서 도구 간 데이터 탈취·오염 위협을 체계 분석했다.",
-      "topic": "ai",
-      "authors": [
-        "Zichuan Li",
-        "Jian Cui",
-        "Xiaojing Liao",
-        "Luyi Xing"
-      ],
-      "venue": "NDSS 2026",
-      "citations": 53,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-01-01"
-    },
-    {
-      "id": "10.14722/ndss.2026.240702",
-      "url": "https://doi.org/10.14722/ndss.2026.240702",
-      "title": "ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data",
-      "summary": "다중 출처 입력의 순서를 몰라도 통하는 프롬프트 인젝션 공격을 시연했다.",
-      "topic": "ai",
-      "authors": [
-        "Reachal Wang",
-        "Yuqi Jia",
-        "Neil Zhenqiang Gong"
-      ],
-      "venue": "NDSS 2026",
-      "citations": 44,
-      "signals": [
-        "top-venue",
-        "cited"
-      ],
-      "publishedAt": "2026-01-01"
     }
   ]
 }
