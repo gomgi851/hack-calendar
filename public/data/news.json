@@ -1,12 +1,52 @@
 {
-  "updatedAt": "2027-01-02T08:46:27+09:00",
+  "updatedAt": "2027-01-02T15:33:58+09:00",
   "items": [
+    {
+      "id": "b43f4c98142d7fbf94cf",
+      "title": "“온라인 돈 다 털린다”…AI 해킹 공포에 지폐 유통 폭증",
+      "publisher": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12248007",
+      "publishedAt": "2027-01-02T15:22:19+09:00",
+      "category": null
+    },
+    {
+      "id": "c958e202ade1911fa21b",
+      "title": "비단, 외부 불법 접근으로 개인정보 유출 가능성... ‘인증 토큰·거래 정보’ 포함",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148389",
+      "publishedAt": "2027-01-02T11:05:00+09:00",
+      "category": null
+    },
+    {
+      "id": "4b39eb23df67010288b6",
+      "title": "2,832명 정보 유출 서울시 통합건강증진사업지원단, 회원제 폐지…미사용 관리자 계정 악용 확인",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210657",
+      "publishedAt": "2027-01-02T10:06:22+09:00",
+      "category": null
+    },
+    {
+      "id": "a53dc75edf9218f998ea",
+      "title": "외교부 \"해킹보다 유출...대통령 내외 등 여권 재발급 조치\"",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2643472",
+      "publishedAt": "2027-01-02T10:05:00+09:00",
+      "category": null
+    },
     {
       "id": "c426e9f969c5f43e6d8e",
       "title": "MC몽, 결혼 하루 전 파혼설에 \"해킹당했다\"…오늘 비공개 결혼식",
       "publisher": "머니투데이",
       "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010208353420386",
       "publishedAt": "2027-01-02T08:44:05+09:00",
+      "category": null
+    },
+    {
+      "id": "362038888c4de1cf6ba6",
+      "title": "박지원 \"내란 세력에 밀리면 5·18 뚫려… 조희대 탄핵 인용에 매진해야”",
+      "publisher": "대전일보",
+      "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2324452",
+      "publishedAt": "2027-01-02T01:12:00+09:00",
       "category": null
     },
     {
@@ -40,14 +80,6 @@
       "url": "https://www.mt.co.kr/policy/2027/01/01/2027010120262756883",
       "publishedAt": "2027-01-01T20:35:52+09:00",
       "category": "education"
-    },
-    {
-      "id": "0cafcfefac50f19392e8",
-      "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
-      "publisher": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101064500003",
-      "publishedAt": "2027-01-01T19:24:37+09:00",
-      "category": null
     },
     {
       "id": "a72244c22a722b9045b1",
@@ -138,19 +170,19 @@
       "category": "education"
     },
     {
-      "id": "01f15bbceabb62b7cd1e",
-      "title": "볼보자동차코리아 딜러관리시스템 해킹…고객 개인정보 유출 가능성",
-      "publisher": "데일리시큐",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210647",
-      "publishedAt": "2027-01-01T11:32:20+09:00",
-      "category": null
-    },
-    {
       "id": "94becb2e30d142f7d150",
       "title": "LG CNS 추가 유출 가능성에다 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’",
       "publisher": "보안뉴스",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148384",
       "publishedAt": "2027-01-01T11:27:42+09:00",
+      "category": null
+    },
+    {
+      "id": "e8858a699be5cd40cf91",
+      "title": "볼보코리아 딜러 관리 시스템 해킹…고객 정보 유출 가능성",
+      "publisher": "대전일보",
+      "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2324430",
+      "publishedAt": "2027-01-01T11:07:00+09:00",
       "category": null
     },
     {

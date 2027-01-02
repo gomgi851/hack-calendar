@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:46:34.706Z",
+  "updatedAt": "2027-01-02T06:34:00.466Z",
   "items": {
     "2026-12-31-kspo": {
       "severity": "major",
@@ -32617,6 +32617,83 @@
         {
           "id": "2025-11-19-seah-besteel",
           "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "4b39eb23df67010288b6": {
+      "severity": "minor",
+      "category": "other",
+      "attack": "leak",
+      "reasons": [
+        "general-small-contact"
+      ],
+      "vector": "외부 침입·정보 유출",
+      "facts": [
+        "확인 규모: 2,832명"
+      ],
+      "playbooks": [
+        "general-intrusion",
+        "web-sqli-webshell"
+      ],
+      "advisories": [],
+      "similar": [
+        "2026-12-09-seoul-health",
+        "2026-12-21-hankyung",
+        "2026-11-13-startup-all"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-09-seoul-health",
+          "why": "같은 공격 유형"
+        },
+        {
+          "id": "2026-12-21-hankyung",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-11-13-startup-all",
+          "why": "같은 공격 유형"
+        }
+      ],
+      "by": "gemini-decision-2"
+    },
+    "a53dc75edf9218f998ea": {
+      "severity": "major",
+      "category": "government",
+      "attack": "leak",
+      "reasons": [
+        "strict-rrn"
+      ],
+      "vector": "민감정보 포함 유출",
+      "facts": [
+        "민감정보 유출: 여권번호"
+      ],
+      "playbooks": [
+        "sensitive-pii-leak",
+        "finance-gov-strict"
+      ],
+      "advisories": [
+        "kisa-48af1e162579",
+        "kisa-ad0d96b7ca44"
+      ],
+      "similar": [
+        "2026-12-23-mofa-call",
+        "2026-12-18-mois-ai-lab",
+        "2026-12-13-pac"
+      ],
+      "similarMeta": [
+        {
+          "id": "2026-12-23-mofa-call",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-18-mois-ai-lab",
+          "why": "같은 분야·공격"
+        },
+        {
+          "id": "2026-12-13-pac",
+          "why": "같은 분야·공격"
         }
       ],
       "by": "gemini-decision-2"
