@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2027-01-02T15:33:58+09:00",
+  "updatedAt": "2027-01-03T00:24:04+09:00",
   "items": [
+    {
+      "id": "95414756f071d80736b0",
+      "title": "'정보보호 명문' 고려대마저…해킹에 주민번호·계좌번호 유출",
+      "publisher": "지디넷코리아",
+      "url": "https://zdnet.co.kr/view/?no=20270102224419",
+      "publishedAt": "2027-01-02T22:44:19+09:00",
+      "category": "education"
+    },
+    {
+      "id": "037b91a0a4a07f23f6ad",
+      "title": "[단독] 고려대 정보시스템 침해사고…교수·강사·직원 주민등록번호·계좌번호 등 개인정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210671",
+      "publishedAt": "2027-01-02T20:12:13+09:00",
+      "category": "education"
+    },
+    {
+      "id": "6d7a5f9bb775644adac3",
+      "title": "야나두, AI 서비스 침해···회원 약 1만 3,000명 정보 유출",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030096",
+      "publishedAt": "2027-01-02T19:09:48+09:00",
+      "category": null
+    },
+    {
+      "id": "10fd694ae02a5f3efc79",
+      "title": "SK텔레콤 T멤버십 제휴 서비스 운영업체 에스씨컴즈 침해…파트너사 정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210669",
+      "publishedAt": "2027-01-02T17:11:12+09:00",
+      "category": "telecom"
+    },
+    {
+      "id": "974836605fe9368ff716",
+      "title": "파스토로보틱스 두 차례 해킹 피해…물류 배송정보·고객 상담내역 유출",
+      "publisher": "데일리시큐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210667",
+      "publishedAt": "2027-01-02T17:01:31+09:00",
+      "category": "other"
+    },
+    {
+      "id": "a1173fb263e85caebb0c",
+      "title": "리투아니아 전자정부 포털 해킹... 전체 인구 수준의 290만명·법인 정보 유출",
+      "publisher": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148392",
+      "publishedAt": "2027-01-02T16:37:22+09:00",
+      "category": "other"
+    },
+    {
+      "id": "0fc54647fc86e00bd4a4",
+      "title": "비비트리, 유토이미지 작가 정보 유출 정황···결제정보 미확인",
+      "publisher": "내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030092",
+      "publishedAt": "2027-01-02T16:27:58+09:00",
+      "category": null
+    },
     {
       "id": "b43f4c98142d7fbf94cf",
       "title": "“온라인 돈 다 털린다”…AI 해킹 공포에 지폐 유통 폭증",

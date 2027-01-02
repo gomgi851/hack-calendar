@@ -35078,6 +35078,177 @@
         "by": "gemini-decision-2"
       }
     },
+    "95414756f071d80736b0": {
+      "hash": "dd17e5886ee279fc",
+      "assessment": {
+        "severity": "caution",
+        "category": "education",
+        "attack": "leak",
+        "reasons": [
+          "general-sensitive"
+        ],
+        "vector": "민감정보 포함 유출",
+        "facts": [
+          "민감정보 유출: 주민등록번호, 계좌·카드·금융정보"
+        ],
+        "playbooks": [
+          "sensitive-pii-leak",
+          "web-sqli-webshell"
+        ],
+        "advisories": [
+          "kisa-ad0d96b7ca44",
+          "kisa-12372ce7ba0c"
+        ],
+        "similar": [
+          "2026-12-25-jungwon",
+          "2026-10-03-bn146196",
+          "2026-12-10-seoultech"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-25-jungwon",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-10-03-bn146196",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-10-seoultech",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "037b91a0a4a07f23f6ad": {
+      "hash": "af306d69059aa080",
+      "assessment": {
+        "severity": "caution",
+        "category": "education",
+        "attack": "leak",
+        "reasons": [
+          "general-sensitive"
+        ],
+        "vector": "민감정보 포함 유출",
+        "facts": [
+          "민감정보 유출: 주민등록번호, 계좌·카드·금융정보"
+        ],
+        "playbooks": [
+          "sensitive-pii-leak",
+          "general-intrusion"
+        ],
+        "advisories": [
+          "kisa-973f93334911",
+          "kisa-fd3a47d657d9"
+        ],
+        "similar": [
+          "2026-12-25-jungwon",
+          "2026-12-10-seoultech",
+          "2026-10-03-bn146196"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-12-25-jungwon",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-10-seoultech",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-10-03-bn146196",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "6d7a5f9bb775644adac3": {
+      "hash": "724c972f381a7667",
+      "assessment": {
+        "severity": "caution",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-10k"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 1.3만 명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "web-sqli-webshell"
+        ],
+        "advisories": [
+          "kisa-973f93334911",
+          "kisa-dc45632e7930"
+        ],
+        "similar": [
+          "2026-06-29-kfia",
+          "2026-12-03-cashwalk",
+          "2026-12-21-hankyung"
+        ],
+        "similarMeta": [
+          {
+            "id": "2026-06-29-kfia",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-03-cashwalk",
+            "why": "같은 분야·공격"
+          },
+          {
+            "id": "2026-12-21-hankyung",
+            "why": "같은 분야·공격"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
+    "a1173fb263e85caebb0c": {
+      "hash": "b9fff09451251b16",
+      "assessment": {
+        "severity": "major",
+        "category": "other",
+        "attack": "leak",
+        "reasons": [
+          "general-scale-1m"
+        ],
+        "vector": "외부 침입·정보 유출",
+        "facts": [
+          "확인 규모: 290만 명"
+        ],
+        "playbooks": [
+          "general-intrusion",
+          "web-sqli-webshell"
+        ],
+        "advisories": [
+          "kisa-03f1968fe4be"
+        ],
+        "similar": [
+          "2025-09-02-lotte-card",
+          "2026-10-22-yonsei",
+          "2026-12-14-k-eta"
+        ],
+        "similarMeta": [
+          {
+            "id": "2025-09-02-lotte-card",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-10-22-yonsei",
+            "why": "같은 공격 유형"
+          },
+          {
+            "id": "2026-12-14-k-eta",
+            "why": "같은 공격 유형"
+          }
+        ],
+        "by": "gemini-decision-2"
+      }
+    },
     "4b39eb23df67010288b6": {
       "hash": "516f7e02492ed0c5",
       "assessment": {
